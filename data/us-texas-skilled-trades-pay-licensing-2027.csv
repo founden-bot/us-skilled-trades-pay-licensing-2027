@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+TX,Texas,electrician,18.23,28.16,38.61,58570,76770,8100,state,Texas Department of Licensing and Regulation (TDLR),68,88,https://tradesjobs.now/pay/electrician/texas,https://tradesjobs.now/licenses/electrician/texas
+TX,Texas,hvac,18.32,27.77,39.36,57760,34730,3350,state,Texas Department of Licensing and Regulation (TDLR),48,88,https://tradesjobs.now/pay/hvac/texas,https://tradesjobs.now/licenses/hvac/texas
+TX,Texas,plumbing,18.4,28.77,39.37,59840,44090,4220,state,Texas State Board of Plumbing Examiners (TSBPE),26,88,https://tradesjobs.now/pay/plumbing/texas,https://tradesjobs.now/licenses/plumbing/texas
+TX,Texas,welding,18.45,25.64,38.58,53330,52000,6300,none,Texas Department of Transportation (TxDOT),29,88,https://tradesjobs.now/pay/welding/texas,https://tradesjobs.now/licenses/welding/texas
+TX,Texas,lineworker,22.44,37.43,50.68,77850,26980,2040,none,,3,88,https://tradesjobs.now/pay/lineworker/texas,https://tradesjobs.now/licenses/lineworker

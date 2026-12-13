@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+PA,Pennsylvania,electrician,21.92,32.5,58.95,67600,22730,2320,local,,3,54,https://tradesjobs.now/pay/electrician/pennsylvania,https://tradesjobs.now/licenses/electrician/pennsylvania
+PA,Pennsylvania,hvac,22.1,30,43,62400,15880,1640,local,,4,54,https://tradesjobs.now/pay/hvac/pennsylvania,https://tradesjobs.now/licenses/hvac/pennsylvania
+PA,Pennsylvania,plumbing,22.49,32.73,64.48,68080,13620,1310,local,,5,54,https://tradesjobs.now/pay/plumbing/pennsylvania,https://tradesjobs.now/licenses/plumbing/pennsylvania
+PA,Pennsylvania,welding,19.48,25.43,35.99,52890,17850,1800,none,Pennsylvania Department of Transportation (PennDOT),0,54,https://tradesjobs.now/pay/welding/pennsylvania,https://tradesjobs.now/licenses/welding/pennsylvania
+PA,Pennsylvania,lineworker,24.59,45.73,57.53,95120,8040,730,none,,0,54,https://tradesjobs.now/pay/lineworker/pennsylvania,https://tradesjobs.now/licenses/lineworker

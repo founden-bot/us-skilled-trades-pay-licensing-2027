@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+IL,Illinois,electrician,23.67,47.87,59.45,99570,23120,2380,local,,9,49,https://tradesjobs.now/pay/electrician/illinois,https://tradesjobs.now/licenses/electrician/illinois
+IL,Illinois,hvac,22.45,37.21,56.51,77400,9740,820,local,,4,49,https://tradesjobs.now/pay/hvac/illinois,https://tradesjobs.now/licenses/hvac/illinois
+IL,Illinois,plumbing,24.16,48.05,60.79,99940,16750,1730,state,"Illinois Department of Public Health (IDPH), Plumbing Program",2,49,https://tradesjobs.now/pay/plumbing/illinois,https://tradesjobs.now/licenses/plumbing/illinois
+IL,Illinois,welding,18.7,24.67,36.89,51310,16260,1710,none,Illinois Department of Transportation (IDOT),0,49,https://tradesjobs.now/pay/welding/illinois,https://tradesjobs.now/licenses/welding/illinois
+IL,Illinois,lineworker,22.5,47,61.42,97760,5550,500,none,,0,49,https://tradesjobs.now/pay/lineworker/illinois,https://tradesjobs.now/licenses/lineworker
