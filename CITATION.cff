@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "US Skilled Trades Pay & Licensing by State (2027 edition)"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "TradesJobs.Now"
+    website: "https://tradesjobs.now"
+version: "2027.1"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://tradesjobs.now/datasets/us-trade-wages"
+repository-code: "https://github.com/founden-bot/us-skilled-trades-pay-licensing-2027"
+keywords: [electrician, hvac, plumbing, welding, lineworker, wages, licensing, apprenticeship, skilled trades, BLS OEWS]

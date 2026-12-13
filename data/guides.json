@@ -1,0 +1,47 @@
+{
+ "edition": "2027.1",
+ "issued": "2026-12-13",
+ "source": "github",
+ "guides": [
+  {
+   "trade": "electrician",
+   "title": "2027 US Electrician Pay & Licensing by State",
+   "pdf": "TradesJobs.Now-2027-US-Electrician-Pay-and-Licensing-by-State.pdf",
+   "html": "electrician.html",
+   "live_jobs": 355,
+   "median": 30.38
+  },
+  {
+   "trade": "hvac",
+   "title": "2027 US HVAC Pay & Licensing by State",
+   "pdf": "TradesJobs.Now-2027-US-HVAC-Pay-and-Licensing-by-State.pdf",
+   "html": "hvac.html",
+   "live_jobs": 418,
+   "median": 29.33
+  },
+  {
+   "trade": "plumbing",
+   "title": "2027 US Plumbing Pay & Licensing by State",
+   "pdf": "TradesJobs.Now-2027-US-Plumbing-Pay-and-Licensing-by-State.pdf",
+   "html": "plumbing.html",
+   "live_jobs": 192,
+   "median": 30.67
+  },
+  {
+   "trade": "welding",
+   "title": "2027 US Welding Pay & Licensing by State",
+   "pdf": "TradesJobs.Now-2027-US-Welding-Pay-and-Licensing-by-State.pdf",
+   "html": "welding.html",
+   "live_jobs": 153,
+   "median": 25.84
+  },
+  {
+   "trade": "lineworker",
+   "title": "2027 US Lineworker Pay & Licensing by State",
+   "pdf": "TradesJobs.Now-2027-US-Lineworker-Pay-and-Licensing-by-State.pdf",
+   "html": "lineworker.html",
+   "live_jobs": 3,
+   "median": 40.85
+  }
+ ]
+}

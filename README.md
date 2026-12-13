@@ -1,0 +1,38 @@
+# 2027 US Skilled Trades Pay & Licensing by State
+
+Open guides and tables for **electricians, HVAC technicians, plumbers and pipefitters, welders and lineworkers** in all 50 states and DC: hourly pay (U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), May 2025), projected openings a year, what each state's licensing body requires, and how each apprenticeship works. Edition 2027.1, issued 2026-12-13. Published by [TradesJobs.Now](https://tradesjobs.now/?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
+
+| Guide | US median an hour | Open jobs on 2026-12-13 | Live pages |
+|---|---:|---:|---|
+| [2027 US Electrician Pay & Licensing by State](TradesJobs.Now-2027-US-Electrician-Pay-and-Licensing-by-State.pdf) | $30.38 | 355 | [pay](https://tradesjobs.now/pay/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [licensing](https://tradesjobs.now/licenses/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [jobs](https://tradesjobs.now/roles/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) |
+| [2027 US HVAC Pay & Licensing by State](TradesJobs.Now-2027-US-HVAC-Pay-and-Licensing-by-State.pdf) | $29.33 | 418 | [pay](https://tradesjobs.now/pay/hvac?utm_source=github&utm_medium=open-data&utm_campaign=2027-hvac-guide) · [licensing](https://tradesjobs.now/licenses/hvac?utm_source=github&utm_medium=open-data&utm_campaign=2027-hvac-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/hvac?utm_source=github&utm_medium=open-data&utm_campaign=2027-hvac-guide) · [jobs](https://tradesjobs.now/roles/hvac?utm_source=github&utm_medium=open-data&utm_campaign=2027-hvac-guide) |
+| [2027 US Plumbing Pay & Licensing by State](TradesJobs.Now-2027-US-Plumbing-Pay-and-Licensing-by-State.pdf) | $30.67 | 192 | [pay](https://tradesjobs.now/pay/plumbing?utm_source=github&utm_medium=open-data&utm_campaign=2027-plumbing-guide) · [licensing](https://tradesjobs.now/licenses/plumbing?utm_source=github&utm_medium=open-data&utm_campaign=2027-plumbing-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/plumbing?utm_source=github&utm_medium=open-data&utm_campaign=2027-plumbing-guide) · [jobs](https://tradesjobs.now/roles/plumbing?utm_source=github&utm_medium=open-data&utm_campaign=2027-plumbing-guide) |
+| [2027 US Welding Pay & Licensing by State](TradesJobs.Now-2027-US-Welding-Pay-and-Licensing-by-State.pdf) | $25.84 | 153 | [pay](https://tradesjobs.now/pay/welding?utm_source=github&utm_medium=open-data&utm_campaign=2027-welding-guide) · [licensing](https://tradesjobs.now/licenses/welding?utm_source=github&utm_medium=open-data&utm_campaign=2027-welding-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/welding?utm_source=github&utm_medium=open-data&utm_campaign=2027-welding-guide) · [jobs](https://tradesjobs.now/roles/welding?utm_source=github&utm_medium=open-data&utm_campaign=2027-welding-guide) |
+| [2027 US Lineworker Pay & Licensing by State](TradesJobs.Now-2027-US-Lineworker-Pay-and-Licensing-by-State.pdf) | $40.85 | 3 | [pay](https://tradesjobs.now/pay/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [licensing](https://tradesjobs.now/licenses/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [jobs](https://tradesjobs.now/roles/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) |
+
+## Files
+
+- `data/us-skilled-trades-pay-licensing-by-state-2027.csv` and `.json`: 255 rows, one per state and trade.
+- `us-<trade>-pay-licensing-by-state-2027.csv`: the same, one file per trade.
+- One PDF guide and one web page per trade.
+
+## Columns
+
+| Column | What it is |
+|---|---|
+| `bls_p10_hr`, `bls_p25_hr`, `bls_median_hr`, `bls_p75_hr`, `bls_p90_hr` | Hourly wage percentiles in the state (BLS OEWS, May 2025); trades spanning several BLS occupations are pooled by employment |
+| `bls_annual_median` | Median hourly times 2,080 hours, to the nearest $10 |
+| `bls_employment` | People employed in the occupation(s) in the state, as BLS counts them |
+| `outlook_change_percent`, `outlook_openings_per_year` | The state's long-term projection (Projections Central): change in jobs and openings a year |
+| `license_regulated_by` | `state`, `local`, `state-and-local` or `none` |
+| `license_authority` | The state body that licenses or qualifies the trade |
+| `license_working_level`, `_hours`, `_years`, `_exam` | The level a person works at on their own (journeyman or equivalent) and the experience and exam it asks for |
+| `license_confidence` | `high` or `medium` where the state's own pages were read; `low` where they could not be read in full |
+| `live_open_jobs` | Open postings for the trade in the state on TradesJobs.Now on 2026-12-13 |
+| `pay_url`, `license_url` | The live page for the state and trade |
+
+## Licence and citation
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: TradesJobs.Now (2026). *US Skilled Trades Pay & Licensing by State*, edition 2027.1. https://tradesjobs.now/datasets/us-trade-wages
+
+The live figures, a free JSON/CSV API and the full sources are at [tradesjobs.now/datasets/us-trade-wages](https://tradesjobs.now/datasets/us-trade-wages?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).

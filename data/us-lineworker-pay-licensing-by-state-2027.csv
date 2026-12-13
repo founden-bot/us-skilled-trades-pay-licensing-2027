@@ -1,0 +1,52 @@
+state_code,state_name,trade,bls_p10_hr,bls_p25_hr,bls_median_hr,bls_p75_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_base_year,outlook_projection_year,outlook_change_percent,outlook_openings_per_year,license_regulated_by,license_authority,license_working_level,license_working_level_hours,license_working_level_years,license_working_level_exam,license_confidence,live_open_jobs,pay_url,license_url
+AL,Alabama,lineworker,22.06,26.28,36.3,46.76,50.09,75500,4260,2024,2034,6.1,450,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/alabama,https://tradesjobs.now/licenses/lineworker
+AK,Alaska,lineworker,26.12,32.1,45.58,51.84,62.35,94810,880,2024,2034,-3.4,40,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/alaska,https://tradesjobs.now/licenses/lineworker
+AZ,Arizona,lineworker,22.65,26.66,33.84,45.42,57.95,70390,4150,2024,2034,9.7,350,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/arizona,https://tradesjobs.now/licenses/lineworker
+AR,Arkansas,lineworker,20.24,25.43,35.21,46.34,52.76,73240,3200,2024,2034,6.2,250,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/arkansas,https://tradesjobs.now/licenses/lineworker
+CA,California,lineworker,33.07,41.75,49.08,62.22,76.94,102090,17740,2024,2034,-2.7,1480,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/california,https://tradesjobs.now/licenses/lineworker
+CO,Colorado,lineworker,24.3,29.76,40.49,52.58,60.91,84220,4000,2024,2034,4,360,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/colorado,https://tradesjobs.now/licenses/lineworker
+CT,Connecticut,lineworker,30.04,40.5,50.45,61.97,64.48,104940,1440,2024,2034,-4.2,150,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/connecticut,https://tradesjobs.now/licenses/lineworker
+DE,Delaware,lineworker,20.72,32.37,45.4,47.49,53.61,94430,640,2024,2034,-1.3,70,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/delaware,https://tradesjobs.now/licenses/lineworker
+DC,District of Columbia,lineworker,25.91,38.81,46.95,47.57,52.64,97660,650,2024,2034,-2.4,70,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/district-of-columbia,https://tradesjobs.now/licenses/lineworker
+FL,Florida,lineworker,21.12,26.31,34.26,42.59,50.94,71260,12180,2024,2034,7.6,1320,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/florida,https://tradesjobs.now/licenses/lineworker
+GA,Georgia,lineworker,21.84,25.94,33.68,41.37,52.52,70050,8490,2024,2034,4.2,680,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/georgia,https://tradesjobs.now/licenses/lineworker
+HI,Hawaii,lineworker,31.1,36.51,46.4,63.41,66.17,96510,1280,2024,2034,0.8,110,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/hawaii,https://tradesjobs.now/licenses/lineworker
+ID,Idaho,lineworker,25.88,32.74,51.44,61.13,62.71,107000,1160,2024,2034,10.9,50,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/idaho,https://tradesjobs.now/licenses/lineworker
+IL,Illinois,lineworker,22.5,32.73,47,53.78,61.42,97760,5550,2024,2034,0.5,500,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/illinois,https://tradesjobs.now/licenses/lineworker
+IN,Indiana,lineworker,21.94,27.27,37.42,50.43,54.69,77830,4120,2024,2034,3.9,360,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/indiana,https://tradesjobs.now/licenses/lineworker
+IA,Iowa,lineworker,23.44,30.34,39.81,48.82,51.64,82800,2210,2024,2034,3,230,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/iowa,https://tradesjobs.now/licenses/lineworker
+KS,Kansas,lineworker,22.29,29.67,42.77,52.36,57.93,88960,2140,2024,2034,-2.2,180,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/kansas,https://tradesjobs.now/licenses/lineworker
+KY,Kentucky,lineworker,21.71,26.39,34.08,42.87,47.95,70890,4800,2024,2034,0.9,360,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/kentucky,https://tradesjobs.now/licenses/lineworker
+LA,Louisiana,lineworker,21.07,23.47,32.31,45.39,54.58,67200,3480,2024,2034,1.6,220,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/louisiana,https://tradesjobs.now/licenses/lineworker
+ME,Maine,lineworker,26.98,33.04,42.14,46.72,55.19,87650,1840,2024,2034,-2,110,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/maine,https://tradesjobs.now/licenses/lineworker
+MD,Maryland,lineworker,26.39,32.81,42.78,50.21,56.31,88980,4230,2024,2034,3.8,380,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/maryland,https://tradesjobs.now/licenses/lineworker
+MA,Massachusetts,lineworker,34.71,41.98,50.29,53.38,60.88,104600,4580,2024,2034,7.4,460,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/massachusetts,https://tradesjobs.now/licenses/lineworker
+MI,Michigan,lineworker,26.06,32.41,38.74,51.45,61.18,80580,5580,2024,2034,-0.3,480,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/michigan,https://tradesjobs.now/licenses/lineworker
+MN,Minnesota,lineworker,29.53,37.24,45.26,52.78,57.65,94140,3320,2024,2034,3.3,230,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/minnesota,https://tradesjobs.now/licenses/lineworker
+MS,Mississippi,lineworker,20.59,23.18,32.49,41.88,46.56,67580,2990,2024,2034,9.7,250,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/mississippi,https://tradesjobs.now/licenses/lineworker
+MO,Missouri,lineworker,22.83,27.75,38.18,47.65,52.33,79410,6150,2024,2034,5.7,550,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/missouri,https://tradesjobs.now/licenses/lineworker
+MT,Montana,lineworker,27.27,34.83,41.66,53.94,58.56,86650,1210,2024,2034,12.8,110,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/montana,https://tradesjobs.now/licenses/lineworker
+NE,Nebraska,lineworker,22.59,28.08,40,50.13,55.96,83200,1880,2024,2034,5.2,190,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/nebraska,https://tradesjobs.now/licenses/lineworker
+NV,Nevada,lineworker,25.11,31.27,39.97,49.32,62.53,83140,1650,2024,2034,11.6,150,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/nevada,https://tradesjobs.now/licenses/lineworker
+NH,New Hampshire,lineworker,29.64,34.82,43.93,49.74,59.06,91370,1100,2024,2034,-1,80,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/new-hampshire,https://tradesjobs.now/licenses/lineworker
+NJ,New Jersey,lineworker,33.78,46.09,49.41,55.74,59.31,102770,3850,2024,2034,-2.8,410,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/new-jersey,https://tradesjobs.now/licenses/lineworker
+NM,New Mexico,lineworker,21.38,26.22,34.23,42.93,49.71,71200,1370,2024,2034,11.2,140,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/new-mexico,https://tradesjobs.now/licenses/lineworker
+NY,New York,lineworker,25.47,34.63,49.78,58.4,64.67,103540,14370,2024,2034,-6,1220,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/new-york,https://tradesjobs.now/licenses/lineworker
+NC,North Carolina,lineworker,21.29,25.86,34.05,43.11,49.93,70820,8260,2024,2034,4.6,580,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/north-carolina,https://tradesjobs.now/licenses/lineworker
+ND,North Dakota,lineworker,23.71,31.49,45.64,53.46,57.72,94930,1040,2024,2034,3.6,90,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/north-dakota,https://tradesjobs.now/licenses/lineworker
+OH,Ohio,lineworker,23.94,28.27,36.66,46.22,51.5,76250,8180,2024,2034,4.2,710,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/ohio,https://tradesjobs.now/licenses/lineworker
+OK,Oklahoma,lineworker,19.86,24.64,34,44.82,53.66,70720,4700,2024,2034,4.4,350,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/oklahoma,https://tradesjobs.now/licenses/lineworker
+OR,Oregon,lineworker,26.45,32.13,48.37,64.89,71.46,100610,2560,2024,2034,5,190,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/oregon,https://tradesjobs.now/licenses/lineworker
+PA,Pennsylvania,lineworker,24.59,33.25,45.73,51.42,57.53,95120,8040,2024,2034,2.6,730,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/pennsylvania,https://tradesjobs.now/licenses/lineworker
+RI,Rhode Island,lineworker,37.37,44.64,49.91,50.45,51.41,103810,610,2024,2034,-16.7,60,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/rhode-island,https://tradesjobs.now/licenses/lineworker
+SC,South Carolina,lineworker,21.76,26.41,34.09,41.54,48.29,70910,4000,2024,2034,9.4,400,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/south-carolina,https://tradesjobs.now/licenses/lineworker
+SD,South Dakota,lineworker,18.52,24.78,36.29,47.37,53.09,75480,1330,2024,2034,7.4,100,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/south-dakota,https://tradesjobs.now/licenses/lineworker
+TN,Tennessee,lineworker,23.89,28.71,35.09,42.73,48.76,72990,6520,2024,2034,14.9,810,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/tennessee,https://tradesjobs.now/licenses/lineworker
+TX,Texas,lineworker,22.44,28.67,37.43,46.9,50.68,77850,26980,2024,2034,5.6,2040,none,,,,,,,3,https://tradesjobs.now/pay/lineworker/texas,https://tradesjobs.now/licenses/lineworker
+UT,Utah,lineworker,21,25.82,35.11,50.81,58.98,73030,1830,2024,2034,9,140,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/utah,https://tradesjobs.now/licenses/lineworker
+VT,Vermont,lineworker,24.46,29.14,41.22,51.34,58.71,85740,580,2024,2034,-3.7,40,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/vermont,https://tradesjobs.now/licenses/lineworker
+VA,Virginia,lineworker,22.64,28.3,37.55,46.93,50.08,78100,7040,2024,2034,3.7,620,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/virginia,https://tradesjobs.now/licenses/lineworker
+WA,Washington,lineworker,28.33,37.06,50.1,64.62,68.8,104210,3850,2024,2034,1.9,320,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/washington,https://tradesjobs.now/licenses/lineworker
+WV,West Virginia,lineworker,26.68,32.8,41.9,44.87,52.85,87150,2530,2024,2034,3.2,220,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/west-virginia,https://tradesjobs.now/licenses/lineworker
+WI,Wisconsin,lineworker,24.13,31.35,43.96,52.77,56.69,91440,3470,2024,2034,12.9,300,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/wisconsin,https://tradesjobs.now/licenses/lineworker
+WY,Wyoming,lineworker,22.31,28.28,40.31,50.55,56.75,83840,830,2024,2034,8.7,60,none,,,,,,,0,https://tradesjobs.now/pay/lineworker/wyoming,https://tradesjobs.now/licenses/lineworker
