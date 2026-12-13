@@ -26,6 +26,23 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 | [2027 North Carolina Skilled Trades Pay, Apprenticeships & Licensing Guide](TradesJobs.Now-2027-North-Carolina-Skilled-Trades-Pay-and-Licensing.pdf) | 71,390 | 61 | 73 | [web](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/state-north-carolina.html) · [live state page](https://tradesjobs.now/states/north-carolina?utm_source=github&utm_medium=open-data&utm_campaign=2027-north-carolina-trades-guide) |
 | [2027 Washington Skilled Trades Pay, Apprenticeships & Licensing Guide](TradesJobs.Now-2027-Washington-Skilled-Trades-Pay-and-Licensing.pdf) | 50,790 | 29 | 13 | [web](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/state-washington.html) · [live state page](https://tradesjobs.now/states/washington?utm_source=github&utm_medium=open-data&utm_campaign=2027-washington-trades-guide) |
 
+## National 2027 apprentice pay and union-scale benchmark
+
+- [2027 US Trade Apprentice Pay & Union-Scale Benchmark (PDF)](TradesJobs.Now-2027-US-Trade-Apprentice-Pay-and-Union-Scale-Benchmark.pdf) · [web](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/apprenticeships.html) · [interactive calculator](https://tradesjobs.now/apprentice-pay-progression-calculator?utm_source=github&utm_medium=open-data&utm_campaign=2027-apprentice-pay-union-scale) · [apprenticeship guides](https://tradesjobs.now/apprenticeships?utm_source=github&utm_medium=open-data&utm_campaign=2027-apprentice-pay-union-scale)
+
+## Permanent CERN Zenodo archival DOIs (CC BY 4.0)
+
+| Record | DOI | Zenodo Archive |
+|---|---|---|
+| Master 50-State US Skilled Trades Dataset (v2027.2) | `10.5281/zenodo.25143808` | https://zenodo.org/records/25143808 |
+| 2027 US Electrician Pay, Apprenticeships & State Licensing Guide | `10.5281/zenodo.25143813` | https://zenodo.org/records/25143813 |
+| 2027 US HVAC Technician Pay, EPA 608 & State Licensing Guide | `10.5281/zenodo.25143818` | https://zenodo.org/records/25143818 |
+| 2027 US Plumber & Pipefitter Pay, Apprenticeships & State Licensing Guide | `10.5281/zenodo.25143822` | https://zenodo.org/records/25143822 |
+| 2027 US Welder Pay, AWS Certifications & State Requirements Guide | `10.5281/zenodo.25143826` | https://zenodo.org/records/25143826 |
+| 2027 US Electrical Power-Line Installer & Lineworker Pay & Licensing Guide | `10.5281/zenodo.25143830` | https://zenodo.org/records/25143830 |
+| 2027 US Trade Apprentice Pay & Union-Scale Benchmark (50 States + DC) | `10.5281/zenodo.25143834` | https://zenodo.org/records/25143834 |
+| 2027 Top-10 US States Skilled Trades Collection (TX, CA, FL, NY, OH, PA, IL, GA, NC, WA) | `10.5281/zenodo.25143836` | https://zenodo.org/records/25143836 |
+
 ## Files
 
 - `data/us-skilled-trades-pay-licensing-by-state-2027.csv` and `.json`: 255 rows, one per state and trade.
@@ -49,6 +66,6 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 
 ## Licence and citation
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: TradesJobs.Now (2026). *US Skilled Trades Pay & Licensing by State*, edition 2027.1. https://tradesjobs.now/datasets/us-trade-wages
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: TradesJobs.Now (2026). *US Skilled Trades Pay & Licensing by State*, edition 2027.2. https://tradesjobs.now/datasets/us-trade-wages
 
 The live figures, a free JSON/CSV API and the full sources are at [tradesjobs.now/datasets/us-trade-wages](https://tradesjobs.now/datasets/us-trade-wages?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
