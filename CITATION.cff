@@ -5,7 +5,8 @@ type: dataset
 authors:
   - name: "TradesJobs.Now"
     website: "https://tradesjobs.now"
-version: "2027.1"
+version: "2027.2"
+doi: "10.5281/zenodo.25143808"
 date-released: "2026-12-13"
 license: CC-BY-4.0
 url: "https://tradesjobs.now/datasets/us-trade-wages"
