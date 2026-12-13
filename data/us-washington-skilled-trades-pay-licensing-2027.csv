@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+WA,Washington,electrician,25.08,45.78,64.4,95220,19380,2490,state,Washington State Department of Labor & Industries (L&I),5,29,https://tradesjobs.now/pay/electrician/washington,https://tradesjobs.now/licenses/electrician/washington
+WA,Washington,hvac,23.47,36.38,57.86,75670,7370,930,state,Washington State Department of Labor & Industries (L&I),7,29,https://tradesjobs.now/pay/hvac/washington,https://tradesjobs.now/licenses/hvac/washington
+WA,Washington,plumbing,23.79,38.96,68.2,81040,12470,1110,state,Washington State Department of Labor & Industries (L&I),1,29,https://tradesjobs.now/pay/plumbing/washington,https://tradesjobs.now/licenses/plumbing/washington
+WA,Washington,welding,23.07,30.3,41.47,63020,7720,860,local,Washington State Department of Transportation (WSDOT) / WABO,0,29,https://tradesjobs.now/pay/welding/washington,https://tradesjobs.now/licenses/welding/washington
+WA,Washington,lineworker,28.33,50.1,68.8,104210,3850,320,none,,0,29,https://tradesjobs.now/pay/lineworker/washington,https://tradesjobs.now/licenses/lineworker

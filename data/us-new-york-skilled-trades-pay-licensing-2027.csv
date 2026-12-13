@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+NY,New York,electrician,21.99,37.86,63.29,78750,40130,4020,local,,4,32,https://tradesjobs.now/pay/electrician/new-york,https://tradesjobs.now/licenses/electrician/new-york
+NY,New York,hvac,23.35,35.78,48.4,74420,24430,2060,local,,7,32,https://tradesjobs.now/pay/hvac/new-york,https://tradesjobs.now/licenses/hvac/new-york
+NY,New York,plumbing,22.18,37.26,62.7,77500,23210,1990,local,,0,32,https://tradesjobs.now/pay/plumbing/new-york,https://tradesjobs.now/licenses/plumbing/new-york
+NY,New York,welding,21.08,28.43,41.88,59130,8310,840,local,New York State Department of Transportation (NYSDOT),3,32,https://tradesjobs.now/pay/welding/new-york,https://tradesjobs.now/licenses/welding/new-york
+NY,New York,lineworker,25.47,49.78,64.67,103540,14370,1220,none,,0,32,https://tradesjobs.now/pay/lineworker/new-york,https://tradesjobs.now/licenses/lineworker

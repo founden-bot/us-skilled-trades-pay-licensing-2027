@@ -1,0 +1,6 @@
+state_code,state_name,trade,bls_p10_hr,bls_median_hr,bls_p90_hr,bls_annual_median,bls_employment,outlook_openings_per_year,license_regulated_by,license_authority,live_open_jobs,ipeds_trade_schools_in_state,pay_url,license_url
+OH,Ohio,electrician,19.59,31.11,47.73,64710,28950,2920,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",13,66,https://tradesjobs.now/pay/electrician/ohio,https://tradesjobs.now/licenses/electrician/ohio
+OH,Ohio,hvac,18.57,30.06,47.26,62520,14150,1360,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",22,66,https://tradesjobs.now/pay/hvac/ohio,https://tradesjobs.now/licenses/hvac/ohio
+OH,Ohio,plumbing,21.86,30.45,48.75,63340,16390,1380,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",8,66,https://tradesjobs.now/pay/plumbing/ohio,https://tradesjobs.now/licenses/plumbing/ohio
+OH,Ohio,welding,18.75,24.2,33.9,50340,20330,2050,none,Ohio Department of Transportation (ODOT),4,66,https://tradesjobs.now/pay/welding/ohio,https://tradesjobs.now/licenses/welding/ohio
+OH,Ohio,lineworker,23.94,36.66,51.5,76250,8180,710,none,,0,66,https://tradesjobs.now/pay/lineworker/ohio,https://tradesjobs.now/licenses/lineworker
