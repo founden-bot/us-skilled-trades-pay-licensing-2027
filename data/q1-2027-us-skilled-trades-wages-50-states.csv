@@ -1,0 +1,460 @@
+state_code,state_name,trade,trade_label,bls_p10_hr,bls_p25_hr,bls_median_hr,bls_p75_hr,bls_p90_hr,bls_annual_median,bls_employment,license_regulated_by,license_authority,license_url,pay_url
+AL,Alabama,electrician,Electrician,18.09,22.17,26.78,30.98,37.61,55702,10900,state,Alabama Electrical Contractors Board (AECB),https://tradesjobs.now/licenses/electrician/alabama,https://tradesjobs.now/pay/electrician/alabama
+AL,Alabama,hvac,HVAC Technician,17.56,19.39,23.26,28.86,31.58,48381,8260,state,"Alabama Board of Heating, Air Conditioning and Refrigeration Contractors (HACR)",https://tradesjobs.now/licenses/hvac/alabama,https://tradesjobs.now/pay/hvac/alabama
+AL,Alabama,plumbing,Plumber and Pipefitter,18.14,22.63,28.21,31.12,36.87,58677,6950,state,Alabama Plumbers and Gas Fitters Examining Board (PGFB),https://tradesjobs.now/licenses/plumbing/alabama,https://tradesjobs.now/pay/plumbing/alabama
+AL,Alabama,welding,Welder and Fabricator,17.65,19.27,23.31,28.91,32.12,48485,12450,none,Alabama Department of Transportation (ALDOT),https://tradesjobs.now/licenses/welding/alabama,https://tradesjobs.now/pay/welding/alabama
+AL,Alabama,maintenance,Maintenance Technician and Millwright,16.64,20.3,25.24,32.11,39.37,52499,36330,,,,https://tradesjobs.now/pay/maintenance/alabama
+AL,Alabama,lineworker,Lineworker,22.06,26.28,36.3,46.76,50.09,75504,4260,,,,https://tradesjobs.now/pay/lineworker/alabama
+AL,Alabama,construction-trades,Construction Trades,17.22,19.32,22.95,27.42,30.93,47736,24760,,,,https://tradesjobs.now/pay/construction-trades/alabama
+AL,Alabama,mechanic,"Auto, Diesel and Equipment Mechanic",16.59,20.36,25.38,32.34,37.75,52790,19810,none,,https://tradesjobs.now/licenses/mechanic/alabama,https://tradesjobs.now/pay/mechanic/alabama
+AL,Alabama,apprenticeship,Apprenticeships and Helpers,13.39,15.56,17.77,20.94,22.69,36962,5650,,,,https://tradesjobs.now/pay/apprenticeship/alabama
+AK,Alaska,electrician,Electrician,28.09,32.11,43,50.75,59.23,89440,1870,state,"Alaska Department of Labor and Workforce Development, Mechanical Inspection (DOLWD)",https://tradesjobs.now/licenses/electrician/alaska,https://tradesjobs.now/pay/electrician/alaska
+AK,Alaska,hvac,HVAC Technician,23.36,28.22,37.23,49.12,50.55,77438,610,state,"Alaska Department of Commerce, Community, and Economic Development, Mechanical Administrators (Division of Corporations, Business and Professional Licensing)",https://tradesjobs.now/licenses/hvac/alaska,https://tradesjobs.now/pay/hvac/alaska
+AK,Alaska,plumbing,Plumber and Pipefitter,25.83,35.4,45.15,49.44,58.97,93912,1200,state,"Alaska Department of Labor and Workforce Development, Mechanical Inspection (DOLWD)",https://tradesjobs.now/licenses/plumbing/alaska,https://tradesjobs.now/pay/plumbing/alaska
+AK,Alaska,welding,Welder and Fabricator,23.88,29.46,38.87,47.36,52.85,80850,790,,,,https://tradesjobs.now/pay/welding/alaska
+AK,Alaska,maintenance,Maintenance Technician and Millwright,19.02,23.66,30.6,38.67,45.16,63648,5790,,,,https://tradesjobs.now/pay/maintenance/alaska
+AK,Alaska,lineworker,Lineworker,26.12,32.1,45.58,51.84,62.35,94806,880,,,,https://tradesjobs.now/pay/lineworker/alaska
+AK,Alaska,construction-trades,Construction Trades,25.81,30.48,36.43,45.98,51.1,75774,7230,,,,https://tradesjobs.now/pay/construction-trades/alaska
+AK,Alaska,mechanic,"Auto, Diesel and Equipment Mechanic",23.38,28.06,35.21,43.73,50.78,73237,3710,,,,https://tradesjobs.now/pay/mechanic/alaska
+AK,Alaska,apprenticeship,Apprenticeships and Helpers,15.69,18.08,22.01,23.71,28.56,45781,740,,,,https://tradesjobs.now/pay/apprenticeship/alaska
+AZ,Arizona,electrician,Electrician,21.89,23.25,29.36,37.05,43.08,61069,21140,state,Arizona Registrar of Contractors (ROC),https://tradesjobs.now/licenses/electrician/arizona,https://tradesjobs.now/pay/electrician/arizona
+AZ,Arizona,hvac,HVAC Technician,18.25,22.68,28.56,35.49,38.54,59405,10860,state,Arizona Registrar of Contractors (ROC),https://tradesjobs.now/licenses/hvac/arizona,https://tradesjobs.now/pay/hvac/arizona
+AZ,Arizona,plumbing,Plumber and Pipefitter,21.94,23.84,29.84,38.27,48.13,62067,11810,state,Arizona Registrar of Contractors (ROC),https://tradesjobs.now/licenses/plumbing/arizona,https://tradesjobs.now/pay/plumbing/arizona
+AZ,Arizona,welding,Welder and Fabricator,19.21,23.08,26.73,31.57,39.08,55598,7270,none,Arizona Department of Transportation (ADOT),https://tradesjobs.now/licenses/welding/arizona,https://tradesjobs.now/pay/welding/arizona
+AZ,Arizona,maintenance,Maintenance Technician and Millwright,17.39,19.57,24.33,31.8,38.31,50606,44910,,,,https://tradesjobs.now/pay/maintenance/arizona
+AZ,Arizona,lineworker,Lineworker,22.65,26.66,33.84,45.42,57.95,70387,4150,,,,https://tradesjobs.now/pay/lineworker/arizona
+AZ,Arizona,construction-trades,Construction Trades,19.71,22.99,27.3,31.23,36.45,56784,57180,,,,https://tradesjobs.now/pay/construction-trades/arizona
+AZ,Arizona,mechanic,"Auto, Diesel and Equipment Mechanic",17.4,21.37,28.03,34.43,39.48,58302,28580,none,,https://tradesjobs.now/licenses/mechanic/arizona,https://tradesjobs.now/pay/mechanic/arizona
+AZ,Arizona,apprenticeship,Apprenticeships and Helpers,17.34,18.81,21.72,24.61,28.49,45178,3470,,,,https://tradesjobs.now/pay/apprenticeship/arizona
+AR,Arkansas,electrician,Electrician,16.79,18.54,23.59,29.99,35.8,49067,7500,state,"Arkansas Board of Electrical Examiners, Department of Labor and Licensing",https://tradesjobs.now/licenses/electrician/arkansas,https://tradesjobs.now/pay/electrician/arkansas
+AR,Arkansas,hvac,HVAC Technician,17.81,20.59,23.13,28.73,33.31,48110,4960,state,"Heating, Ventilation, Air Conditioning and Refrigeration (HVACR) Licensing Board, Arkansas Department of Labor and Licensing",https://tradesjobs.now/licenses/hvac/arkansas,https://tradesjobs.now/pay/hvac/arkansas
+AR,Arkansas,plumbing,Plumber and Pipefitter,16.06,18.82,23.39,29.12,33.11,48651,3370,state,"Arkansas Department of Health, State Committee of Plumbing Examiners",https://tradesjobs.now/licenses/plumbing/arkansas,https://tradesjobs.now/pay/plumbing/arkansas
+AR,Arkansas,welding,Welder and Fabricator,17.97,20.65,23.06,26.58,30.21,47965,6150,,,,https://tradesjobs.now/pay/welding/arkansas
+AR,Arkansas,maintenance,Maintenance Technician and Millwright,15.18,18.48,23.41,29.35,34,48693,20590,,,,https://tradesjobs.now/pay/maintenance/arkansas
+AR,Arkansas,lineworker,Lineworker,20.24,25.43,35.21,46.34,52.76,73237,3200,,,,https://tradesjobs.now/pay/lineworker/arkansas
+AR,Arkansas,construction-trades,Construction Trades,16.89,18.61,21.95,25.39,29.22,45656,16920,,,,https://tradesjobs.now/pay/construction-trades/arkansas
+AR,Arkansas,mechanic,"Auto, Diesel and Equipment Mechanic",15.84,19.02,23.82,29.51,34.93,49546,12590,,,,https://tradesjobs.now/pay/mechanic/arkansas
+AR,Arkansas,apprenticeship,Apprenticeships and Helpers,12.21,14.75,17.22,19.98,22.51,35818,2070,,,,https://tradesjobs.now/pay/apprenticeship/arkansas
+CA,California,electrician,Electrician,22.5,28.5,36.62,49.52,67.47,76170,73310,state,"California Department of Industrial Relations, Division of Labor Standards Enforcement, Electrician Certification Unit (DIR/DLSE), and Contractors State License Board (CSLB) for contractors",https://tradesjobs.now/licenses/electrician/california,https://tradesjobs.now/pay/electrician/california
+CA,California,hvac,HVAC Technician,22.57,28.02,34.88,43.65,52.44,72550,35130,state,Contractors State License Board (CSLB),https://tradesjobs.now/licenses/hvac/california,https://tradesjobs.now/pay/hvac/california
+CA,California,plumbing,Plumber and Pipefitter,22.76,28.36,35.01,48.17,63.03,72821,47660,state,Contractors State License Board (CSLB),https://tradesjobs.now/licenses/plumbing/california,https://tradesjobs.now/pay/plumbing/california
+CA,California,welding,Welder and Fabricator,21.4,23.31,27.91,33.85,39.4,58053,26060,local,California Department of Transportation (Caltrans),https://tradesjobs.now/licenses/welding/california,https://tradesjobs.now/pay/welding/california
+CA,California,maintenance,Maintenance Technician and Millwright,19.22,22.98,28.85,36.14,41.52,60008,176250,,,,https://tradesjobs.now/pay/maintenance/california
+CA,California,lineworker,Lineworker,33.07,41.75,49.08,62.22,76.94,102086,17740,,,,https://tradesjobs.now/pay/lineworker/california
+CA,California,construction-trades,Construction Trades,22.29,26.85,33.96,44.48,56.8,70637,274770,,,,https://tradesjobs.now/pay/construction-trades/california
+CA,California,mechanic,"Auto, Diesel and Equipment Mechanic",19.56,24.77,33.1,40.36,47.61,68848,106440,state,California Bureau of Automotive Repair (BAR),https://tradesjobs.now/licenses/mechanic/california,https://tradesjobs.now/pay/mechanic/california
+CA,California,apprenticeship,Apprenticeships and Helpers,17.73,19.68,22.91,27.5,31.61,47653,22140,,,,https://tradesjobs.now/pay/apprenticeship/california
+CO,Colorado,electrician,Electrician,21.88,23.5,29.92,37.73,45.27,62234,17010,state,"Colorado State Electrical Board, Division of Professions and Occupations, Department of Regulatory Agencies (DORA)",https://tradesjobs.now/licenses/electrician/colorado,https://tradesjobs.now/pay/electrician/colorado
+CO,Colorado,hvac,HVAC Technician,23.18,27.91,31.35,39.43,49.83,65208,8940,local,,https://tradesjobs.now/licenses/hvac/colorado,https://tradesjobs.now/pay/hvac/colorado
+CO,Colorado,plumbing,Plumber and Pipefitter,22.97,25.18,30.4,37.86,48.19,63232,10080,state,"Colorado State Plumbing Board, Division of Professions and Occupations, Department of Regulatory Agencies (DORA)",https://tradesjobs.now/licenses/plumbing/colorado,https://tradesjobs.now/pay/plumbing/colorado
+CO,Colorado,welding,Welder and Fabricator,21.2,23.01,28.17,33.43,38.32,58594,4970,none,Colorado Department of Transportation (CDOT),https://tradesjobs.now/licenses/welding/colorado,https://tradesjobs.now/pay/welding/colorado
+CO,Colorado,maintenance,Maintenance Technician and Millwright,19.4,22.67,27.11,34.66,39.55,56389,31160,,,,https://tradesjobs.now/pay/maintenance/colorado
+CO,Colorado,lineworker,Lineworker,24.3,29.76,40.49,52.58,60.91,84219,4000,,,,https://tradesjobs.now/pay/lineworker/colorado
+CO,Colorado,construction-trades,Construction Trades,22.21,24.44,29.1,34.38,38.51,60528,42560,,,,https://tradesjobs.now/pay/construction-trades/colorado
+CO,Colorado,mechanic,"Auto, Diesel and Equipment Mechanic",20.25,24.59,31.9,38.94,45.92,66352,20960,none,,https://tradesjobs.now/licenses/mechanic/colorado,https://tradesjobs.now/pay/mechanic/colorado
+CO,Colorado,apprenticeship,Apprenticeships and Helpers,18.1,19.56,22.82,25.32,28.01,47466,1860,,,,https://tradesjobs.now/pay/apprenticeship/colorado
+CT,Connecticut,electrician,Electrician,22.92,27.91,37.28,45.71,50.13,77542,7710,state,"Connecticut Department of Consumer Protection, Occupational and Professional Licensing (DCP)",https://tradesjobs.now/licenses/electrician/connecticut,https://tradesjobs.now/pay/electrician/connecticut
+CT,Connecticut,hvac,HVAC Technician,21.77,29.02,36.83,41.66,48.15,76606,3800,state,"Connecticut Department of Consumer Protection, Occupational and Professional Licensing (DCP)",https://tradesjobs.now/licenses/hvac/connecticut,https://tradesjobs.now/pay/hvac/connecticut
+CT,Connecticut,plumbing,Plumber and Pipefitter,21.96,27.68,37.16,45.4,49.52,77293,5410,state,"Connecticut Department of Consumer Protection, Occupational and Professional Licensing (DCP)",https://tradesjobs.now/licenses/plumbing/connecticut,https://tradesjobs.now/pay/plumbing/connecticut
+CT,Connecticut,welding,Welder and Fabricator,20.96,23.68,31.19,39.23,42.3,64875,1790,,,,https://tradesjobs.now/pay/welding/connecticut
+CT,Connecticut,maintenance,Maintenance Technician and Millwright,19.03,22.66,28.8,35.62,40.63,59904,14580,,,,https://tradesjobs.now/pay/maintenance/connecticut
+CT,Connecticut,lineworker,Lineworker,30.04,40.5,50.45,61.97,64.48,104936,1440,,,,https://tradesjobs.now/pay/lineworker/connecticut
+CT,Connecticut,construction-trades,Construction Trades,22.84,27.1,32.08,40.77,45.45,66726,14540,,,,https://tradesjobs.now/pay/construction-trades/connecticut
+CT,Connecticut,mechanic,"Auto, Diesel and Equipment Mechanic",19.3,23.98,31.11,37.07,40.17,64709,10900,,,,https://tradesjobs.now/pay/mechanic/connecticut
+CT,Connecticut,apprenticeship,Apprenticeships and Helpers,16.74,19.48,23.07,29.41,36.03,47986,2230,,,,https://tradesjobs.now/pay/apprenticeship/connecticut
+DE,Delaware,electrician,Electrician,18.4,23.1,30.63,43.52,50.64,63710,2260,state,"Delaware Board of Electrical Examiners, Division of Professional Regulation",https://tradesjobs.now/licenses/electrician/delaware,https://tradesjobs.now/pay/electrician/delaware
+DE,Delaware,hvac,HVAC Technician,21.64,25.51,29.96,36.89,46.93,62317,1730,state,"Delaware Board of Plumbing and HVACR Examiners, Division of Professional Regulation",https://tradesjobs.now/licenses/hvac/delaware,https://tradesjobs.now/pay/hvac/delaware
+DE,Delaware,plumbing,Plumber and Pipefitter,19.71,24.93,31.11,37.42,45.93,64709,1590,state,"Delaware Board of Plumbing and HVACR Examiners, Division of Professional Regulation",https://tradesjobs.now/licenses/plumbing/delaware,https://tradesjobs.now/pay/plumbing/delaware
+DE,Delaware,welding,Welder and Fabricator,21.9,23.96,27.54,29.63,36.33,57283,600,,,,https://tradesjobs.now/pay/welding/delaware
+DE,Delaware,maintenance,Maintenance Technician and Millwright,18.18,21.64,26.23,33.16,39.92,54558,4290,,,,https://tradesjobs.now/pay/maintenance/delaware
+DE,Delaware,lineworker,Lineworker,20.72,32.37,45.4,47.49,53.61,94432,640,,,,https://tradesjobs.now/pay/lineworker/delaware
+DE,Delaware,construction-trades,Construction Trades,20.15,23.04,27.98,33.54,39.3,58198,5950,,,,https://tradesjobs.now/pay/construction-trades/delaware
+DE,Delaware,mechanic,"Auto, Diesel and Equipment Mechanic",19.49,23.94,29.52,35.66,40.01,61402,3120,,,,https://tradesjobs.now/pay/mechanic/delaware
+DE,Delaware,apprenticeship,Apprenticeships and Helpers,15,16.48,19.13,22.66,27.96,39790,880,,,,https://tradesjobs.now/pay/apprenticeship/delaware
+DC,District of Columbia,electrician,Electrician,24.97,29.44,37.97,58.68,60.48,78978,2440,state,"District of Columbia Department of Licensing and Consumer Protection, Board of Industrial Trades (DLCP)",https://tradesjobs.now/licenses/electrician/district-of-columbia,https://tradesjobs.now/pay/electrician/district-of-columbia
+DC,District of Columbia,hvac,HVAC Technician,24.01,37.37,40.57,49.01,52.04,84386,400,state,"District of Columbia Department of Licensing and Consumer Protection, Board of Industrial Trades (DLCP)",https://tradesjobs.now/licenses/hvac/district-of-columbia,https://tradesjobs.now/pay/hvac/district-of-columbia
+DC,District of Columbia,plumbing,Plumber and Pipefitter,25.15,35.88,48.57,55,56.34,101026,1010,state,"District of Columbia Department of Licensing and Consumer Protection, Board of Industrial Trades (DLCP)",https://tradesjobs.now/licenses/plumbing/district-of-columbia,https://tradesjobs.now/pay/plumbing/district-of-columbia
+DC,District of Columbia,welding,Welder and Fabricator,23.27,24.09,28.93,36.34,36.34,60174,280,,,,https://tradesjobs.now/pay/welding/district-of-columbia
+DC,District of Columbia,maintenance,Maintenance Technician and Millwright,20.37,23.86,29.44,36.98,41,61235,5140,,,,https://tradesjobs.now/pay/maintenance/district-of-columbia
+DC,District of Columbia,lineworker,Lineworker,25.91,38.81,46.95,47.57,52.64,97656,650,,,,https://tradesjobs.now/pay/lineworker/district-of-columbia
+DC,District of Columbia,construction-trades,Construction Trades,22.76,27.59,30.94,37.17,41.06,64355,3490,,,,https://tradesjobs.now/pay/construction-trades/district-of-columbia
+DC,District of Columbia,mechanic,"Auto, Diesel and Equipment Mechanic",23.62,27.57,32.86,37.68,44.2,68349,550,,,,https://tradesjobs.now/pay/mechanic/district-of-columbia
+DC,District of Columbia,apprenticeship,Apprenticeships and Helpers,19.62,19.87,23.62,25.86,31.89,49130,440,,,,https://tradesjobs.now/pay/apprenticeship/district-of-columbia
+FL,Florida,electrician,Electrician,18.36,22.91,27.52,29.76,37.1,57242,49700,state-and-local,"Department of Business and Professional Regulation, Electrical Contractors' Licensing Board (DBPR ECLB)",https://tradesjobs.now/licenses/electrician/florida,https://tradesjobs.now/pay/electrician/florida
+FL,Florida,hvac,HVAC Technician,18.45,22.51,27.24,30.59,37.6,56659,39160,state-and-local,"Department of Business and Professional Regulation, Construction Industry Licensing Board (DBPR CILB)",https://tradesjobs.now/licenses/hvac/florida,https://tradesjobs.now/pay/hvac/florida
+FL,Florida,plumbing,Plumber and Pipefitter,18.72,22.7,25.44,30.2,35.39,52915,29260,state-and-local,"Department of Business and Professional Regulation, Construction Industry Licensing Board (DBPR CILB)",https://tradesjobs.now/licenses/plumbing/florida,https://tradesjobs.now/pay/plumbing/florida
+FL,Florida,welding,Welder and Fabricator,18.85,22.34,24.35,29.14,33.84,50648,16420,none,Florida Department of Transportation (FDOT),https://tradesjobs.now/licenses/welding/florida,https://tradesjobs.now/pay/welding/florida
+FL,Florida,maintenance,Maintenance Technician and Millwright,16.65,18.89,23.05,28.74,33.86,47944,132010,,,,https://tradesjobs.now/pay/maintenance/florida
+FL,Florida,lineworker,Lineworker,21.12,26.31,34.26,42.59,50.94,71261,12180,,,,https://tradesjobs.now/pay/lineworker/florida
+FL,Florida,construction-trades,Construction Trades,17.48,20.31,23.5,27.89,31.35,48880,150120,,,,https://tradesjobs.now/pay/construction-trades/florida
+FL,Florida,mechanic,"Auto, Diesel and Equipment Mechanic",16.16,19.96,25.76,33.09,38.21,53581,74070,state,Florida Department of Agriculture and Consumer Services (FDACS),https://tradesjobs.now/licenses/mechanic/florida,https://tradesjobs.now/pay/mechanic/florida
+FL,Florida,apprenticeship,Apprenticeships and Helpers,15.75,17.18,18.65,21.73,23.63,38792,19940,,,,https://tradesjobs.now/pay/apprenticeship/florida
+GA,Georgia,electrician,Electrician,17.88,22.43,28.04,36.77,40.39,58323,21650,state-and-local,"Georgia State Construction Industry Licensing Board, Division of Electrical Contractors (Secretary of State, Professional Licensing Boards)",https://tradesjobs.now/licenses/electrician/georgia,https://tradesjobs.now/pay/electrician/georgia
+GA,Georgia,hvac,HVAC Technician,17.78,22.24,27.11,31.82,38.05,56389,12290,state-and-local,"Georgia State Construction Industry Licensing Board, Division of Conditioned Air Contractors (Secretary of State, Professional Licensing Boards)",https://tradesjobs.now/licenses/hvac/georgia,https://tradesjobs.now/pay/hvac/georgia
+GA,Georgia,plumbing,Plumber and Pipefitter,18.12,21.7,27.5,33,38.82,57200,8930,state,"Georgia State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers (Secretary of State, Professional Licensing Boards)",https://tradesjobs.now/licenses/plumbing/georgia,https://tradesjobs.now/pay/plumbing/georgia
+GA,Georgia,welding,Welder and Fabricator,18.29,21.23,23.28,28,31.33,48422,13130,none,Georgia Department of Transportation (GDOT),https://tradesjobs.now/licenses/welding/georgia,https://tradesjobs.now/pay/welding/georgia
+GA,Georgia,maintenance,Maintenance Technician and Millwright,16.95,20.14,24.87,31.47,36.74,51730,67340,,,,https://tradesjobs.now/pay/maintenance/georgia
+GA,Georgia,lineworker,Lineworker,21.84,25.94,33.68,41.37,52.52,70054,8490,,,,https://tradesjobs.now/pay/lineworker/georgia
+GA,Georgia,construction-trades,Construction Trades,17.59,20,23.56,28.19,31.38,49005,39370,,,,https://tradesjobs.now/pay/construction-trades/georgia
+GA,Georgia,mechanic,"Auto, Diesel and Equipment Mechanic",17.18,21.24,26.85,34.23,40.21,55848,39250,state-and-local,Georgia Clean Air Force (Georgia EPD),https://tradesjobs.now/licenses/mechanic/georgia,https://tradesjobs.now/pay/mechanic/georgia
+GA,Georgia,apprenticeship,Apprenticeships and Helpers,13.57,16.07,18.48,21.8,25.18,38438,8770,,,,https://tradesjobs.now/pay/apprenticeship/georgia
+HI,Hawaii,electrician,Electrician,21.99,33.88,46.38,58.05,59.9,96470,3070,state,"Department of Commerce and Consumer Affairs, Board of Electricians and Plumbers (DCCA)",https://tradesjobs.now/licenses/electrician/hawaii,https://tradesjobs.now/pay/electrician/hawaii
+HI,Hawaii,hvac,HVAC Technician,20.73,26.75,31.47,37.11,47.8,65458,1300,state,"Department of Commerce and Consumer Affairs, Contractors License Board (CLB)",https://tradesjobs.now/licenses/hvac/hawaii,https://tradesjobs.now/pay/hvac/hawaii
+HI,Hawaii,plumbing,Plumber and Pipefitter,22.96,29.6,37.53,47.09,54.47,78062,2500,state,"Department of Commerce and Consumer Affairs, Board of Electricians and Plumbers (DCCA)",https://tradesjobs.now/licenses/plumbing/hawaii,https://tradesjobs.now/pay/plumbing/hawaii
+HI,Hawaii,welding,Welder and Fabricator,24.04,30.31,37.98,43.67,48.18,78998,520,,,,https://tradesjobs.now/pay/welding/hawaii
+HI,Hawaii,maintenance,Maintenance Technician and Millwright,18.56,23.01,28.73,35.72,39.74,59758,8940,,,,https://tradesjobs.now/pay/maintenance/hawaii
+HI,Hawaii,lineworker,Lineworker,31.1,36.51,46.4,63.41,66.17,96512,1280,,,,https://tradesjobs.now/pay/lineworker/hawaii
+HI,Hawaii,construction-trades,Construction Trades,24.4,30.62,39.97,52.55,56.93,83138,12550,,,,https://tradesjobs.now/pay/construction-trades/hawaii
+HI,Hawaii,mechanic,"Auto, Diesel and Equipment Mechanic",17.94,21.74,29.1,37.22,41.31,60528,3930,,,,https://tradesjobs.now/pay/mechanic/hawaii
+HI,Hawaii,apprenticeship,Apprenticeships and Helpers,17.07,19.93,23.13,27.7,29.78,48110,890,,,,https://tradesjobs.now/pay/apprenticeship/hawaii
+ID,Idaho,electrician,Electrician,18.67,23.26,30.29,39.44,45.9,63003,5690,state,"Idaho Division of Occupational and Professional Licenses, Idaho Electrical Board (DOPL)",https://tradesjobs.now/licenses/electrician/idaho,https://tradesjobs.now/pay/electrician/idaho
+ID,Idaho,hvac,HVAC Technician,18.59,22.71,27.04,32.23,38.84,56243,4550,state,"Idaho Division of Occupational and Professional Licenses, HVAC Board (DOPL)",https://tradesjobs.now/licenses/hvac/idaho,https://tradesjobs.now/pay/hvac/idaho
+ID,Idaho,plumbing,Plumber and Pipefitter,18.96,22.21,25.18,33.48,39.72,52374,3090,state,"Idaho Division of Occupational and Professional Licenses, State Plumbing Board (DOPL)",https://tradesjobs.now/licenses/plumbing/idaho,https://tradesjobs.now/pay/plumbing/idaho
+ID,Idaho,welding,Welder and Fabricator,19.41,22.17,24.3,28.54,34.03,50544,3300,,,,https://tradesjobs.now/pay/welding/idaho
+ID,Idaho,maintenance,Maintenance Technician and Millwright,17.88,21.03,25.47,32.3,38.09,52978,11530,,,,https://tradesjobs.now/pay/maintenance/idaho
+ID,Idaho,lineworker,Lineworker,25.88,32.74,51.44,61.13,62.71,106995,1160,,,,https://tradesjobs.now/pay/lineworker/idaho
+ID,Idaho,construction-trades,Construction Trades,17.84,21.74,25.94,31.55,36.84,53955,21780,,,,https://tradesjobs.now/pay/construction-trades/idaho
+ID,Idaho,mechanic,"Auto, Diesel and Equipment Mechanic",17.63,21.32,26.33,32.84,38.42,54766,8180,,,,https://tradesjobs.now/pay/mechanic/idaho
+ID,Idaho,apprenticeship,Apprenticeships and Helpers,14.08,17.29,20.47,24.21,25.73,42578,890,,,,https://tradesjobs.now/pay/apprenticeship/idaho
+IL,Illinois,electrician,Electrician,23.67,35.35,47.87,56.47,59.45,99570,23120,local,,https://tradesjobs.now/licenses/electrician/illinois,https://tradesjobs.now/pay/electrician/illinois
+IL,Illinois,hvac,HVAC Technician,22.45,28.94,37.21,46.17,56.51,77397,9740,local,,https://tradesjobs.now/licenses/hvac/illinois,https://tradesjobs.now/pay/hvac/illinois
+IL,Illinois,plumbing,Plumber and Pipefitter,24.16,34.65,48.05,57.72,60.79,99944,16750,state,"Illinois Department of Public Health (IDPH), Plumbing Program",https://tradesjobs.now/licenses/plumbing/illinois,https://tradesjobs.now/pay/plumbing/illinois
+IL,Illinois,welding,Welder and Fabricator,18.7,22.36,24.67,29.58,36.89,51314,16260,none,Illinois Department of Transportation (IDOT),https://tradesjobs.now/licenses/welding/illinois,https://tradesjobs.now/pay/welding/illinois
+IL,Illinois,maintenance,Maintenance Technician and Millwright,17.92,22.09,28.49,35.31,40.86,59259,81420,,,,https://tradesjobs.now/pay/maintenance/illinois
+IL,Illinois,lineworker,Lineworker,22.5,32.73,47,53.78,61.42,97760,5550,,,,https://tradesjobs.now/pay/lineworker/illinois
+IL,Illinois,construction-trades,Construction Trades,21.32,27.71,39.63,50.33,55.65,82430,59880,,,,https://tradesjobs.now/pay/construction-trades/illinois
+IL,Illinois,mechanic,"Auto, Diesel and Equipment Mechanic",17.09,20.34,27.67,37.15,44.79,57554,44300,state-and-local,Illinois Department of Transportation (IDOT),https://tradesjobs.now/licenses/mechanic/illinois,https://tradesjobs.now/pay/mechanic/illinois
+IL,Illinois,apprenticeship,Apprenticeships and Helpers,15,16.76,19.12,23.21,27.97,39770,1780,,,,https://tradesjobs.now/pay/apprenticeship/illinois
+IN,Indiana,electrician,Electrician,20.76,24.04,32.93,43.89,47.75,68494,19020,local,,https://tradesjobs.now/licenses/electrician/indiana,https://tradesjobs.now/pay/electrician/indiana
+IN,Indiana,hvac,HVAC Technician,19.45,23.33,29.05,38.09,47.02,60424,8530,local,,https://tradesjobs.now/licenses/hvac/indiana,https://tradesjobs.now/pay/hvac/indiana
+IN,Indiana,plumbing,Plumber and Pipefitter,22.54,27.89,36.69,46.52,49.29,76315,11280,state,"Indiana Plumbing Commission, Indiana Professional Licensing Agency (PLA)",https://tradesjobs.now/licenses/plumbing/indiana,https://tradesjobs.now/pay/plumbing/indiana
+IN,Indiana,welding,Welder and Fabricator,18.46,21.94,23.91,29.19,36,49733,13280,none,Indiana Department of Transportation (INDOT),https://tradesjobs.now/licenses/welding/indiana,https://tradesjobs.now/pay/welding/indiana
+IN,Indiana,maintenance,Maintenance Technician and Millwright,18.02,21.61,26.98,33.24,38.75,56118,52980,,,,https://tradesjobs.now/pay/maintenance/indiana
+IN,Indiana,lineworker,Lineworker,21.94,27.27,37.42,50.43,54.69,77834,4120,,,,https://tradesjobs.now/pay/lineworker/indiana
+IN,Indiana,construction-trades,Construction Trades,21.3,24.12,31.03,38.81,45.51,64542,48200,,,,https://tradesjobs.now/pay/construction-trades/indiana
+IN,Indiana,mechanic,"Auto, Diesel and Equipment Mechanic",17.84,21.1,26.63,33.11,38.74,55390,28450,none,,https://tradesjobs.now/licenses/mechanic/indiana,https://tradesjobs.now/pay/mechanic/indiana
+IN,Indiana,apprenticeship,Apprenticeships and Helpers,14.62,16.41,18.48,22.65,26.43,38438,3190,,,,https://tradesjobs.now/pay/apprenticeship/indiana
+IA,Iowa,electrician,Electrician,19.12,22.31,29.26,38.45,43.02,60861,10310,state,"Iowa Electrical Examining Board, Iowa Division of Labor/DIAL (Department of Inspections, Appeals, and Licensing)",https://tradesjobs.now/licenses/electrician/iowa,https://tradesjobs.now/pay/electrician/iowa
+IA,Iowa,hvac,HVAC Technician,20.69,23.34,29.17,36.51,41.48,60674,3840,state,"Iowa Plumbing and Mechanical Systems Board (PMSB), DIAL",https://tradesjobs.now/licenses/hvac/iowa,https://tradesjobs.now/pay/hvac/iowa
+IA,Iowa,plumbing,Plumber and Pipefitter,21.88,24.95,30.72,41.02,46.87,63898,5730,state,"Iowa Plumbing and Mechanical Systems Board (PMSB), DIAL",https://tradesjobs.now/licenses/plumbing/iowa,https://tradesjobs.now/pay/plumbing/iowa
+IA,Iowa,welding,Welder and Fabricator,21.92,23.2,26.49,28.94,31.37,55099,9270,,,,https://tradesjobs.now/pay/welding/iowa
+IA,Iowa,maintenance,Maintenance Technician and Millwright,18.7,22.43,27.42,32.92,37.65,57034,24140,,,,https://tradesjobs.now/pay/maintenance/iowa
+IA,Iowa,lineworker,Lineworker,23.44,30.34,39.81,48.82,51.64,82805,2210,,,,https://tradesjobs.now/pay/lineworker/iowa
+IA,Iowa,construction-trades,Construction Trades,20.18,23.2,28.02,32.85,37.9,58282,18800,,,,https://tradesjobs.now/pay/construction-trades/iowa
+IA,Iowa,mechanic,"Auto, Diesel and Equipment Mechanic",18.31,21.71,27.79,34.13,38.53,57803,14570,,,,https://tradesjobs.now/pay/mechanic/iowa
+IA,Iowa,apprenticeship,Apprenticeships and Helpers,14.57,16.65,19.11,22.89,27.2,39749,1810,,,,https://tradesjobs.now/pay/apprenticeship/iowa
+KS,Kansas,electrician,Electrician,20.51,24.67,31.66,38.73,46.55,65853,6350,local,,https://tradesjobs.now/licenses/electrician/kansas,https://tradesjobs.now/pay/electrician/kansas
+KS,Kansas,hvac,HVAC Technician,20.99,23.57,29.07,35.02,40.14,60466,3770,local,,https://tradesjobs.now/licenses/hvac/kansas,https://tradesjobs.now/pay/hvac/kansas
+KS,Kansas,plumbing,Plumber and Pipefitter,18.81,23.67,31.36,40.8,52.54,65229,4590,local,,https://tradesjobs.now/licenses/plumbing/kansas,https://tradesjobs.now/pay/plumbing/kansas
+KS,Kansas,welding,Welder and Fabricator,18.17,21.74,23.75,28.46,32.06,49400,6370,,,,https://tradesjobs.now/pay/welding/kansas
+KS,Kansas,maintenance,Maintenance Technician and Millwright,17.53,20.98,26.59,32.54,40.29,55307,22310,,,,https://tradesjobs.now/pay/maintenance/kansas
+KS,Kansas,lineworker,Lineworker,22.29,29.67,42.77,52.36,57.93,88962,2140,,,,https://tradesjobs.now/pay/lineworker/kansas
+KS,Kansas,construction-trades,Construction Trades,18.36,21.33,25.31,31.02,40.77,52645,21760,,,,https://tradesjobs.now/pay/construction-trades/kansas
+KS,Kansas,mechanic,"Auto, Diesel and Equipment Mechanic",16.95,20.93,26.16,32.93,38.15,54413,11230,,,,https://tradesjobs.now/pay/mechanic/kansas
+KS,Kansas,apprenticeship,Apprenticeships and Helpers,13.77,17.05,19.81,22.4,24.52,41205,1610,,,,https://tradesjobs.now/pay/apprenticeship/kansas
+KY,Kentucky,electrician,Electrician,17.84,22.37,28.71,37.46,40.99,59717,11030,state,"Kentucky Department of Housing, Buildings and Construction (DHBC), Division of Building Code Enforcement",https://tradesjobs.now/licenses/electrician/kentucky,https://tradesjobs.now/pay/electrician/kentucky
+KY,Kentucky,hvac,HVAC Technician,18.65,22.97,28.18,32.47,38.47,58614,5100,state,"Kentucky Department of Housing, Buildings and Construction (DHBC), Division of HVAC",https://tradesjobs.now/licenses/hvac/kentucky,https://tradesjobs.now/pay/hvac/kentucky
+KY,Kentucky,plumbing,Plumber and Pipefitter,21.57,24.04,30.84,40.79,45.53,64147,6360,state,"Kentucky Department of Housing, Buildings and Construction (DHBC), Division of Plumbing",https://tradesjobs.now/licenses/plumbing/kentucky,https://tradesjobs.now/pay/plumbing/kentucky
+KY,Kentucky,welding,Welder and Fabricator,18.89,22.3,24.74,28.8,33.18,51459,6630,none,Kentucky Transportation Cabinet (KYTC),https://tradesjobs.now/licenses/welding/kentucky,https://tradesjobs.now/pay/welding/kentucky
+KY,Kentucky,maintenance,Maintenance Technician and Millwright,16.18,20.56,27.42,34.46,39.98,57034,37870,,,,https://tradesjobs.now/pay/maintenance/kentucky
+KY,Kentucky,lineworker,Lineworker,21.71,26.39,34.08,42.87,47.95,70886,4800,,,,https://tradesjobs.now/pay/lineworker/kentucky
+KY,Kentucky,construction-trades,Construction Trades,19.14,22.32,26.41,31.27,37.22,54933,24210,,,,https://tradesjobs.now/pay/construction-trades/kentucky
+KY,Kentucky,mechanic,"Auto, Diesel and Equipment Mechanic",15.51,18.67,24.33,30.52,36.64,50606,17570,none,,https://tradesjobs.now/licenses/mechanic/kentucky,https://tradesjobs.now/pay/mechanic/kentucky
+KY,Kentucky,apprenticeship,Apprenticeships and Helpers,15.62,17.21,19.82,22.09,23.73,41226,2550,,,,https://tradesjobs.now/pay/apprenticeship/kentucky
+LA,Louisiana,electrician,Electrician,18.63,23.51,29.59,35.02,39.33,61547,10550,state-and-local,Louisiana State Licensing Board for Contractors (LSLBC),https://tradesjobs.now/licenses/electrician/louisiana,https://tradesjobs.now/pay/electrician/louisiana
+LA,Louisiana,hvac,HVAC Technician,17.77,21.62,28.2,31.73,37.6,58656,5380,state-and-local,Louisiana State Licensing Board for Contractors (LSLBC),https://tradesjobs.now/licenses/hvac/louisiana,https://tradesjobs.now/pay/hvac/louisiana
+LA,Louisiana,plumbing,Plumber and Pipefitter,18.33,24.4,30.62,35.99,38.24,63690,8360,state,State Plumbing Board of Louisiana,https://tradesjobs.now/licenses/plumbing/louisiana,https://tradesjobs.now/pay/plumbing/louisiana
+LA,Louisiana,welding,Welder and Fabricator,20.58,24.36,29.93,37.17,39.3,62254,13690,none,Louisiana Department of Transportation and Development (LA DOTD),https://tradesjobs.now/licenses/welding/louisiana,https://tradesjobs.now/pay/welding/louisiana
+LA,Louisiana,maintenance,Maintenance Technician and Millwright,14.59,18.26,23.92,32.01,38.93,49754,31390,,,,https://tradesjobs.now/pay/maintenance/louisiana
+LA,Louisiana,lineworker,Lineworker,21.07,23.47,32.31,45.39,54.58,67205,3480,,,,https://tradesjobs.now/pay/lineworker/louisiana
+LA,Louisiana,construction-trades,Construction Trades,16.88,20.6,24,28.99,34.22,49920,27030,,,,https://tradesjobs.now/pay/construction-trades/louisiana
+LA,Louisiana,mechanic,"Auto, Diesel and Equipment Mechanic",16.24,19.66,25.86,32.92,38.13,53789,16160,state,Louisiana State Police (LSP),https://tradesjobs.now/licenses/mechanic/louisiana,https://tradesjobs.now/pay/mechanic/louisiana
+LA,Louisiana,apprenticeship,Apprenticeships and Helpers,12.94,15.28,18.05,21.77,24.24,37544,10100,,,,https://tradesjobs.now/pay/apprenticeship/louisiana
+ME,Maine,electrician,Electrician,26.05,30.25,36.24,40.57,55.63,75379,3780,state,"Maine Electricians' Examining Board, Office of Professional and Occupational Regulation (OPOR)",https://tradesjobs.now/licenses/electrician/maine,https://tradesjobs.now/pay/electrician/maine
+ME,Maine,hvac,HVAC Technician,22.64,27.52,30.37,36.98,39.47,63170,2250,state,"Maine Fuel Board, Office of Professional and Occupational Regulation (OPOR)",https://tradesjobs.now/licenses/hvac/maine,https://tradesjobs.now/pay/hvac/maine
+ME,Maine,plumbing,Plumber and Pipefitter,23.13,29.47,30.77,36.41,38.83,64002,2710,state,"Maine Plumbers' Examining Board, Office of Professional and Occupational Regulation (OPOR)",https://tradesjobs.now/licenses/plumbing/maine,https://tradesjobs.now/pay/plumbing/maine
+ME,Maine,welding,Welder and Fabricator,22.71,24.9,29.92,33.24,36.64,62234,1690,,,,https://tradesjobs.now/pay/welding/maine
+ME,Maine,maintenance,Maintenance Technician and Millwright,18.67,21.88,25.71,32.69,37.93,53477,7850,,,,https://tradesjobs.now/pay/maintenance/maine
+ME,Maine,lineworker,Lineworker,26.98,33.04,42.14,46.72,55.19,87651,1840,,,,https://tradesjobs.now/pay/lineworker/maine
+ME,Maine,construction-trades,Construction Trades,22.13,24.07,28.21,32.63,36.95,58677,12550,,,,https://tradesjobs.now/pay/construction-trades/maine
+ME,Maine,mechanic,"Auto, Diesel and Equipment Mechanic",20.45,23.42,27.24,33.06,37.81,56659,6260,,,,https://tradesjobs.now/pay/mechanic/maine
+ME,Maine,apprenticeship,Apprenticeships and Helpers,18.77,20.86,22.32,25.79,29.34,46426,1440,,,,https://tradesjobs.now/pay/apprenticeship/maine
+MD,Maryland,electrician,Electrician,22.33,27.73,35.33,46.16,56.91,73486,13690,state,"Maryland State Board of Electricians, Department of Labor",https://tradesjobs.now/licenses/electrician/maryland,https://tradesjobs.now/pay/electrician/maryland
+MD,Maryland,hvac,HVAC Technician,22.2,27.06,33.67,46.05,51.32,70034,8560,state,"Maryland State Board of Heating, Ventilation, Air-Conditioning, and Refrigeration Contractors (HVACR), Department of Labor",https://tradesjobs.now/licenses/hvac/maryland,https://tradesjobs.now/pay/hvac/maryland
+MD,Maryland,plumbing,Plumber and Pipefitter,21.94,26.34,31.44,45.62,52.13,65395,11420,state,"Maryland State Board of Plumbing, Department of Labor",https://tradesjobs.now/licenses/plumbing/maryland,https://tradesjobs.now/pay/plumbing/maryland
+MD,Maryland,welding,Welder and Fabricator,19.52,23.15,29,37.41,45.81,60320,2850,none,Maryland Department of Transportation State Highway Administration (MDOT SHA),https://tradesjobs.now/licenses/welding/maryland,https://tradesjobs.now/pay/welding/maryland
+MD,Maryland,maintenance,Maintenance Technician and Millwright,18.13,21.55,25.8,31.97,37.58,53664,28640,,,,https://tradesjobs.now/pay/maintenance/maryland
+MD,Maryland,lineworker,Lineworker,26.39,32.81,42.78,50.21,56.31,88982,4230,,,,https://tradesjobs.now/pay/lineworker/maryland
+MD,Maryland,construction-trades,Construction Trades,21.25,23.41,28.24,34.44,39.46,58739,31730,,,,https://tradesjobs.now/pay/construction-trades/maryland
+MD,Maryland,mechanic,"Auto, Diesel and Equipment Mechanic",17.78,21.9,30.14,37.72,41.57,62691,19060,state,Maryland State Police Automotive Safety Enforcement Division (MSP ASED),https://tradesjobs.now/licenses/mechanic/maryland,https://tradesjobs.now/pay/mechanic/maryland
+MD,Maryland,apprenticeship,Apprenticeships and Helpers,16.11,17.65,20.39,23.73,27.47,42411,4480,,,,https://tradesjobs.now/pay/apprenticeship/maryland
+MA,Massachusetts,electrician,Electrician,22.59,27.82,38.18,48.31,61.64,79414,17810,state,"Board of State Examiners of Electricians, Division of Professional Licensure (DPL)",https://tradesjobs.now/licenses/electrician/massachusetts,https://tradesjobs.now/pay/electrician/massachusetts
+MA,Massachusetts,hvac,HVAC Technician,24.44,29.36,37.16,45.71,49.23,77293,8200,state,"Office of Public Safety and Inspections (OPSI), Division of Occupational Licensure (refrigeration and pipefitter licenses); Department of Fire Services (oil burner technician)",https://tradesjobs.now/licenses/hvac/massachusetts,https://tradesjobs.now/pay/hvac/massachusetts
+MA,Massachusetts,plumbing,Plumber and Pipefitter,25.01,29.74,45.14,52.13,64.94,93891,13460,state,"Board of State Examiners of Plumbers and Gas Fitters, Division of Professional Licensure (DPL)",https://tradesjobs.now/licenses/plumbing/massachusetts,https://tradesjobs.now/pay/plumbing/massachusetts
+MA,Massachusetts,welding,Welder and Fabricator,22.94,25.81,30.08,35.6,40.11,62566,2830,none,Massachusetts Department of Transportation (MassDOT),https://tradesjobs.now/licenses/welding/massachusetts,https://tradesjobs.now/pay/welding/massachusetts
+MA,Massachusetts,maintenance,Maintenance Technician and Millwright,19.18,23.27,28.96,35.11,39.85,60237,36280,,,,https://tradesjobs.now/pay/maintenance/massachusetts
+MA,Massachusetts,lineworker,Lineworker,34.71,41.98,50.29,53.38,60.88,104603,4580,,,,https://tradesjobs.now/pay/lineworker/massachusetts
+MA,Massachusetts,construction-trades,Construction Trades,23.17,28.15,35.93,49.01,59.55,74734,44000,,,,https://tradesjobs.now/pay/construction-trades/massachusetts
+MA,Massachusetts,mechanic,"Auto, Diesel and Equipment Mechanic",19.63,24.33,31.88,39.66,46.84,66310,19200,state,Massachusetts Registry of Motor Vehicles (RMV),https://tradesjobs.now/licenses/mechanic/massachusetts,https://tradesjobs.now/pay/mechanic/massachusetts
+MA,Massachusetts,apprenticeship,Apprenticeships and Helpers,17.09,19.14,22.84,26.39,28.3,47507,2940,,,,https://tradesjobs.now/pay/apprenticeship/massachusetts
+MI,Michigan,electrician,Electrician,20.66,24.21,36.67,44.38,49.58,76274,23530,state,"Michigan Department of Licensing and Regulatory Affairs (LARA), Bureau of Construction Codes",https://tradesjobs.now/licenses/electrician/michigan,https://tradesjobs.now/pay/electrician/michigan
+MI,Michigan,hvac,HVAC Technician,19.33,23.09,29.26,37.4,45.81,60861,12590,state,"Michigan Department of Licensing and Regulatory Affairs (LARA), Bureau of Construction Codes",https://tradesjobs.now/licenses/hvac/michigan,https://tradesjobs.now/pay/hvac/michigan
+MI,Michigan,plumbing,Plumber and Pipefitter,22.38,27.93,38.56,45.86,49.73,80205,14120,state,"Michigan Department of Licensing and Regulatory Affairs (LARA), Bureau of Construction Codes, State Plumbing Board",https://tradesjobs.now/licenses/plumbing/michigan,https://tradesjobs.now/pay/plumbing/michigan
+MI,Michigan,welding,Welder and Fabricator,18.8,22.36,24.03,28.46,33.75,49982,13330,none,Michigan Department of Transportation (MDOT),https://tradesjobs.now/licenses/welding/michigan,https://tradesjobs.now/pay/welding/michigan
+MI,Michigan,maintenance,Maintenance Technician and Millwright,17.62,20.74,26.52,32.81,37.98,55162,61340,,,,https://tradesjobs.now/pay/maintenance/michigan
+MI,Michigan,lineworker,Lineworker,26.06,32.41,38.74,51.45,61.18,80579,5580,,,,https://tradesjobs.now/pay/lineworker/michigan
+MI,Michigan,construction-trades,Construction Trades,21.02,23.66,29.14,35.43,39.84,60611,52200,,,,https://tradesjobs.now/pay/construction-trades/michigan
+MI,Michigan,mechanic,"Auto, Diesel and Equipment Mechanic",18.76,22.54,27.96,33.26,38.83,58157,35160,state,Michigan Department of State (MDOS),https://tradesjobs.now/licenses/mechanic/michigan,https://tradesjobs.now/pay/mechanic/michigan
+MI,Michigan,apprenticeship,Apprenticeships and Helpers,15.88,18.13,21.16,24.06,26.51,44013,3420,,,,https://tradesjobs.now/pay/apprenticeship/michigan
+MN,Minnesota,electrician,Electrician,22.83,28.09,37.58,48.76,57.13,78166,14350,state,"Minnesota Department of Labor and Industry (DLI), Board of Electricity",https://tradesjobs.now/licenses/electrician/minnesota,https://tradesjobs.now/pay/electrician/minnesota
+MN,Minnesota,hvac,HVAC Technician,23.18,28.3,36.71,41.92,48.09,76357,4200,local,,https://tradesjobs.now/licenses/hvac/minnesota,https://tradesjobs.now/pay/hvac/minnesota
+MN,Minnesota,plumbing,Plumber and Pipefitter,23.42,29.4,45.39,52.29,58.2,94411,10720,state,"Minnesota Department of Labor and Industry (DLI), Plumbing Board",https://tradesjobs.now/licenses/plumbing/minnesota,https://tradesjobs.now/pay/plumbing/minnesota
+MN,Minnesota,welding,Welder and Fabricator,21.97,24.5,28.98,31.45,36.4,60278,9270,none,Minnesota Department of Transportation (MnDOT),https://tradesjobs.now/licenses/welding/minnesota,https://tradesjobs.now/pay/welding/minnesota
+MN,Minnesota,maintenance,Maintenance Technician and Millwright,19.27,23.88,29.63,35.15,39.21,61630,37380,,,,https://tradesjobs.now/pay/maintenance/minnesota
+MN,Minnesota,lineworker,Lineworker,29.53,37.24,45.26,52.78,57.65,94141,3320,,,,https://tradesjobs.now/pay/lineworker/minnesota
+MN,Minnesota,construction-trades,Construction Trades,22.69,27.13,33.46,43.29,48.37,69597,39360,,,,https://tradesjobs.now/pay/construction-trades/minnesota
+MN,Minnesota,mechanic,"Auto, Diesel and Equipment Mechanic",20.68,25.04,31.02,37.52,42.24,64522,22170,state,Minnesota Department of Public Safety (State Patrol),https://tradesjobs.now/licenses/mechanic/minnesota,https://tradesjobs.now/pay/mechanic/minnesota
+MN,Minnesota,apprenticeship,Apprenticeships and Helpers,15.75,18.57,21.61,24.44,28.7,44949,1110,,,,https://tradesjobs.now/pay/apprenticeship/minnesota
+MS,Mississippi,electrician,Electrician,18.36,22.77,29.26,30.64,36.8,60861,6610,state-and-local,Mississippi State Board of Contractors (MSBOC),https://tradesjobs.now/licenses/electrician/mississippi,https://tradesjobs.now/pay/electrician/mississippi
+MS,Mississippi,hvac,HVAC Technician,17.39,19.05,23.41,29.51,36.65,48693,2700,state-and-local,Mississippi State Board of Contractors (MSBOC),https://tradesjobs.now/licenses/hvac/mississippi,https://tradesjobs.now/pay/hvac/mississippi
+MS,Mississippi,plumbing,Plumber and Pipefitter,17.23,19.72,26.67,30.31,36.29,55474,3360,state-and-local,Mississippi State Board of Contractors (MSBOC),https://tradesjobs.now/licenses/plumbing/mississippi,https://tradesjobs.now/pay/plumbing/mississippi
+MS,Mississippi,welding,Welder and Fabricator,17.69,19.71,24.57,30.5,30.98,51106,6460,,,,https://tradesjobs.now/pay/welding/mississippi
+MS,Mississippi,maintenance,Maintenance Technician and Millwright,14.61,18.21,23.5,29.81,35.69,48880,20740,,,,https://tradesjobs.now/pay/maintenance/mississippi
+MS,Mississippi,lineworker,Lineworker,20.59,23.18,32.49,41.88,46.56,67579,2990,,,,https://tradesjobs.now/pay/lineworker/mississippi
+MS,Mississippi,construction-trades,Construction Trades,16.94,18.61,22.62,27.09,31.61,47050,11890,,,,https://tradesjobs.now/pay/construction-trades/mississippi
+MS,Mississippi,mechanic,"Auto, Diesel and Equipment Mechanic",14.6,17.04,22.59,29.8,36.86,46987,12240,,,,https://tradesjobs.now/pay/mechanic/mississippi
+MS,Mississippi,apprenticeship,Apprenticeships and Helpers,13.6,14.86,17.18,19.06,21.77,35734,2430,,,,https://tradesjobs.now/pay/apprenticeship/mississippi
+MO,Missouri,electrician,Electrician,21.09,23.95,31.45,45.08,50.03,65416,12780,state-and-local,"Office of Statewide Electrical Contractors (OSEC), Missouri Division of Professional Registration",https://tradesjobs.now/licenses/electrician/missouri,https://tradesjobs.now/pay/electrician/missouri
+MO,Missouri,hvac,HVAC Technician,18.84,22.61,28.82,35.87,42.68,59946,7220,local,,https://tradesjobs.now/licenses/hvac/missouri,https://tradesjobs.now/pay/hvac/missouri
+MO,Missouri,plumbing,Plumber and Pipefitter,21.53,24.35,32.11,48.19,56.34,66789,8310,local,,https://tradesjobs.now/licenses/plumbing/missouri,https://tradesjobs.now/pay/plumbing/missouri
+MO,Missouri,welding,Welder and Fabricator,18.36,22.08,24.98,29.64,37.57,51958,10600,none,Missouri Department of Transportation (MoDOT),https://tradesjobs.now/licenses/welding/missouri,https://tradesjobs.now/pay/welding/missouri
+MO,Missouri,maintenance,Maintenance Technician and Millwright,16.88,20.13,25.34,32.39,38.16,52707,39610,,,,https://tradesjobs.now/pay/maintenance/missouri
+MO,Missouri,lineworker,Lineworker,22.83,27.75,38.18,47.65,52.33,79414,6150,,,,https://tradesjobs.now/pay/lineworker/missouri
+MO,Missouri,construction-trades,Construction Trades,19.82,23.05,29.34,38.15,44.48,61027,44410,,,,https://tradesjobs.now/pay/construction-trades/missouri
+MO,Missouri,mechanic,"Auto, Diesel and Equipment Mechanic",17.46,20.4,26,32.54,38.51,54080,27360,state,Missouri State Highway Patrol (MSHP),https://tradesjobs.now/licenses/mechanic/missouri,https://tradesjobs.now/pay/mechanic/missouri
+MO,Missouri,apprenticeship,Apprenticeships and Helpers,14.99,16.04,19.57,27.81,38.14,40706,1620,,,,https://tradesjobs.now/pay/apprenticeship/missouri
+MT,Montana,electrician,Electrician,23.62,29.04,36.9,39.14,43.03,76752,2750,state,Montana State Electrical Board (Department of Labor and Industry),https://tradesjobs.now/licenses/electrician/montana,https://tradesjobs.now/pay/electrician/montana
+MT,Montana,hvac,HVAC Technician,20.14,23.15,29.26,36.44,39.05,60861,1230,none,,https://tradesjobs.now/licenses/hvac/montana,https://tradesjobs.now/pay/hvac/montana
+MT,Montana,plumbing,Plumber and Pipefitter,23.2,29.32,38.44,45.37,48.49,79955,1860,state,Montana Board of Plumbers (Department of Labor and Industry),https://tradesjobs.now/licenses/plumbing/montana,https://tradesjobs.now/pay/plumbing/montana
+MT,Montana,welding,Welder and Fabricator,21.02,22.88,26.73,30.54,39.17,55598,1530,,,,https://tradesjobs.now/pay/welding/montana
+MT,Montana,maintenance,Maintenance Technician and Millwright,16.91,19.14,23.93,30.47,36.64,49774,6310,,,,https://tradesjobs.now/pay/maintenance/montana
+MT,Montana,lineworker,Lineworker,27.27,34.83,41.66,53.94,58.56,86653,1210,,,,https://tradesjobs.now/pay/lineworker/montana
+MT,Montana,construction-trades,Construction Trades,21.42,24.51,28.78,33.22,37.55,59862,11190,,,,https://tradesjobs.now/pay/construction-trades/montana
+MT,Montana,mechanic,"Auto, Diesel and Equipment Mechanic",20.37,25.09,30.32,35.9,38.92,63066,5460,,,,https://tradesjobs.now/pay/mechanic/montana
+MT,Montana,apprenticeship,Apprenticeships and Helpers,15.25,17.14,19.69,22.64,26.19,40955,680,,,,https://tradesjobs.now/pay/apprenticeship/montana
+NE,Nebraska,electrician,Electrician,19.42,23.14,29.24,38.04,45.21,60819,6440,state,"Nebraska State Electrical Division (NSED), under the Nebraska State Electrical Board",https://tradesjobs.now/licenses/electrician/nebraska,https://tradesjobs.now/pay/electrician/nebraska
+NE,Nebraska,hvac,HVAC Technician,20.93,22.96,28.77,35.66,39,59842,3020,local,,https://tradesjobs.now/licenses/hvac/nebraska,https://tradesjobs.now/pay/hvac/nebraska
+NE,Nebraska,plumbing,Plumber and Pipefitter,20.59,23.21,29.31,39.38,47.13,60965,4110,local,,https://tradesjobs.now/licenses/plumbing/nebraska,https://tradesjobs.now/pay/plumbing/nebraska
+NE,Nebraska,welding,Welder and Fabricator,21.08,23,25.1,29.72,32.16,52208,4200,,,,https://tradesjobs.now/pay/welding/nebraska
+NE,Nebraska,maintenance,Maintenance Technician and Millwright,18.53,22.31,26.41,31.22,35.09,54933,13970,,,,https://tradesjobs.now/pay/maintenance/nebraska
+NE,Nebraska,lineworker,Lineworker,22.59,28.08,40,50.13,55.96,83200,1880,,,,https://tradesjobs.now/pay/lineworker/nebraska
+NE,Nebraska,construction-trades,Construction Trades,19.08,21.84,24.73,29.48,34.28,51438,17890,,,,https://tradesjobs.now/pay/construction-trades/nebraska
+NE,Nebraska,mechanic,"Auto, Diesel and Equipment Mechanic",18.94,22,27.28,32.67,39.52,56742,8770,,,,https://tradesjobs.now/pay/mechanic/nebraska
+NE,Nebraska,apprenticeship,Apprenticeships and Helpers,14.58,16.19,19.34,22.57,24.53,40227,720,,,,https://tradesjobs.now/pay/apprenticeship/nebraska
+NV,Nevada,electrician,Electrician,22.17,23.52,35.37,46.42,58.27,73570,8350,state-and-local,Nevada State Contractors Board (NSCB),https://tradesjobs.now/licenses/electrician/nevada,https://tradesjobs.now/pay/electrician/nevada
+NV,Nevada,hvac,HVAC Technician,19.73,23.26,29.09,36.82,43.15,60507,4170,state-and-local,Nevada State Contractors Board (NSCB),https://tradesjobs.now/licenses/hvac/nevada,https://tradesjobs.now/pay/hvac/nevada
+NV,Nevada,plumbing,Plumber and Pipefitter,20.29,23.34,29.62,43.05,56.94,61610,5370,state-and-local,Nevada State Contractors Board (NSCB),https://tradesjobs.now/licenses/plumbing/nevada,https://tradesjobs.now/pay/plumbing/nevada
+NV,Nevada,welding,Welder and Fabricator,21.41,23.41,29.58,36.86,45.7,61526,1600,,,,https://tradesjobs.now/pay/welding/nevada
+NV,Nevada,maintenance,Maintenance Technician and Millwright,17.85,21.74,27.72,35.58,39.78,57658,19660,,,,https://tradesjobs.now/pay/maintenance/nevada
+NV,Nevada,lineworker,Lineworker,25.11,31.27,39.97,49.32,62.53,83138,1650,,,,https://tradesjobs.now/pay/lineworker/nevada
+NV,Nevada,construction-trades,Construction Trades,20.41,23.81,29.24,38.38,48.62,60819,34760,,,,https://tradesjobs.now/pay/construction-trades/nevada
+NV,Nevada,mechanic,"Auto, Diesel and Equipment Mechanic",17.24,21.49,30.76,38.1,43.11,63981,12280,,,,https://tradesjobs.now/pay/mechanic/nevada
+NV,Nevada,apprenticeship,Apprenticeships and Helpers,14.42,17.17,19.54,22.67,25.57,40643,2850,,,,https://tradesjobs.now/pay/apprenticeship/nevada
+NH,New Hampshire,electrician,Electrician,20.76,23.28,30.21,37.68,44.16,62837,3330,state,"New Hampshire Electricians' Board (Office of Professional Licensure and Certification, OPLC)",https://tradesjobs.now/licenses/electrician/new-hampshire,https://tradesjobs.now/pay/electrician/new-hampshire
+NH,New Hampshire,hvac,HVAC Technician,22.85,28.63,35.51,38.51,46.7,73861,2560,state,"Mechanical Licensing Board (Office of Professional Licensure and Certification, OPLC)",https://tradesjobs.now/licenses/hvac/new-hampshire,https://tradesjobs.now/pay/hvac/new-hampshire
+NH,New Hampshire,plumbing,Plumber and Pipefitter,21.56,25.29,32.12,37.06,42.18,66810,1950,state,"Mechanical Licensing Board (Office of Professional Licensure and Certification, OPLC)",https://tradesjobs.now/licenses/plumbing/new-hampshire,https://tradesjobs.now/pay/plumbing/new-hampshire
+NH,New Hampshire,welding,Welder and Fabricator,22.86,24.34,29.98,35.78,38.6,62358,1110,,,,https://tradesjobs.now/pay/welding/new-hampshire
+NH,New Hampshire,maintenance,Maintenance Technician and Millwright,19.02,22.66,27.03,32.9,38.13,56222,7940,,,,https://tradesjobs.now/pay/maintenance/new-hampshire
+NH,New Hampshire,lineworker,Lineworker,29.64,34.82,43.93,49.74,59.06,91374,1100,,,,https://tradesjobs.now/pay/lineworker/new-hampshire
+NH,New Hampshire,construction-trades,Construction Trades,21.67,23.87,28.68,34.17,41.51,59654,8290,,,,https://tradesjobs.now/pay/construction-trades/new-hampshire
+NH,New Hampshire,mechanic,"Auto, Diesel and Equipment Mechanic",19.35,23.92,30.14,36.38,40.72,62691,6540,,,,https://tradesjobs.now/pay/mechanic/new-hampshire
+NH,New Hampshire,apprenticeship,Apprenticeships and Helpers,16.95,18.52,21.5,23.15,27.32,44720,840,,,,https://tradesjobs.now/pay/apprenticeship/new-hampshire
+NJ,New Jersey,electrician,Electrician,23.35,30,37.14,58.23,62.91,77251,13520,state,New Jersey State Board of Examiners of Electrical Contractors (Division of Consumer Affairs),https://tradesjobs.now/licenses/electrician/new-jersey,https://tradesjobs.now/pay/electrician/new-jersey
+NJ,New Jersey,hvac,HVAC Technician,23.09,27.26,35.79,46.59,56.03,74443,10330,state,"New Jersey State Board of Examiners of Heating, Ventilating, Air Conditioning and Refrigeration Contractors (Division of Consumer Affairs)",https://tradesjobs.now/licenses/hvac/new-jersey,https://tradesjobs.now/pay/hvac/new-jersey
+NJ,New Jersey,plumbing,Plumber and Pipefitter,23.42,29.72,37.61,51.36,65.73,78229,8750,state,New Jersey State Board of Examiners of Master Plumbers (Division of Consumer Affairs),https://tradesjobs.now/licenses/plumbing/new-jersey,https://tradesjobs.now/pay/plumbing/new-jersey
+NJ,New Jersey,welding,Welder and Fabricator,20.81,23.98,28.58,34.17,39.31,59446,3730,none,New Jersey Department of Transportation (NJDOT),https://tradesjobs.now/licenses/welding/new-jersey,https://tradesjobs.now/pay/welding/new-jersey
+NJ,New Jersey,maintenance,Maintenance Technician and Millwright,18.64,22.65,27.89,35.14,41.01,58011,46380,,,,https://tradesjobs.now/pay/maintenance/new-jersey
+NJ,New Jersey,lineworker,Lineworker,33.78,46.09,49.41,55.74,59.31,102773,3850,,,,https://tradesjobs.now/pay/lineworker/new-jersey
+NJ,New Jersey,construction-trades,Construction Trades,21.1,25.49,33.37,48.31,60.24,69410,35100,,,,https://tradesjobs.now/pay/construction-trades/new-jersey
+NJ,New Jersey,mechanic,"Auto, Diesel and Equipment Mechanic",17.5,23.02,31.26,38.45,45.18,65021,29320,state,New Jersey Motor Vehicle Commission (NJMVC),https://tradesjobs.now/licenses/mechanic/new-jersey,https://tradesjobs.now/pay/mechanic/new-jersey
+NJ,New Jersey,apprenticeship,Apprenticeships and Helpers,16.48,18.12,20.62,23.16,26.13,42890,6390,,,,https://tradesjobs.now/pay/apprenticeship/new-jersey
+NM,New Mexico,electrician,Electrician,17.62,22.46,28.07,35.28,41.74,58386,5020,state,"Construction Industries Division (CID), New Mexico Regulation and Licensing Department (RLD)",https://tradesjobs.now/licenses/electrician/new-mexico,https://tradesjobs.now/pay/electrician/new-mexico
+NM,New Mexico,hvac,HVAC Technician,17.97,21.71,24.17,30.24,36.43,50274,1950,state,"Construction Industries Division (CID), New Mexico Regulation and Licensing Department (RLD)",https://tradesjobs.now/licenses/hvac/new-mexico,https://tradesjobs.now/pay/hvac/new-mexico
+NM,New Mexico,plumbing,Plumber and Pipefitter,17.39,21.72,29.54,37.6,42.16,61443,2830,state,"Construction Industries Division (CID), New Mexico Regulation and Licensing Department (RLD)",https://tradesjobs.now/licenses/plumbing/new-mexico,https://tradesjobs.now/pay/plumbing/new-mexico
+NM,New Mexico,welding,Welder and Fabricator,17.72,21.52,28.77,39.69,44.6,59842,2390,,,,https://tradesjobs.now/pay/welding/new-mexico
+NM,New Mexico,maintenance,Maintenance Technician and Millwright,15.45,18.74,23.64,30.42,36.54,49171,12160,,,,https://tradesjobs.now/pay/maintenance/new-mexico
+NM,New Mexico,lineworker,Lineworker,21.38,26.22,34.23,42.93,49.71,71198,1370,,,,https://tradesjobs.now/pay/lineworker/new-mexico
+NM,New Mexico,construction-trades,Construction Trades,19.19,21.88,25,29.97,35.23,52000,14600,,,,https://tradesjobs.now/pay/construction-trades/new-mexico
+NM,New Mexico,mechanic,"Auto, Diesel and Equipment Mechanic",15.71,19.66,25.56,32.58,39.1,53165,8290,,,,https://tradesjobs.now/pay/mechanic/new-mexico
+NM,New Mexico,apprenticeship,Apprenticeships and Helpers,15.45,17.08,19.01,23.06,25.33,39541,1860,,,,https://tradesjobs.now/pay/apprenticeship/new-mexico
+NY,New York,electrician,Electrician,21.99,29.08,37.86,51.16,63.29,78749,40130,local,,https://tradesjobs.now/licenses/electrician/new-york,https://tradesjobs.now/pay/electrician/new-york
+NY,New York,hvac,HVAC Technician,23.35,28.71,35.78,42.37,48.4,74422,24430,local,,https://tradesjobs.now/licenses/hvac/new-york,https://tradesjobs.now/pay/hvac/new-york
+NY,New York,plumbing,Plumber and Pipefitter,22.18,28.83,37.26,48.67,62.7,77501,23210,local,,https://tradesjobs.now/licenses/plumbing/new-york,https://tradesjobs.now/pay/plumbing/new-york
+NY,New York,welding,Welder and Fabricator,21.08,23.58,28.43,34.6,41.88,59134,8310,local,New York State Department of Transportation (NYSDOT),https://tradesjobs.now/licenses/welding/new-york,https://tradesjobs.now/pay/welding/new-york
+NY,New York,maintenance,Maintenance Technician and Millwright,18.17,22.47,28.57,34.74,41.01,59426,136150,,,,https://tradesjobs.now/pay/maintenance/new-york
+NY,New York,lineworker,Lineworker,25.47,34.63,49.78,58.4,64.67,103542,14370,,,,https://tradesjobs.now/pay/lineworker/new-york
+NY,New York,construction-trades,Construction Trades,22.62,26.94,34.37,45.25,58.56,71490,99290,,,,https://tradesjobs.now/pay/construction-trades/new-york
+NY,New York,mechanic,"Auto, Diesel and Equipment Mechanic",18.86,23.32,29.65,38.02,43.73,61672,49950,state,New York State Department of Motor Vehicles (NY DMV),https://tradesjobs.now/licenses/mechanic/new-york,https://tradesjobs.now/pay/mechanic/new-york
+NY,New York,apprenticeship,Apprenticeships and Helpers,17.74,19.75,23.09,29.16,34.8,48027,16270,,,,https://tradesjobs.now/pay/apprenticeship/new-york
+NC,North Carolina,electrician,Electrician,19.29,22.63,27.31,29.77,36.09,56805,21640,state,North Carolina State Board of Examiners of Electrical Contractors (NCBEEC),https://tradesjobs.now/licenses/electrician/north-carolina,https://tradesjobs.now/pay/electrician/north-carolina
+NC,North Carolina,hvac,HVAC Technician,18.16,22.52,27.53,30.92,37.1,57262,15230,state,"North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors",https://tradesjobs.now/licenses/hvac/north-carolina,https://tradesjobs.now/pay/hvac/north-carolina
+NC,North Carolina,plumbing,Plumber and Pipefitter,18.69,22.38,27.44,30.43,36.47,57075,14510,state,"North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors",https://tradesjobs.now/licenses/plumbing/north-carolina,https://tradesjobs.now/pay/plumbing/north-carolina
+NC,North Carolina,welding,Welder and Fabricator,18.53,21.83,24.32,29.26,34.25,50586,11750,none,North Carolina Department of Transportation (NCDOT),https://tradesjobs.now/licenses/welding/north-carolina,https://tradesjobs.now/pay/welding/north-carolina
+NC,North Carolina,maintenance,Maintenance Technician and Millwright,17,20.25,25.2,31.48,36,52416,64610,,,,https://tradesjobs.now/pay/maintenance/north-carolina
+NC,North Carolina,lineworker,Lineworker,21.29,25.86,34.05,43.11,49.93,70824,8260,,,,https://tradesjobs.now/pay/lineworker/north-carolina
+NC,North Carolina,construction-trades,Construction Trades,17.48,20.19,23.22,27.37,30.33,48298,53100,,,,https://tradesjobs.now/pay/construction-trades/north-carolina
+NC,North Carolina,mechanic,"Auto, Diesel and Equipment Mechanic",16.14,19.83,25.9,31.94,38.33,53872,42680,state,North Carolina Division of Motor Vehicles (NCDMV),https://tradesjobs.now/licenses/mechanic/north-carolina,https://tradesjobs.now/pay/mechanic/north-carolina
+NC,North Carolina,apprenticeship,Apprenticeships and Helpers,15.1,17.32,19.46,21.99,23.36,40477,15850,,,,https://tradesjobs.now/pay/apprenticeship/north-carolina
+ND,North Dakota,electrician,Electrician,22.33,27.36,31.59,38.71,48.57,65707,3570,state,North Dakota State Electrical Board (NDSEB),https://tradesjobs.now/licenses/electrician/north-dakota,https://tradesjobs.now/pay/electrician/north-dakota
+ND,North Dakota,hvac,HVAC Technician,22.41,27.29,35.81,37.94,45.22,74485,970,local,,https://tradesjobs.now/licenses/hvac/north-dakota,https://tradesjobs.now/pay/hvac/north-dakota
+ND,North Dakota,plumbing,Plumber and Pipefitter,21.89,23.92,30.56,36.95,40.17,63565,1620,state,North Dakota State Plumbing Board,https://tradesjobs.now/licenses/plumbing/north-dakota,https://tradesjobs.now/pay/plumbing/north-dakota
+ND,North Dakota,welding,Welder and Fabricator,22.43,26.28,29.81,34.89,40.05,62005,2590,,,,https://tradesjobs.now/pay/welding/north-dakota
+ND,North Dakota,maintenance,Maintenance Technician and Millwright,18.88,22.79,28.27,33.02,39.76,58802,6030,,,,https://tradesjobs.now/pay/maintenance/north-dakota
+ND,North Dakota,lineworker,Lineworker,23.71,31.49,45.64,53.46,57.72,94931,1040,,,,https://tradesjobs.now/pay/lineworker/north-dakota
+ND,North Dakota,construction-trades,Construction Trades,22.25,25.16,28.98,34.68,41.89,60278,10250,,,,https://tradesjobs.now/pay/construction-trades/north-dakota
+ND,North Dakota,mechanic,"Auto, Diesel and Equipment Mechanic",20.43,25.38,30.45,38.8,44.55,63336,5650,,,,https://tradesjobs.now/pay/mechanic/north-dakota
+ND,North Dakota,apprenticeship,Apprenticeships and Helpers,13.84,17.79,21.98,25.14,26.75,45718,150,,,,https://tradesjobs.now/pay/apprenticeship/north-dakota
+OH,Ohio,electrician,Electrician,19.59,24.1,31.11,38.7,47.73,64709,28950,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",https://tradesjobs.now/licenses/electrician/ohio,https://tradesjobs.now/pay/electrician/ohio
+OH,Ohio,hvac,HVAC Technician,18.57,23.27,30.06,37.59,47.26,62525,14150,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",https://tradesjobs.now/licenses/hvac/ohio,https://tradesjobs.now/pay/hvac/ohio
+OH,Ohio,plumbing,Plumber and Pipefitter,21.86,24.06,30.45,40.51,48.75,63336,16390,state-and-local,"Ohio Construction Industry Licensing Board (OCILB), Ohio Department of Commerce",https://tradesjobs.now/licenses/plumbing/ohio,https://tradesjobs.now/pay/plumbing/ohio
+OH,Ohio,welding,Welder and Fabricator,18.75,21.99,24.2,28.61,33.9,50336,20330,none,Ohio Department of Transportation (ODOT),https://tradesjobs.now/licenses/welding/ohio,https://tradesjobs.now/pay/welding/ohio
+OH,Ohio,maintenance,Maintenance Technician and Millwright,18.03,22.31,27.67,33.31,38.59,57554,90980,,,,https://tradesjobs.now/pay/maintenance/ohio
+OH,Ohio,lineworker,Lineworker,23.94,28.27,36.66,46.22,51.5,76253,8180,,,,https://tradesjobs.now/pay/lineworker/ohio
+OH,Ohio,construction-trades,Construction Trades,20.78,23.58,29.74,37.25,41.59,61859,63430,,,,https://tradesjobs.now/pay/construction-trades/ohio
+OH,Ohio,mechanic,"Auto, Diesel and Equipment Mechanic",17.29,21.44,27.32,33.1,38.39,56826,43150,none,,https://tradesjobs.now/licenses/mechanic/ohio,https://tradesjobs.now/pay/mechanic/ohio
+OH,Ohio,apprenticeship,Apprenticeships and Helpers,16.1,18.21,21.37,24.49,27.56,44450,4980,,,,https://tradesjobs.now/pay/apprenticeship/ohio
+OK,Oklahoma,electrician,Electrician,18.22,22.9,29.33,36.78,44.59,61006,8500,state,Oklahoma Construction Industries Board (CIB),https://tradesjobs.now/licenses/electrician/oklahoma,https://tradesjobs.now/pay/electrician/oklahoma
+OK,Oklahoma,hvac,HVAC Technician,17.33,21.25,27.67,34.67,38.3,57554,5650,state,Oklahoma Construction Industries Board (CIB),https://tradesjobs.now/licenses/hvac/oklahoma,https://tradesjobs.now/pay/hvac/oklahoma
+OK,Oklahoma,plumbing,Plumber and Pipefitter,18.26,21.78,27.87,35.69,39.69,57970,6050,state,Oklahoma Construction Industries Board (CIB),https://tradesjobs.now/licenses/plumbing/oklahoma,https://tradesjobs.now/pay/plumbing/oklahoma
+OK,Oklahoma,welding,Welder and Fabricator,18.2,21.59,23.9,29.23,33.96,49712,9960,,,,https://tradesjobs.now/pay/welding/oklahoma
+OK,Oklahoma,maintenance,Maintenance Technician and Millwright,14.9,18.4,23.46,29.7,34.65,48797,26960,,,,https://tradesjobs.now/pay/maintenance/oklahoma
+OK,Oklahoma,lineworker,Lineworker,19.86,24.64,34,44.82,53.66,70720,4700,,,,https://tradesjobs.now/pay/lineworker/oklahoma
+OK,Oklahoma,construction-trades,Construction Trades,17.49,19.94,23.09,28.13,32.45,48027,22380,,,,https://tradesjobs.now/pay/construction-trades/oklahoma
+OK,Oklahoma,mechanic,"Auto, Diesel and Equipment Mechanic",15.54,19.11,25.13,31.83,38.26,52270,15640,,,,https://tradesjobs.now/pay/mechanic/oklahoma
+OK,Oklahoma,apprenticeship,Apprenticeships and Helpers,13.75,16.6,19.46,22.65,25.73,40477,4500,,,,https://tradesjobs.now/pay/apprenticeship/oklahoma
+OR,Oregon,electrician,Electrician,28.63,38.03,48.71,58.5,63.24,101317,10590,state,Oregon Building Codes Division (BCD),https://tradesjobs.now/licenses/electrician/oregon,https://tradesjobs.now/pay/electrician/oregon
+OR,Oregon,hvac,HVAC Technician,22.59,27.09,30.26,37.93,45.44,62941,3980,state,Oregon Building Codes Division (BCD) and Construction Contractors Board (CCB),https://tradesjobs.now/licenses/hvac/oregon,https://tradesjobs.now/pay/hvac/oregon
+OR,Oregon,plumbing,Plumber and Pipefitter,27.99,36.02,46.66,60.77,70.72,97053,5370,state,Oregon Building Codes Division (BCD),https://tradesjobs.now/licenses/plumbing/oregon,https://tradesjobs.now/pay/plumbing/oregon
+OR,Oregon,welding,Welder and Fabricator,22.15,23.89,28.58,32,38.09,59446,5240,,,,https://tradesjobs.now/pay/welding/oregon
+OR,Oregon,maintenance,Maintenance Technician and Millwright,19.63,23.62,28.55,36.16,41.31,59384,24120,,,,https://tradesjobs.now/pay/maintenance/oregon
+OR,Oregon,lineworker,Lineworker,26.45,32.13,48.37,64.89,71.46,100610,2560,,,,https://tradesjobs.now/pay/lineworker/oregon
+OR,Oregon,construction-trades,Construction Trades,21.48,24.49,30.98,42.65,51.5,64438,38600,,,,https://tradesjobs.now/pay/construction-trades/oregon
+OR,Oregon,mechanic,"Auto, Diesel and Equipment Mechanic",20.92,25.42,30.88,38.33,44.49,64230,13410,,,,https://tradesjobs.now/pay/mechanic/oregon
+OR,Oregon,apprenticeship,Apprenticeships and Helpers,16.44,18.99,21.76,25.72,30.22,45261,2700,,,,https://tradesjobs.now/pay/apprenticeship/oregon
+PA,Pennsylvania,electrician,Electrician,21.92,26.51,32.5,45.92,58.95,67600,22730,local,,https://tradesjobs.now/licenses/electrician/pennsylvania,https://tradesjobs.now/pay/electrician/pennsylvania
+PA,Pennsylvania,hvac,HVAC Technician,22.1,24.44,30,35.88,43,62400,15880,local,,https://tradesjobs.now/licenses/hvac/pennsylvania,https://tradesjobs.now/pay/hvac/pennsylvania
+PA,Pennsylvania,plumbing,Plumber and Pipefitter,22.49,27.83,32.73,44.15,64.48,68078,13620,local,,https://tradesjobs.now/licenses/plumbing/pennsylvania,https://tradesjobs.now/pay/plumbing/pennsylvania
+PA,Pennsylvania,welding,Welder and Fabricator,19.48,22.71,25.43,29.77,35.99,52894,17850,none,Pennsylvania Department of Transportation (PennDOT),https://tradesjobs.now/licenses/welding/pennsylvania,https://tradesjobs.now/pay/welding/pennsylvania
+PA,Pennsylvania,maintenance,Maintenance Technician and Millwright,17.77,21.29,26.79,32.79,38.06,55723,80710,,,,https://tradesjobs.now/pay/maintenance/pennsylvania
+PA,Pennsylvania,lineworker,Lineworker,24.59,33.25,45.73,51.42,57.53,95118,8040,,,,https://tradesjobs.now/pay/lineworker/pennsylvania
+PA,Pennsylvania,construction-trades,Construction Trades,21.32,23.77,28.68,36.02,44.3,59654,77820,,,,https://tradesjobs.now/pay/construction-trades/pennsylvania
+PA,Pennsylvania,mechanic,"Auto, Diesel and Equipment Mechanic",18.05,21.58,26.94,33.31,38.25,56035,48900,state,Pennsylvania Department of Transportation (PennDOT),https://tradesjobs.now/licenses/mechanic/pennsylvania,https://tradesjobs.now/pay/mechanic/pennsylvania
+PA,Pennsylvania,apprenticeship,Apprenticeships and Helpers,13.35,17.05,20.02,22.65,25.99,41642,5180,,,,https://tradesjobs.now/pay/apprenticeship/pennsylvania
+RI,Rhode Island,electrician,Electrician,20.67,28.08,35.62,46.01,49.44,74090,2420,state,"Rhode Island Department of Labor and Training (DLT), Division of Professional Regulation",https://tradesjobs.now/licenses/electrician/rhode-island,https://tradesjobs.now/pay/electrician/rhode-island
+RI,Rhode Island,hvac,HVAC Technician,18.32,23.44,32.39,39.23,50.04,67371,1450,state,"Rhode Island Department of Labor and Training (DLT), Division of Professional Regulation (Bureau of Pipefitters, Refrigeration Technicians, Sprinklerfitters, Sheet Metal Workers and Oil Heat Contractors)",https://tradesjobs.now/licenses/hvac/rhode-island,https://tradesjobs.now/pay/hvac/rhode-island
+RI,Rhode Island,plumbing,Plumber and Pipefitter,23.89,28.24,36.77,51.61,53.06,76482,1820,state,"Rhode Island Department of Labor and Training (DLT), Division of Professional Regulation, Board of Examiners of Plumbers",https://tradesjobs.now/licenses/plumbing/rhode-island,https://tradesjobs.now/pay/plumbing/rhode-island
+RI,Rhode Island,welding,Welder and Fabricator,17.09,24.32,24.32,32.82,38.94,50586,2300,,,,https://tradesjobs.now/pay/welding/rhode-island
+RI,Rhode Island,maintenance,Maintenance Technician and Millwright,18.42,22.26,26.1,32.34,38,54288,5680,,,,https://tradesjobs.now/pay/maintenance/rhode-island
+RI,Rhode Island,lineworker,Lineworker,37.37,44.64,49.91,50.45,51.41,103813,610,,,,https://tradesjobs.now/pay/lineworker/rhode-island
+RI,Rhode Island,construction-trades,Construction Trades,19.67,23.97,29.59,37.01,45.18,61547,6710,,,,https://tradesjobs.now/pay/construction-trades/rhode-island
+RI,Rhode Island,mechanic,"Auto, Diesel and Equipment Mechanic",15.79,19.84,26.55,33.15,40.14,55224,3140,,,,https://tradesjobs.now/pay/mechanic/rhode-island
+RI,Rhode Island,apprenticeship,Apprenticeships and Helpers,16.3,17.53,21.75,23.92,25.5,45240,140,,,,https://tradesjobs.now/pay/apprenticeship/rhode-island
+SC,South Carolina,electrician,Electrician,21.31,23.03,28.24,31.82,37.41,58739,8010,state,"South Carolina Department of Labor, Licensing and Regulation (LLR): Residential Builders Commission and Contractors' Licensing Board",https://tradesjobs.now/licenses/electrician/south-carolina,https://tradesjobs.now/pay/electrician/south-carolina
+SC,South Carolina,hvac,HVAC Technician,18.83,22.39,27.22,30.28,36.31,56618,6920,state,"South Carolina Department of Labor, Licensing and Regulation (LLR): Residential Builders Commission and Contractors' Licensing Board",https://tradesjobs.now/licenses/hvac/south-carolina,https://tradesjobs.now/pay/hvac/south-carolina
+SC,South Carolina,plumbing,Plumber and Pipefitter,18.11,22.31,25.93,30.77,36.44,53934,5770,state,"South Carolina Department of Labor, Licensing and Regulation (LLR): Residential Builders Commission and Contractors' Licensing Board",https://tradesjobs.now/licenses/plumbing/south-carolina,https://tradesjobs.now/pay/plumbing/south-carolina
+SC,South Carolina,welding,Welder and Fabricator,18.62,21.75,24.03,28.06,31.01,49982,7380,none,South Carolina Department of Transportation (SCDOT),https://tradesjobs.now/licenses/welding/south-carolina,https://tradesjobs.now/pay/welding/south-carolina
+SC,South Carolina,maintenance,Maintenance Technician and Millwright,16.62,20.23,25.29,32.28,37.61,52603,39820,,,,https://tradesjobs.now/pay/maintenance/south-carolina
+SC,South Carolina,lineworker,Lineworker,21.76,26.41,34.09,41.54,48.29,70907,4000,,,,https://tradesjobs.now/pay/lineworker/south-carolina
+SC,South Carolina,construction-trades,Construction Trades,17.55,20.22,23.47,28.48,32.81,48818,23820,,,,https://tradesjobs.now/pay/construction-trades/south-carolina
+SC,South Carolina,mechanic,"Auto, Diesel and Equipment Mechanic",15.92,19.76,25.27,31.13,37.26,52562,19610,none,,https://tradesjobs.now/licenses/mechanic/south-carolina,https://tradesjobs.now/pay/mechanic/south-carolina
+SC,South Carolina,apprenticeship,Apprenticeships and Helpers,13.98,16.69,18.81,22.1,23.95,39125,5520,,,,https://tradesjobs.now/pay/apprenticeship/south-carolina
+SD,South Dakota,electrician,Electrician,21.31,23.87,29.51,34.83,38.49,61381,2980,state,"South Dakota Electrical Commission (Department of Labor and Regulation, DLR)",https://tradesjobs.now/licenses/electrician/south-dakota,https://tradesjobs.now/pay/electrician/south-dakota
+SD,South Dakota,hvac,HVAC Technician,23.28,24.75,29.51,31.7,36.15,61381,1610,local,,https://tradesjobs.now/licenses/hvac/south-dakota,https://tradesjobs.now/pay/hvac/south-dakota
+SD,South Dakota,plumbing,Plumber and Pipefitter,18.86,22.18,24.82,29.83,35.81,51626,1760,state,"South Dakota State Plumbing Commission (Department of Labor and Regulation, DLR)",https://tradesjobs.now/licenses/plumbing/south-dakota,https://tradesjobs.now/pay/plumbing/south-dakota
+SD,South Dakota,welding,Welder and Fabricator,18.32,21.98,23.77,28.54,30.47,49442,3250,,,,https://tradesjobs.now/pay/welding/south-dakota
+SD,South Dakota,maintenance,Maintenance Technician and Millwright,18.63,21.59,24.94,29.38,31.88,51875,4970,,,,https://tradesjobs.now/pay/maintenance/south-dakota
+SD,South Dakota,lineworker,Lineworker,18.52,24.78,36.29,47.37,53.09,75483,1330,,,,https://tradesjobs.now/pay/lineworker/south-dakota
+SD,South Dakota,construction-trades,Construction Trades,18.23,20.9,24.31,28.92,31.76,50565,12010,,,,https://tradesjobs.now/pay/construction-trades/south-dakota
+SD,South Dakota,mechanic,"Auto, Diesel and Equipment Mechanic",20.64,23.2,27.59,33.14,39.21,57387,4180,,,,https://tradesjobs.now/pay/mechanic/south-dakota
+SD,South Dakota,apprenticeship,Apprenticeships and Helpers,14.3,15.34,17.37,19.78,22.92,36130,940,,,,https://tradesjobs.now/pay/apprenticeship/south-dakota
+TN,Tennessee,electrician,Electrician,19.04,23.26,29.37,36.57,44.31,61090,17070,state-and-local,"Tennessee Board for Licensing Contractors (BLC), Department of Commerce and Insurance",https://tradesjobs.now/licenses/electrician/tennessee,https://tradesjobs.now/pay/electrician/tennessee
+TN,Tennessee,hvac,HVAC Technician,18.53,22.59,26.68,31.53,39.23,55494,9740,state-and-local,"Tennessee Board for Licensing Contractors (BLC), Department of Commerce and Insurance",https://tradesjobs.now/licenses/hvac/tennessee,https://tradesjobs.now/pay/hvac/tennessee
+TN,Tennessee,plumbing,Plumber and Pipefitter,18.52,22.72,28.17,35.32,39.43,58594,9270,state-and-local,"Tennessee Board for Licensing Contractors (BLC), Department of Commerce and Insurance",https://tradesjobs.now/licenses/plumbing/tennessee,https://tradesjobs.now/pay/plumbing/tennessee
+TN,Tennessee,welding,Welder and Fabricator,18.19,20,23.1,27.62,30.87,48048,12510,none,Tennessee Department of Transportation (TDOT),https://tradesjobs.now/licenses/welding/tennessee,https://tradesjobs.now/pay/welding/tennessee
+TN,Tennessee,maintenance,Maintenance Technician and Millwright,16.84,19.9,25.34,31.45,35.81,52707,50500,,,,https://tradesjobs.now/pay/maintenance/tennessee
+TN,Tennessee,lineworker,Lineworker,23.89,28.71,35.09,42.73,48.76,72987,6520,,,,https://tradesjobs.now/pay/lineworker/tennessee
+TN,Tennessee,construction-trades,Construction Trades,18.33,21.12,24.15,28.51,33.26,50232,34380,,,,https://tradesjobs.now/pay/construction-trades/tennessee
+TN,Tennessee,mechanic,"Auto, Diesel and Equipment Mechanic",17.25,20.3,26.07,32.85,38.61,54226,24530,none,,https://tradesjobs.now/licenses/mechanic/tennessee,https://tradesjobs.now/pay/mechanic/tennessee
+TN,Tennessee,apprenticeship,Apprenticeships and Helpers,15.22,17.27,19.34,22.46,23.97,40227,7680,,,,https://tradesjobs.now/pay/apprenticeship/tennessee
+TX,Texas,electrician,Electrician,18.23,22.44,28.16,34.2,38.61,58573,76770,state,Texas Department of Licensing and Regulation (TDLR),https://tradesjobs.now/licenses/electrician/texas,https://tradesjobs.now/pay/electrician/texas
+TX,Texas,hvac,HVAC Technician,18.32,22.5,27.77,33.59,39.36,57762,34730,state,Texas Department of Licensing and Regulation (TDLR),https://tradesjobs.now/licenses/hvac/texas,https://tradesjobs.now/pay/hvac/texas
+TX,Texas,plumbing,Plumber and Pipefitter,18.4,22.78,28.77,35.63,39.37,59842,44090,state,Texas State Board of Plumbing Examiners (TSBPE),https://tradesjobs.now/licenses/plumbing/texas,https://tradesjobs.now/pay/plumbing/texas
+TX,Texas,welding,Welder and Fabricator,18.45,21.99,25.64,31.14,38.58,53331,52000,none,Texas Department of Transportation (TxDOT),https://tradesjobs.now/licenses/welding/texas,https://tradesjobs.now/pay/welding/texas
+TX,Texas,maintenance,Maintenance Technician and Millwright,15.93,19.48,24.78,32.26,38.59,51542,209870,,,,https://tradesjobs.now/pay/maintenance/texas
+TX,Texas,lineworker,Lineworker,22.44,28.67,37.43,46.9,50.68,77854,26980,,,,https://tradesjobs.now/pay/lineworker/texas
+TX,Texas,construction-trades,Construction Trades,17.87,20.66,23.7,27.96,31.52,49296,176000,,,,https://tradesjobs.now/pay/construction-trades/texas
+TX,Texas,mechanic,"Auto, Diesel and Equipment Mechanic",15.79,20.36,25.89,33.14,40.01,53851,119700,state-and-local,Texas Department of Public Safety (TxDPS),https://tradesjobs.now/licenses/mechanic/texas,https://tradesjobs.now/pay/mechanic/texas
+TX,Texas,apprenticeship,Apprenticeships and Helpers,13.85,16.74,19.31,22.32,25.01,40165,34880,,,,https://tradesjobs.now/pay/apprenticeship/texas
+UT,Utah,electrician,Electrician,19.2,23.25,29.81,38.13,42.84,62005,11450,state,"Utah Division of Professional Licensing (DOPL), Department of Commerce",https://tradesjobs.now/licenses/electrician/utah,https://tradesjobs.now/pay/electrician/utah
+UT,Utah,hvac,HVAC Technician,18.06,22.75,28.24,34.6,38.7,58739,5580,state,"Utah Division of Professional Licensing (DOPL), Department of Commerce",https://tradesjobs.now/licenses/hvac/utah,https://tradesjobs.now/pay/hvac/utah
+UT,Utah,plumbing,Plumber and Pipefitter,21.09,23.62,29.76,37.23,39.96,61901,7030,state,"Utah Division of Professional Licensing (DOPL), Department of Commerce",https://tradesjobs.now/licenses/plumbing/utah,https://tradesjobs.now/pay/plumbing/utah
+UT,Utah,welding,Welder and Fabricator,21.08,23.35,28.07,32.15,38.23,58386,4440,,,,https://tradesjobs.now/pay/welding/utah
+UT,Utah,maintenance,Maintenance Technician and Millwright,17.82,21.3,26.46,33.49,38.9,55037,21530,,,,https://tradesjobs.now/pay/maintenance/utah
+UT,Utah,lineworker,Lineworker,21,25.82,35.11,50.81,58.98,73029,1830,,,,https://tradesjobs.now/pay/lineworker/utah
+UT,Utah,construction-trades,Construction Trades,18.67,22.43,26.17,30.72,35.1,54434,42600,,,,https://tradesjobs.now/pay/construction-trades/utah
+UT,Utah,mechanic,"Auto, Diesel and Equipment Mechanic",15.78,20.03,26.77,33.35,38.97,55682,14270,,,,https://tradesjobs.now/pay/mechanic/utah
+UT,Utah,apprenticeship,Apprenticeships and Helpers,14.98,18.52,21.26,25.34,29.12,44221,2140,,,,https://tradesjobs.now/pay/apprenticeship/utah
+VT,Vermont,electrician,Electrician,22.82,27.54,30.49,38.65,63.5,63419,1270,state,"Vermont Electricians' Licensing Board (Department of Public Safety, Division of Fire Safety)",https://tradesjobs.now/licenses/electrician/vermont,https://tradesjobs.now/pay/electrician/vermont
+VT,Vermont,hvac,HVAC Technician,24.17,28.27,29.88,36.13,44.77,62150,970,state,"Vermont Electricians' Licensing Board and Plumbers' Examining Board (Department of Public Safety, Division of Fire Safety)",https://tradesjobs.now/licenses/hvac/vermont,https://tradesjobs.now/pay/hvac/vermont
+VT,Vermont,plumbing,Plumber and Pipefitter,23.46,26.99,29.89,39.54,44.2,62171,980,state,"Vermont Plumbers' Examining Board (Department of Public Safety, Division of Fire Safety)",https://tradesjobs.now/licenses/plumbing/vermont,https://tradesjobs.now/pay/plumbing/vermont
+VT,Vermont,welding,Welder and Fabricator,21.95,24.61,29.27,31.49,35.99,60882,340,,,,https://tradesjobs.now/pay/welding/vermont
+VT,Vermont,maintenance,Maintenance Technician and Millwright,20.81,23.73,27.7,32.06,37.3,57616,3370,,,,https://tradesjobs.now/pay/maintenance/vermont
+VT,Vermont,lineworker,Lineworker,24.46,29.14,41.22,51.34,58.71,85738,580,,,,https://tradesjobs.now/pay/lineworker/vermont
+VT,Vermont,construction-trades,Construction Trades,23.17,24.85,28.65,30.84,35.98,59592,6110,,,,https://tradesjobs.now/pay/construction-trades/vermont
+VT,Vermont,mechanic,"Auto, Diesel and Equipment Mechanic",20.67,23.34,26.83,33.31,39.39,55806,2510,,,,https://tradesjobs.now/pay/mechanic/vermont
+VT,Vermont,apprenticeship,Apprenticeships and Helpers,17.66,18.08,20,23.83,27.26,41600,630,,,,https://tradesjobs.now/pay/apprenticeship/vermont
+VA,Virginia,electrician,Electrician,19.61,23.76,30.24,37.59,50.83,62899,23630,state,"Virginia Board for Contractors (Department of Professional and Occupational Regulation, DPOR)",https://tradesjobs.now/licenses/electrician/virginia,https://tradesjobs.now/pay/electrician/virginia
+VA,Virginia,hvac,HVAC Technician,19.12,23.03,28.72,35.31,40.11,59738,14690,state,"Virginia Board for Contractors (Department of Professional and Occupational Regulation, DPOR)",https://tradesjobs.now/licenses/hvac/virginia,https://tradesjobs.now/pay/hvac/virginia
+VA,Virginia,plumbing,Plumber and Pipefitter,21.14,23.72,29.07,34.51,37.52,60466,13780,state,"Virginia Board for Contractors (Department of Professional and Occupational Regulation, DPOR)",https://tradesjobs.now/licenses/plumbing/virginia,https://tradesjobs.now/pay/plumbing/virginia
+VA,Virginia,welding,Welder and Fabricator,20.44,23.57,28.45,31.44,38.29,59176,10100,none,Virginia Department of Transportation (VDOT),https://tradesjobs.now/licenses/welding/virginia,https://tradesjobs.now/pay/welding/virginia
+VA,Virginia,maintenance,Maintenance Technician and Millwright,17.19,20.41,25.71,32.66,39.11,53477,46120,,,,https://tradesjobs.now/pay/maintenance/virginia
+VA,Virginia,lineworker,Lineworker,22.64,28.3,37.55,46.93,50.08,78104,7040,,,,https://tradesjobs.now/pay/lineworker/virginia
+VA,Virginia,construction-trades,Construction Trades,18.49,21.96,26.17,29.78,35.01,54434,56230,,,,https://tradesjobs.now/pay/construction-trades/virginia
+VA,Virginia,mechanic,"Auto, Diesel and Equipment Mechanic",19.44,23.19,29.23,36,41.26,60798,30290,state,Virginia State Police (VSP),https://tradesjobs.now/licenses/mechanic/virginia,https://tradesjobs.now/pay/mechanic/virginia
+VA,Virginia,apprenticeship,Apprenticeships and Helpers,15.24,17.29,20.01,23.05,26.58,41621,8830,,,,https://tradesjobs.now/pay/apprenticeship/virginia
+WA,Washington,electrician,Electrician,25.08,32.04,45.78,58.43,64.4,95222,19380,state,Washington State Department of Labor & Industries (L&I),https://tradesjobs.now/licenses/electrician/washington,https://tradesjobs.now/pay/electrician/washington
+WA,Washington,hvac,HVAC Technician,23.47,28.93,36.38,45.18,57.86,75670,7370,state,Washington State Department of Labor & Industries (L&I),https://tradesjobs.now/licenses/hvac/washington,https://tradesjobs.now/pay/hvac/washington
+WA,Washington,plumbing,Plumber and Pipefitter,23.79,28.86,38.96,51.64,68.2,81037,12470,state,Washington State Department of Labor & Industries (L&I),https://tradesjobs.now/licenses/plumbing/washington,https://tradesjobs.now/pay/plumbing/washington
+WA,Washington,welding,Welder and Fabricator,23.07,26.32,30.3,35.41,41.47,63024,7720,local,Washington State Department of Transportation (WSDOT) / WABO,https://tradesjobs.now/licenses/welding/washington,https://tradesjobs.now/pay/welding/washington
+WA,Washington,maintenance,Maintenance Technician and Millwright,20.72,24.38,30.56,37.9,43.58,63565,44880,,,,https://tradesjobs.now/pay/maintenance/washington
+WA,Washington,lineworker,Lineworker,28.33,37.06,50.1,64.62,68.8,104208,3850,,,,https://tradesjobs.now/pay/lineworker/washington
+WA,Washington,construction-trades,Construction Trades,24.15,28.06,34.72,45.65,58.39,72218,66980,,,,https://tradesjobs.now/pay/construction-trades/washington
+WA,Washington,mechanic,"Auto, Diesel and Equipment Mechanic",20.74,25.36,33.06,42.18,48.63,68765,24240,none,,https://tradesjobs.now/licenses/mechanic/washington,https://tradesjobs.now/pay/mechanic/washington
+WA,Washington,apprenticeship,Apprenticeships and Helpers,18.66,21.02,24.41,30.8,39.43,50773,3150,,,,https://tradesjobs.now/pay/apprenticeship/washington
+WV,West Virginia,electrician,Electrician,20.97,23.37,31.16,40.35,45.74,64813,4290,state,West Virginia State Fire Marshal's Office,https://tradesjobs.now/licenses/electrician/west-virginia,https://tradesjobs.now/pay/electrician/west-virginia
+WV,West Virginia,hvac,HVAC Technician,17.38,18.46,23.49,29.23,34.92,48859,1690,state,West Virginia Division of Labor,https://tradesjobs.now/licenses/hvac/west-virginia,https://tradesjobs.now/pay/hvac/west-virginia
+WV,West Virginia,plumbing,Plumber and Pipefitter,17.31,21.16,27.39,35.44,39.98,56971,1830,state,West Virginia Division of Labor,https://tradesjobs.now/licenses/plumbing/west-virginia,https://tradesjobs.now/pay/plumbing/west-virginia
+WV,West Virginia,welding,Welder and Fabricator,17.65,19.18,23.46,28.93,35.47,48797,2100,,,,https://tradesjobs.now/pay/welding/west-virginia
+WV,West Virginia,maintenance,Maintenance Technician and Millwright,14.28,17.19,22.52,30.78,37.27,46842,12330,,,,https://tradesjobs.now/pay/maintenance/west-virginia
+WV,West Virginia,lineworker,Lineworker,26.68,32.8,41.9,44.87,52.85,87152,2530,,,,https://tradesjobs.now/pay/lineworker/west-virginia
+WV,West Virginia,construction-trades,Construction Trades,17.1,19.66,24.41,29.79,35.42,50773,14390,,,,https://tradesjobs.now/pay/construction-trades/west-virginia
+WV,West Virginia,mechanic,"Auto, Diesel and Equipment Mechanic",15.13,17.48,21.5,28.54,34.34,44720,7640,,,,https://tradesjobs.now/pay/mechanic/west-virginia
+WV,West Virginia,apprenticeship,Apprenticeships and Helpers,13.46,15.08,17.29,20.46,24.11,35963,1050,,,,https://tradesjobs.now/pay/apprenticeship/west-virginia
+WI,Wisconsin,electrician,Electrician,21.55,26.84,36.8,45.09,48.93,76544,14310,state,Wisconsin Department of Safety and Professional Services (DSPS),https://tradesjobs.now/licenses/electrician/wisconsin,https://tradesjobs.now/pay/electrician/wisconsin
+WI,Wisconsin,hvac,HVAC Technician,22.08,24.44,29.67,38.03,47.15,61714,6630,state,Wisconsin Department of Safety and Professional Services (DSPS),https://tradesjobs.now/licenses/hvac/wisconsin,https://tradesjobs.now/pay/hvac/wisconsin
+WI,Wisconsin,plumbing,Plumber and Pipefitter,24.05,29.53,39.04,49.79,57.72,81203,10210,state,Wisconsin Department of Safety and Professional Services (DSPS),https://tradesjobs.now/licenses/plumbing/wisconsin,https://tradesjobs.now/pay/plumbing/wisconsin
+WI,Wisconsin,welding,Welder and Fabricator,22.62,24.19,28.08,29.92,34,58406,15320,none,Wisconsin Department of Transportation (WisDOT),https://tradesjobs.now/licenses/welding/wisconsin,https://tradesjobs.now/pay/welding/wisconsin
+WI,Wisconsin,maintenance,Maintenance Technician and Millwright,18.81,23.52,28.71,34.07,38.95,59717,46390,,,,https://tradesjobs.now/pay/maintenance/wisconsin
+WI,Wisconsin,lineworker,Lineworker,24.13,31.35,43.96,52.77,56.69,91437,3470,,,,https://tradesjobs.now/pay/lineworker/wisconsin
+WI,Wisconsin,construction-trades,Construction Trades,21.8,24.74,30.98,39.92,46.56,64438,38990,,,,https://tradesjobs.now/pay/construction-trades/wisconsin
+WI,Wisconsin,mechanic,"Auto, Diesel and Equipment Mechanic",19.43,22.94,28.55,34.81,38.74,59384,21110,none,,https://tradesjobs.now/licenses/mechanic/wisconsin,https://tradesjobs.now/pay/mechanic/wisconsin
+WI,Wisconsin,apprenticeship,Apprenticeships and Helpers,14.46,17.57,20.86,24.36,27.93,43389,3560,,,,https://tradesjobs.now/pay/apprenticeship/wisconsin
+WY,Wyoming,electrician,Electrician,23.19,28.69,36.59,41.33,50,76107,2960,state,"Wyoming Department of Fire Prevention and Electrical Safety (State Fire Marshal's Office, Electrical Safety)",https://tradesjobs.now/licenses/electrician/wyoming,https://tradesjobs.now/pay/electrician/wyoming
+WY,Wyoming,hvac,HVAC Technician,18.19,21.42,26.3,29.11,38,54704,690,local,,https://tradesjobs.now/licenses/hvac/wyoming,https://tradesjobs.now/pay/hvac/wyoming
+WY,Wyoming,plumbing,Plumber and Pipefitter,21.04,23.25,30.01,35,38.48,62421,1140,local,,https://tradesjobs.now/licenses/plumbing/wyoming,https://tradesjobs.now/pay/plumbing/wyoming
+WY,Wyoming,welding,Welder and Fabricator,22.7,27.11,30.69,37.93,43.08,63835,1850,,,,https://tradesjobs.now/pay/welding/wyoming
+WY,Wyoming,maintenance,Maintenance Technician and Millwright,16.41,21.26,27.9,38.78,49.83,58032,6340,,,,https://tradesjobs.now/pay/maintenance/wyoming
+WY,Wyoming,lineworker,Lineworker,22.31,28.28,40.31,50.55,56.75,83845,830,,,,https://tradesjobs.now/pay/lineworker/wyoming
+WY,Wyoming,construction-trades,Construction Trades,21.5,23.94,28.04,34.6,41,58323,8270,,,,https://tradesjobs.now/pay/construction-trades/wyoming
+WY,Wyoming,mechanic,"Auto, Diesel and Equipment Mechanic",19.59,23.34,29.34,36.7,40.87,61027,4080,,,,https://tradesjobs.now/pay/mechanic/wyoming
+WY,Wyoming,apprenticeship,Apprenticeships and Helpers,8.18,12.21,18.3,23.51,28.79,38064,230,,,,https://tradesjobs.now/pay/apprenticeship/wyoming
