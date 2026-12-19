@@ -1,0 +1,1416 @@
+{
+  "dataset": "Q1 January 2027 US Skilled-Trades Hiring Surge, Posted Hourly Pay & State Licensing Benchmark",
+  "publisher": "TradesJobs.Now (O-mega Enterprise, Inc.)",
+  "published_date": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "website": "https://tradesjobs.now",
+  "live_endpoints": {
+    "jobs_api": "https://tradesjobs.now/api/v1/jobs",
+    "wages_api_json": "https://tradesjobs.now/api/v1/wages?format=json",
+    "wages_api_csv": "https://tradesjobs.now/api/v1/wages?format=csv",
+    "mcp_server": "https://tradesjobs.now/api/mcp",
+    "mcp_registry_id": "now.tradesjobs/trades-jobs",
+    "a2a_agent_card": "https://tradesjobs.now/.well-known/agent-card.json",
+    "llms_full": "https://tradesjobs.now/llms-full.txt",
+    "open_rss_feed": "https://tradesjobs.now/feeds/rss.xml"
+  },
+  "board_snapshot": {
+    "as_of": "2026-12-19",
+    "live_open_us_skilled_trades_jobs": 4899,
+    "wages_state_trade_rows": 459,
+    "national_trade_benchmarks": [
+      {
+        "trade": "electrician",
+        "label": "Electrician",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 20.5,
+        "bls_p25_hr": 23.76,
+        "bls_median_hr": 30.38,
+        "bls_p75_hr": 40.36,
+        "bls_p90_hr": 52.17,
+        "bls_annual_median": 63190,
+        "bls_employment": 757220,
+        "live_board_low_hr": 30,
+        "live_board_median_hr": 40,
+        "live_board_high_hr": 55,
+        "live_board_rate_samples": 109,
+        "live_board_employers": 28,
+        "pay_url": "https://tradesjobs.now/pay/electrician"
+      },
+      {
+        "trade": "hvac",
+        "label": "HVAC Technician",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 19.25,
+        "bls_p25_hr": 23.25,
+        "bls_median_hr": 29.33,
+        "bls_p75_hr": 37.05,
+        "bls_p90_hr": 45.78,
+        "bls_annual_median": 61010,
+        "bls_employment": 409670,
+        "live_board_low_hr": 30,
+        "live_board_median_hr": 35,
+        "live_board_high_hr": 60,
+        "live_board_rate_samples": 133,
+        "live_board_employers": 12,
+        "pay_url": "https://tradesjobs.now/pay/hvac"
+      },
+      {
+        "trade": "plumbing",
+        "label": "Plumber and Pipefitter",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 21.22,
+        "bls_p25_hr": 24.13,
+        "bls_median_hr": 30.67,
+        "bls_p75_hr": 40.92,
+        "bls_p90_hr": 52.13,
+        "bls_annual_median": 63790,
+        "bls_employment": 465840,
+        "live_board_low_hr": 30,
+        "live_board_median_hr": 35,
+        "live_board_high_hr": 60,
+        "live_board_rate_samples": 60,
+        "live_board_employers": 9,
+        "pay_url": "https://tradesjobs.now/pay/plumbing"
+      },
+      {
+        "trade": "welding",
+        "label": "Welder and Fabricator",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 18.87,
+        "bls_p25_hr": 22.5,
+        "bls_median_hr": 25.84,
+        "bls_p75_hr": 30.29,
+        "bls_p90_hr": 37.28,
+        "bls_annual_median": 53750,
+        "bls_employment": 416210,
+        "live_board_low_hr": 25,
+        "live_board_median_hr": 25,
+        "live_board_high_hr": 35,
+        "live_board_rate_samples": 52,
+        "live_board_employers": 9,
+        "pay_url": "https://tradesjobs.now/pay/welding"
+      },
+      {
+        "trade": "maintenance",
+        "label": "Maintenance Technician and Millwright",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 17.62,
+        "bls_p25_hr": 20.77,
+        "bls_median_hr": 26.06,
+        "bls_p75_hr": 32.97,
+        "bls_p90_hr": 39.14,
+        "bls_annual_median": 54200,
+        "bls_employment": 2069690,
+        "live_board_low_hr": 25,
+        "live_board_median_hr": 30,
+        "live_board_high_hr": 45,
+        "live_board_rate_samples": 439,
+        "live_board_employers": 39,
+        "pay_url": "https://tradesjobs.now/pay/maintenance"
+      },
+      {
+        "trade": "lineworker",
+        "label": "Lineworker",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 23.07,
+        "bls_p25_hr": 29.25,
+        "bls_median_hr": 40.85,
+        "bls_p75_hr": 49.75,
+        "bls_p90_hr": 57.34,
+        "bls_annual_median": 84970,
+        "bls_employment": 228790,
+        "live_board_low_hr": null,
+        "live_board_median_hr": null,
+        "live_board_high_hr": null,
+        "live_board_rate_samples": 0,
+        "live_board_employers": 0,
+        "pay_url": "https://tradesjobs.now/pay/lineworker"
+      },
+      {
+        "trade": "construction-trades",
+        "label": "Construction Trades",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 19.38,
+        "bls_p25_hr": 22.71,
+        "bls_median_hr": 28.04,
+        "bls_p75_hr": 35.99,
+        "bls_p90_hr": 45.74,
+        "bls_annual_median": 58320,
+        "bls_employment": 2083250,
+        "live_board_low_hr": 25,
+        "live_board_median_hr": 25,
+        "live_board_high_hr": 45,
+        "live_board_rate_samples": 87,
+        "live_board_employers": 16,
+        "pay_url": "https://tradesjobs.now/pay/construction-trades"
+      },
+      {
+        "trade": "mechanic",
+        "label": "Auto, Diesel and Equipment Mechanic",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 17.56,
+        "bls_p25_hr": 21.24,
+        "bls_median_hr": 27.83,
+        "bls_p75_hr": 35.35,
+        "bls_p90_hr": 40.83,
+        "bls_annual_median": 57890,
+        "bls_employment": 1171200,
+        "live_board_low_hr": 20,
+        "live_board_median_hr": 30,
+        "live_board_high_hr": 45,
+        "live_board_rate_samples": 417,
+        "live_board_employers": 16,
+        "pay_url": "https://tradesjobs.now/pay/mechanic"
+      },
+      {
+        "trade": "apprenticeship",
+        "label": "Apprenticeships and Helpers",
+        "bls_period": "May 2025",
+        "bls_p10_hr": 15.37,
+        "bls_p25_hr": 17.36,
+        "bls_median_hr": 20.15,
+        "bls_p75_hr": 23.43,
+        "bls_p90_hr": 27.78,
+        "bls_annual_median": 41910,
+        "bls_employment": 245420,
+        "live_board_low_hr": 18,
+        "live_board_median_hr": 25,
+        "live_board_high_hr": 40,
+        "live_board_rate_samples": 37,
+        "live_board_employers": 13,
+        "pay_url": "https://tradesjobs.now/pay/apprenticeship"
+      }
+    ]
+  },
+  "pay_snapshot": {
+    "name": "US skilled trades pay by kind of work",
+    "description": "Median and typical hourly pay for each kind of US skilled trades work (typical: a band from the 25th percentile of posted hourly rates (each range read at its midpoint) up to the 90th percentile of the highest rate each posting gives), computed from open jobs on employers' own career pages that state an hourly rate. Only trades with rates advertised across at least three employers are included.",
+    "source": "https://tradesjobs.now/pay",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "measurement_technique": "Aggregated from employers' public live career pages, refreshed every three hours",
+    "updated": "2026-12-19T12:08:09.267181+00:00",
+    "temporal_coverage": "2026-12-19",
+    "pay_by_work_type": [
+      {
+        "slug": "electrician",
+        "label": "Electrician",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 40,
+        "typical_low": 30,
+        "typical_high": 55,
+        "rate_samples": 109,
+        "platforms": 28,
+        "open_total": 373,
+        "unpriced": 250
+      },
+      {
+        "slug": "hvac",
+        "label": "HVAC Technician",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 35,
+        "typical_low": 30,
+        "typical_high": 60,
+        "rate_samples": 133,
+        "platforms": 12,
+        "open_total": 427,
+        "unpriced": 231
+      },
+      {
+        "slug": "plumbing",
+        "label": "Plumber and Pipefitter",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 35,
+        "typical_low": 30,
+        "typical_high": 60,
+        "rate_samples": 60,
+        "platforms": 9,
+        "open_total": 188,
+        "unpriced": 124
+      },
+      {
+        "slug": "welding",
+        "label": "Welder and Fabricator",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 25,
+        "typical_high": 35,
+        "rate_samples": 52,
+        "platforms": 9,
+        "open_total": 157,
+        "unpriced": 96
+      },
+      {
+        "slug": "maintenance",
+        "label": "Maintenance Technician and Millwright",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 30,
+        "typical_low": 25,
+        "typical_high": 45,
+        "rate_samples": 439,
+        "platforms": 39,
+        "open_total": 1529,
+        "unpriced": 1024
+      },
+      {
+        "slug": "construction-trades",
+        "label": "Construction Trades",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 25,
+        "typical_high": 45,
+        "rate_samples": 87,
+        "platforms": 16,
+        "open_total": 292,
+        "unpriced": 188
+      },
+      {
+        "slug": "mechanic",
+        "label": "Auto, Diesel and Equipment Mechanic",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 30,
+        "typical_low": 20,
+        "typical_high": 45,
+        "rate_samples": 417,
+        "platforms": 16,
+        "open_total": 1800,
+        "unpriced": 788
+      },
+      {
+        "slug": "apprenticeship",
+        "label": "Apprenticeships and Helpers",
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 18,
+        "typical_high": 40,
+        "rate_samples": 37,
+        "platforms": 13,
+        "open_total": 130,
+        "unpriced": 86
+      }
+    ]
+  },
+  "roles_snapshot": {
+    "name": "Open US trades jobs",
+    "description": "How many skilled trades jobs are open in the US right now on TradesJobs.Now, broken down by kind of trade work (with the median and typical hourly pay where a rate is posted by at least three employers) and by employer. Read from the employers' own career pages, every three hours.",
+    "source": "https://tradesjobs.now/roles",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "measurement_technique": "Counted from the open jobs on employers' own public career pages, read every three hours",
+    "updated": "2026-12-19T12:08:09.267181+00:00",
+    "temporal_coverage": "2026-12-19",
+    "totals": {
+      "open_roles": 4899,
+      "platforms_live": 54,
+      "new_last_7d": 755,
+      "new_last_7d_measurement": "Still-open jobs first listed in the last 7 days (the 7 UTC days ending today) at an employer already tracked. Each employer's first week on the board (the import of the jobs it already had open) is excluded, the same rule recent_market_momentum applies, so reading a new employer never appears as a hiring spike."
+    },
+    "recent_market_momentum": {
+      "unit": "jobs per week",
+      "measurement": "Jobs first listed each ISO week (from each posting's first-seen date), counting jobs that newly appeared at an already-tracked employer that week, whether still open or since closed. A hiring-pace flow, distinct from the still-open new_last_7d above. Each employer's first week on the board is excluded (so first reading the jobs it already had open never counts as new listings), as is the current partial week.",
+      "avg_new_roles_per_week": 694,
+      "weeks_measured": 2,
+      "weekly": [
+        {
+          "week_start": "2026-11-30",
+          "new_roles": 562
+        },
+        {
+          "week_start": "2026-12-07",
+          "new_roles": 825
+        }
+      ]
+    },
+    "open_by_work_type": [
+      {
+        "slug": "mechanic",
+        "label": "Auto, Diesel and Equipment Mechanic",
+        "open_count": 1800,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 30,
+        "typical_low": 20,
+        "typical_high": 45,
+        "rate_samples": 417,
+        "platforms": 16
+      },
+      {
+        "slug": "maintenance",
+        "label": "Maintenance Technician and Millwright",
+        "open_count": 1529,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 30,
+        "typical_low": 25,
+        "typical_high": 45,
+        "rate_samples": 439,
+        "platforms": 39
+      },
+      {
+        "slug": "hvac",
+        "label": "HVAC Technician",
+        "open_count": 427,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 35,
+        "typical_low": 30,
+        "typical_high": 60,
+        "rate_samples": 133,
+        "platforms": 12
+      },
+      {
+        "slug": "electrician",
+        "label": "Electrician",
+        "open_count": 373,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 40,
+        "typical_low": 30,
+        "typical_high": 55,
+        "rate_samples": 109,
+        "platforms": 28
+      },
+      {
+        "slug": "construction-trades",
+        "label": "Construction Trades",
+        "open_count": 292,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 25,
+        "typical_high": 45,
+        "rate_samples": 87,
+        "platforms": 16
+      },
+      {
+        "slug": "plumbing",
+        "label": "Plumber and Pipefitter",
+        "open_count": 188,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 35,
+        "typical_low": 30,
+        "typical_high": 60,
+        "rate_samples": 60,
+        "platforms": 9
+      },
+      {
+        "slug": "welding",
+        "label": "Welder and Fabricator",
+        "open_count": 157,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 25,
+        "typical_high": 35,
+        "rate_samples": 52,
+        "platforms": 9
+      },
+      {
+        "slug": "apprenticeship",
+        "label": "Apprenticeships and Helpers",
+        "open_count": 130,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 25,
+        "typical_low": 18,
+        "typical_high": 40,
+        "rate_samples": 37,
+        "platforms": 13
+      },
+      {
+        "slug": "lineworker",
+        "label": "Lineworker",
+        "open_count": 3,
+        "currency": null,
+        "unit": null,
+        "median": null,
+        "typical_low": null,
+        "typical_high": null,
+        "rate_samples": null,
+        "platforms": null
+      }
+    ],
+    "open_by_platform": [
+      {
+        "slug": "valvoline",
+        "name": "Valvoline Instant Oil Change",
+        "open_count": 796
+      },
+      {
+        "slug": "emcor",
+        "name": "EMCOR Group",
+        "open_count": 619
+      },
+      {
+        "slug": "equipmentshare",
+        "name": "EquipmentShare",
+        "open_count": 443
+      },
+      {
+        "slug": "penske-truck-leasing",
+        "name": "Penske Truck Leasing",
+        "open_count": 443
+      },
+      {
+        "slug": "wm",
+        "name": "WM",
+        "open_count": 346
+      },
+      {
+        "slug": "spacex",
+        "name": "SpaceX",
+        "open_count": 237
+      },
+      {
+        "slug": "ars",
+        "name": "ARS / Rescue Rooter",
+        "open_count": 187
+      },
+      {
+        "slug": "marriott",
+        "name": "Marriott International",
+        "open_count": 170
+      },
+      {
+        "slug": "sun-auto",
+        "name": "Sun Auto Tire & Service",
+        "open_count": 160
+      },
+      {
+        "slug": "srm-concrete",
+        "name": "SRM Concrete",
+        "open_count": 121
+      },
+      {
+        "slug": "ring-power",
+        "name": "Ring Power",
+        "open_count": 88
+      },
+      {
+        "slug": "regal-rexnord",
+        "name": "Regal Rexnord",
+        "open_count": 82
+      },
+      {
+        "slug": "tdindustries",
+        "name": "TDIndustries",
+        "open_count": 73
+      },
+      {
+        "slug": "macys",
+        "name": "Macy's",
+        "open_count": 69
+      },
+      {
+        "slug": "fedex-freight",
+        "name": "FedEx Freight",
+        "open_count": 67
+      },
+      {
+        "slug": "hilton-grand-vacations",
+        "name": "Hilton Grand Vacations",
+        "open_count": 66
+      },
+      {
+        "slug": "renuity",
+        "name": "Renuity",
+        "open_count": 63
+      },
+      {
+        "slug": "anduril",
+        "name": "Anduril Industries",
+        "open_count": 58
+      },
+      {
+        "slug": "shermco",
+        "name": "Shermco Industries",
+        "open_count": 57
+      },
+      {
+        "slug": "hiller",
+        "name": "Hiller Plumbing, Heating, Cooling & Electrical",
+        "open_count": 55
+      },
+      {
+        "slug": "hilton",
+        "name": "Hilton",
+        "open_count": 49
+      },
+      {
+        "slug": "cornerstone-building-brands",
+        "name": "Cornerstone Building Brands",
+        "open_count": 46
+      },
+      {
+        "slug": "encore-fire-protection",
+        "name": "Encore Fire Protection",
+        "open_count": 42
+      },
+      {
+        "slug": "rr-donnelley",
+        "name": "RR Donnelley",
+        "open_count": 42
+      },
+      {
+        "slug": "california-closets",
+        "name": "California Closets",
+        "open_count": 31
+      },
+      {
+        "slug": "premier-truck-group",
+        "name": "Premier Truck Group",
+        "open_count": 29
+      },
+      {
+        "slug": "wabtec",
+        "name": "Wabtec",
+        "open_count": 28
+      },
+      {
+        "slug": "carlisle",
+        "name": "Carlisle Companies",
+        "open_count": 26
+      },
+      {
+        "slug": "boyd-gaming",
+        "name": "Boyd Gaming",
+        "open_count": 26
+      },
+      {
+        "slug": "the-wonderful-company",
+        "name": "The Wonderful Company",
+        "open_count": 25
+      },
+      {
+        "slug": "blains-farm-fleet",
+        "name": "Blain's Farm & Fleet",
+        "open_count": 24
+      },
+      {
+        "slug": "mcwane",
+        "name": "McWane",
+        "open_count": 24
+      },
+      {
+        "slug": "vylor",
+        "name": "Vylor",
+        "open_count": 23
+      },
+      {
+        "slug": "titan-america",
+        "name": "Titan America",
+        "open_count": 22
+      },
+      {
+        "slug": "base-power",
+        "name": "Base Power",
+        "open_count": 21
+      },
+      {
+        "slug": "fortis-fire-safety",
+        "name": "Fortis Fire & Safety",
+        "open_count": 20
+      },
+      {
+        "slug": "minerals-technologies",
+        "name": "Minerals Technologies",
+        "open_count": 20
+      },
+      {
+        "slug": "bosch",
+        "name": "Bosch",
+        "open_count": 19
+      },
+      {
+        "slug": "cencora",
+        "name": "Cencora",
+        "open_count": 18
+      },
+      {
+        "slug": "disney",
+        "name": "Disney",
+        "open_count": 16
+      },
+      {
+        "slug": "avery-dennison",
+        "name": "Avery Dennison",
+        "open_count": 15
+      },
+      {
+        "slug": "honda",
+        "name": "Honda",
+        "open_count": 14
+      },
+      {
+        "slug": "sika",
+        "name": "Sika",
+        "open_count": 14
+      },
+      {
+        "slug": "abbvie",
+        "name": "AbbVie",
+        "open_count": 14
+      },
+      {
+        "slug": "contitech",
+        "name": "ContiTech",
+        "open_count": 12
+      },
+      {
+        "slug": "hawthorne-cat",
+        "name": "Hawthorne Cat",
+        "open_count": 11
+      },
+      {
+        "slug": "spartannash",
+        "name": "SpartanNash",
+        "open_count": 11
+      },
+      {
+        "slug": "fortune-brands",
+        "name": "Fortune Brands Innovations",
+        "open_count": 11
+      },
+      {
+        "slug": "sherwin-williams",
+        "name": "Sherwin-Williams",
+        "open_count": 11
+      },
+      {
+        "slug": "mantis-innovation",
+        "name": "Mantis Innovation",
+        "open_count": 10
+      },
+      {
+        "slug": "micro1",
+        "name": "micro1",
+        "open_count": 10
+      },
+      {
+        "slug": "wallick-communities",
+        "name": "Wallick Communities",
+        "open_count": 7
+      },
+      {
+        "slug": "wesley-enhanced-living",
+        "name": "Wesley Enhanced Living",
+        "open_count": 4
+      },
+      {
+        "slug": "afterquery",
+        "name": "AfterQuery",
+        "open_count": 4
+      }
+    ]
+  },
+  "sample_open_jobs": [
+    {
+      "id": "7a38d0ff-70b4-489f-98b0-6c7983405638",
+      "title": "HVAC Canvassing Expert",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$16.50/hr",
+      "location": "Ellenwood, GA",
+      "remote": false,
+      "listed": "2026-11-03",
+      "first_seen_at": "2026-11-24T19:27:45.893227+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-canvassing-expert-7a38d0ff70b4"
+    },
+    {
+      "id": "77dfb69a-7eec-49ec-9e8c-a97f2391151c",
+      "title": "PPM- Industrial Maintenance Trainer (DOM SC); 3.1",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "Maintenance",
+      "kind_slug": "maintenance",
+      "pay": null,
+      "location": "Bennettsville, SC",
+      "remote": false,
+      "listed": "2026-08-19",
+      "first_seen_at": "2026-11-25T01:05:34.706187+00:00",
+      "url": "https://tradesjobs.now/jobs/ppm-industrial-maintenance-trainer-dom-sc-3-1-77dfb69a7eec"
+    },
+    {
+      "id": "fdb0b6c9-b1a1-409c-ba37-e23b8f798a2b",
+      "title": "Senior Machinist / Construction & Field Ops Lead",
+      "platform": "micro1",
+      "platform_slug": "micro1",
+      "kind": "Maintenance",
+      "kind_slug": "maintenance",
+      "pay": "$40–$60/hr",
+      "location": "Remote",
+      "remote": true,
+      "listed": "2026-09-29",
+      "first_seen_at": "2026-12-04T18:06:33.268984+00:00",
+      "url": "https://tradesjobs.now/jobs/senior-machinist-construction-field-ops-lead-fdb0b6c9b1a1"
+    },
+    {
+      "id": "56b35f77-c5fd-4159-99f0-c80ad405059b",
+      "title": "Experienced HVAC Service Selling Tech",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$150,000/yr",
+      "location": "Katy, TX",
+      "remote": false,
+      "listed": "2026-12-11",
+      "first_seen_at": "2026-12-11T20:05:26.813661+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-selling-tech-56b35f77c5fd"
+    },
+    {
+      "id": "796e9b25-6613-47fb-9f89-8a4630fc8c24",
+      "title": "Experienced HVAC Service Selling Tech",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$150,000/yr",
+      "location": "Houston, TX",
+      "remote": false,
+      "listed": "2026-12-11",
+      "first_seen_at": "2026-12-11T20:05:26.813661+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-selling-tech-796e9b256613"
+    },
+    {
+      "id": "c059fd0e-e5e9-491c-92f1-47b84bfc5a1f",
+      "title": "Experienced HVAC Service Selling Tech",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$100,000/yr",
+      "location": "Webster, TX",
+      "remote": false,
+      "listed": "2026-12-09",
+      "first_seen_at": "2026-12-09T18:05:26.993655+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-selling-tech-c059fd0ee5e9"
+    },
+    {
+      "id": "fe6022c3-d531-4227-b6d0-930dea57bfae",
+      "title": "A/C Refrigeration Specialist",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$33.89–$42.36/hr",
+      "location": "Honolulu, HI",
+      "remote": false,
+      "listed": "2026-10-30",
+      "first_seen_at": "2026-11-25T02:07:57.58613+00:00",
+      "url": "https://tradesjobs.now/jobs/a-c-refrigeration-specialist-fe6022c3d531"
+    },
+    {
+      "id": "f8222eeb-d1ce-4bff-a35a-5c00469ca881",
+      "title": "Experienced HVAC Service Technician",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$40+/hr",
+      "location": "Owings Mills, MD",
+      "remote": false,
+      "listed": "2026-09-21",
+      "first_seen_at": "2026-11-24T20:41:59.080332+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-technician-f8222eebd1ce"
+    },
+    {
+      "id": "4fecd092-f54f-46e6-b2f7-d5b2abe2b2a6",
+      "title": "Experienced HVAC Service Technician",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$60,000–$100,000/yr",
+      "location": "Garner, NC",
+      "remote": false,
+      "listed": "2026-10-20",
+      "first_seen_at": "2026-11-24T20:41:59.080332+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-technician-4fecd092f54f"
+    },
+    {
+      "id": "1421c3f5-7dc6-4597-96e0-35be5129d73f",
+      "title": "Experienced HVAC Service Technician",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$40+/hr",
+      "location": "Glen Burnie, MD",
+      "remote": false,
+      "listed": "2026-09-21",
+      "first_seen_at": "2026-11-24T20:41:59.080332+00:00",
+      "url": "https://tradesjobs.now/jobs/experienced-hvac-service-technician-1421c3f57dc6"
+    },
+    {
+      "id": "fff8e189-15ee-40e7-9d38-301fef7df493",
+      "title": "HVAC Technician",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$30–$40/hr typical at Marriott International (HVAC jobs)",
+      "location": "Grapevine, TX",
+      "remote": false,
+      "listed": "2026-12-15",
+      "first_seen_at": "2026-12-15T15:07:36.275196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-fff8e18915ee"
+    },
+    {
+      "id": "fae6c80a-df91-4079-b999-e883e5d46fc6",
+      "title": "HVAC Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Charlotte, NC",
+      "remote": false,
+      "listed": "2026-09-16",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-fae6c80adf91"
+    },
+    {
+      "id": "4c94502a-a4df-4b03-8c4e-04129fae0ffc",
+      "title": "HVAC Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Durham, NC",
+      "remote": false,
+      "listed": "2026-09-02",
+      "first_seen_at": "2026-11-25T01:05:34.706187+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-4c94502aa4df"
+    },
+    {
+      "id": "ddd55dd0-eede-4efb-b3a3-c2bbe30660d1",
+      "title": "HVAC Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Richmond, VA",
+      "remote": false,
+      "listed": "2026-08-24",
+      "first_seen_at": "2026-11-25T04:05:32.678684+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-ddd55dd0eede"
+    },
+    {
+      "id": "f4c83805-f2f3-4757-a928-58200b7e6216",
+      "title": "HVAC Technician",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$100,000/yr",
+      "location": "Saint Petersburg, FL",
+      "remote": false,
+      "listed": "2026-12-03",
+      "first_seen_at": "2026-12-03T16:05:26.901639+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-f4c83805f2f3"
+    },
+    {
+      "id": "86fbc26a-9190-4694-a902-16113a9b2d9b",
+      "title": "HVAC Technician",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$30–$40/hr typical at Marriott International (HVAC jobs)",
+      "location": "Grapevine, TX",
+      "remote": false,
+      "listed": "2026-11-30",
+      "first_seen_at": "2026-11-30T20:07:20.595203+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-86fbc26a9190"
+    },
+    {
+      "id": "f2962670-129c-4354-b46b-a905047da699",
+      "title": "HVAC Technician",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$34.00/hr",
+      "location": "Fort Worth, TX",
+      "remote": false,
+      "listed": "2026-12-15",
+      "first_seen_at": "2026-12-15T16:08:05.406812+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-f2962670129c"
+    },
+    {
+      "id": "068813e1-b628-48d3-95b9-960895f5305d",
+      "title": "HVAC Technician",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$34.00/hr",
+      "location": "Tampa, FL",
+      "remote": false,
+      "listed": "2026-12-10",
+      "first_seen_at": "2026-12-10T20:07:39.873294+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-068813e1b628"
+    },
+    {
+      "id": "19c0631c-7773-4e29-8ced-6dd73961f39e",
+      "title": "HVAC Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Houston, TX",
+      "remote": false,
+      "listed": "2026-10-09",
+      "first_seen_at": "2026-11-25T01:05:34.706187+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-19c0631c7773"
+    },
+    {
+      "id": "fdd3a0f5-e14c-4326-b241-8976d7755aa8",
+      "title": "EXPIERENCED HVAC SERVICE TECH",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$100,000/yr",
+      "location": "Atlanta, GA",
+      "remote": false,
+      "listed": "2026-11-24",
+      "first_seen_at": "2026-11-24T23:05:28.123061+00:00",
+      "url": "https://tradesjobs.now/jobs/expierenced-hvac-service-tech-fdd3a0f5e14c"
+    },
+    {
+      "id": "d362388f-18e4-4a2d-81de-22d35782eb55",
+      "title": "HVAC Technician",
+      "platform": "SpaceX",
+      "platform_slug": "spacex",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$23.00–$29.75/hr",
+      "location": "Vandenberg, CA",
+      "remote": false,
+      "listed": "2026-11-30",
+      "first_seen_at": "2026-11-30T17:05:53.426684+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-d362388f18e4"
+    },
+    {
+      "id": "86c54512-8cc0-4a72-81e5-d6e71d05f731",
+      "title": "HVAC Warranty Technician",
+      "platform": "ARS / Rescue Rooter",
+      "platform_slug": "ars",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$28–$34/hr",
+      "location": "Denver, CO",
+      "remote": false,
+      "listed": "2026-11-02",
+      "first_seen_at": "2026-11-24T19:27:45.893227+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-warranty-technician-86c545128cc0"
+    },
+    {
+      "id": "cfbf2755-086b-4ca7-93e6-dbaa687cf44d",
+      "title": "HVAC Service Team Leader",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$35/hr",
+      "location": "Florence, AL",
+      "remote": false,
+      "listed": "2026-10-14",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-team-leader-cfbf2755086b"
+    },
+    {
+      "id": "5f9e468e-8c34-47fe-980f-990cd98eaff8",
+      "title": "HVAC Mechanic (EPA - Research Triangle Park)",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Research Triangle Park, NC",
+      "remote": false,
+      "listed": "2026-11-24",
+      "first_seen_at": "2026-11-24T19:27:58.235222+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-mechanic-epa-research-triangle-park-5f9e468e8c34"
+    },
+    {
+      "id": "d71b7a54-3313-41d0-b423-24baa1b0c1fa",
+      "title": "HVAC/Refrigeration Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Waltham, MA",
+      "remote": false,
+      "listed": "2026-10-29",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-refrigeration-technician-d71b7a543313"
+    },
+    {
+      "id": "b12e7a20-bee8-42f4-a516-1b01d5d1affb",
+      "title": "HVAC Technician - Commercial",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "up to $47.85/hr",
+      "location": "Plainview, NY",
+      "remote": false,
+      "listed": "2026-06-24",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-commercial-b12e7a20bee8"
+    },
+    {
+      "id": "b28b1333-7caf-4a5f-a548-e196351d9e61",
+      "title": "HVAC Technician - Commercial",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "up to $46.23/hr",
+      "location": "Pompton Plains, NJ",
+      "remote": false,
+      "listed": "2026-06-24",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-commercial-b28b13337caf"
+    },
+    {
+      "id": "89472e6d-6a13-4fe2-889b-6b4cecf2e16e",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$25–$40/hr typical at Hiller Plumbing, Heating, Cooling & Electrical (HVAC jobs)",
+      "location": "Lebanon, TN",
+      "remote": false,
+      "listed": "2026-12-11",
+      "first_seen_at": "2026-12-11T22:05:28.925834+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-89472e6d6a13"
+    },
+    {
+      "id": "a33ddd1e-c541-47b1-a631-4546e48d1ae2",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$35/hr",
+      "location": "Jackson, TN",
+      "remote": false,
+      "listed": "2026-11-19",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-a33ddd1ec541"
+    },
+    {
+      "id": "ee202df8-4925-4a27-9a90-ff2be74318ed",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$23–$30/hr",
+      "location": "Bowling Green, KY",
+      "remote": false,
+      "listed": "2026-09-28",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-ee202df84925"
+    },
+    {
+      "id": "1380f18b-5487-486b-bbf5-aefeac680355",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$35/hr",
+      "location": "Huntsville, AL",
+      "remote": false,
+      "listed": "2026-09-18",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-1380f18b5487"
+    },
+    {
+      "id": "2f46cef2-f74e-4336-9b55-380c59f5b663",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$35/hr",
+      "location": "Dickson, TN",
+      "remote": false,
+      "listed": "2026-09-18",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-2f46cef2f74e"
+    },
+    {
+      "id": "cae719b5-df16-40a8-95cb-14a927039219",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$20–$30/hr",
+      "location": "Clarksville, TN",
+      "remote": false,
+      "listed": "2026-05-08",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-cae719b5df16"
+    },
+    {
+      "id": "7745b3de-eaab-4b19-846b-1e5ebec9d839",
+      "title": "HVAC Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$25–$30/hr",
+      "location": "Florence, AL",
+      "remote": false,
+      "listed": "2026-11-16",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-7745b3deeaab"
+    },
+    {
+      "id": "42265f1b-f901-4ca5-bbec-b17427897057",
+      "title": "HVAC Commercial Technician - Baylor University",
+      "platform": "TDIndustries",
+      "platform_slug": "tdindustries",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": null,
+      "location": "Waco, TX",
+      "remote": false,
+      "listed": "2026-10-20",
+      "first_seen_at": "2026-11-27T03:05:28.399251+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-commercial-technician-baylor-university-42265f1bf901"
+    },
+    {
+      "id": "32a6ecab-223b-4495-85fd-7ec88de96f9a",
+      "title": "HVAC Service Technician - Sign On Bonus Up to $5000",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$35–$40/hr",
+      "location": "Chattanooga, TN",
+      "remote": false,
+      "listed": "2026-07-07",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-sign-on-bonus-up-to-5000-32a6ecab223b"
+    },
+    {
+      "id": "cdd68698-5922-4e9f-b2e1-2e310251a829",
+      "title": "National Traveling HVAC/Refrigeration Sr. Superintendent",
+      "platform": "TDIndustries",
+      "platform_slug": "tdindustries",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": null,
+      "location": "Dallas, TX",
+      "remote": false,
+      "listed": "2026-10-20",
+      "first_seen_at": "2026-11-27T03:05:28.399251+00:00",
+      "url": "https://tradesjobs.now/jobs/national-traveling-hvac-refrigeration-sr-superintendent-cdd686985922"
+    },
+    {
+      "id": "3bde5c60-f740-4fb8-b541-b4b5a1b7f1a1",
+      "title": "HVAC/Low Temp Refrigeration Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Cincinnati, OH",
+      "remote": false,
+      "listed": "2026-11-05",
+      "first_seen_at": "2026-11-24T20:42:09.406573+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-low-temp-refrigeration-technician-3bde5c60f740"
+    },
+    {
+      "id": "08787af0-ca66-4273-9e45-4099444b008d",
+      "title": "HVAC Tech",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$28/hr",
+      "location": "San Fernando, CA",
+      "remote": false,
+      "listed": "2026-09-22",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-tech-08787af0ca66"
+    },
+    {
+      "id": "fa604726-5073-40fa-bd6c-484f9d847c81",
+      "title": "HVAC Tech",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$30–$35/hr",
+      "location": "Minneapolis, MN",
+      "remote": false,
+      "listed": "2026-10-13",
+      "first_seen_at": "2026-11-25T02:05:33.565985+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-tech-fa6047265073"
+    },
+    {
+      "id": "31760db9-a15b-4de9-b202-cf338fe4945f",
+      "title": "Engineer III - HVACR Experience Required",
+      "platform": "Marriott International",
+      "platform_slug": "marriott",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$30–$40/hr typical at Marriott International (HVAC jobs)",
+      "location": "Tampa, FL",
+      "remote": false,
+      "listed": "2026-11-25",
+      "first_seen_at": "2026-11-25T20:07:24.469193+00:00",
+      "url": "https://tradesjobs.now/jobs/engineer-iii-hvacr-experience-required-31760db9a15b"
+    },
+    {
+      "id": "33f29bbc-de1f-4a2a-b45f-5231b8c3bd03",
+      "title": "High Pressure Steam Boiler Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$48.41–$65.49/hr",
+      "location": "Huntington Beach, CA",
+      "remote": false,
+      "listed": "2026-12-16",
+      "first_seen_at": "2026-12-17T03:05:08.455621+00:00",
+      "url": "https://tradesjobs.now/jobs/high-pressure-steam-boiler-technician-33f29bbcde1f"
+    },
+    {
+      "id": "59314a74-311a-43c0-900a-2664cecd2356",
+      "title": "HVAC Superintendent",
+      "platform": "TDIndustries",
+      "platform_slug": "tdindustries",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": null,
+      "location": "Phoenix, AZ",
+      "remote": false,
+      "listed": "2026-09-23",
+      "first_seen_at": "2026-11-27T03:05:28.399251+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-superintendent-59314a74311a"
+    },
+    {
+      "id": "05c2a9f6-e4cd-42c5-a0e9-0a0643f5652a",
+      "title": "HVAC Residential Service Technician",
+      "platform": "Hiller Plumbing, Heating, Cooling & Electrical",
+      "platform_slug": "hiller",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$25–$40/hr typical at Hiller Plumbing, Heating, Cooling & Electrical (HVAC jobs)",
+      "location": "Knoxville, TN",
+      "remote": false,
+      "listed": "2026-11-19",
+      "first_seen_at": "2026-11-24T19:27:35.103196+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-residential-service-technician-05c2a9f6e4cd"
+    },
+    {
+      "id": "79681dd6-73cd-46cb-b55a-35024e509ed5",
+      "title": "HVAC Technician",
+      "platform": "Boyd Gaming",
+      "platform_slug": "boyd-gaming",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": null,
+      "location": "St. Charles, United States",
+      "remote": false,
+      "listed": "2026-01-12",
+      "first_seen_at": "2026-11-24T19:28:44.715304+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-technician-79681dd673cd"
+    },
+    {
+      "id": "b423c173-6610-40d7-bd2a-f63945a18357",
+      "title": "Commercial HVAC Refrigeration Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Las Vegas, NV",
+      "remote": false,
+      "listed": "2026-12-16",
+      "first_seen_at": "2026-12-16T20:05:30.721703+00:00",
+      "url": "https://tradesjobs.now/jobs/commercial-hvac-refrigeration-technician-b423c1736610"
+    },
+    {
+      "id": "d7370a71-d354-4642-9ca0-91b214b7cd0f",
+      "title": "Commercial HVAC Refrigeration Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Phoenix, AZ",
+      "remote": false,
+      "listed": "2026-12-16",
+      "first_seen_at": "2026-12-17T03:05:08.455621+00:00",
+      "url": "https://tradesjobs.now/jobs/commercial-hvac-refrigeration-technician-d7370a71d354"
+    },
+    {
+      "id": "eaa6faed-00da-402e-85a8-e496801d9af5",
+      "title": "Tyler Pipe - Industrial Maintenance Millwright",
+      "platform": "McWane",
+      "platform_slug": "mcwane",
+      "kind": "Maintenance",
+      "kind_slug": "maintenance",
+      "pay": "$32.08–$36.09/hr",
+      "location": "Tyler, TX, United States",
+      "remote": false,
+      "listed": "2026-03-04",
+      "first_seen_at": "2026-11-24T19:28:18.416651+00:00",
+      "url": "https://tradesjobs.now/jobs/tyler-pipe-industrial-maintenance-millwright-eaa6faed00da"
+    },
+    {
+      "id": "0a177464-5037-4579-9022-8a282f244a16",
+      "title": "HVAC Service Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "$30.00–$45.00/hr",
+      "location": "Gorham, ME",
+      "remote": false,
+      "listed": "2026-11-18",
+      "first_seen_at": "2026-11-24T19:27:58.235222+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-0a1774645037"
+    },
+    {
+      "id": "f9fc0698-3888-496d-820d-d1406912ca89",
+      "title": "HVAC Service Technician",
+      "platform": "EMCOR Group",
+      "platform_slug": "emcor",
+      "kind": "HVAC",
+      "kind_slug": "hvac",
+      "pay": "~$40–$70/hr typical at EMCOR Group (HVAC jobs)",
+      "location": "Boise, ID",
+      "remote": false,
+      "listed": "2026-12-08",
+      "first_seen_at": "2026-12-08T15:05:29.993508+00:00",
+      "url": "https://tradesjobs.now/jobs/hvac-service-technician-f9fc06983888"
+    }
+  ]
+}
