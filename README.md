@@ -69,3 +69,12 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: TradesJobs.Now (2026). *US Skilled Trades Pay & Licensing by State*, edition 2027.2. https://tradesjobs.now/datasets/us-trade-wages
 
 The live figures, a free JSON/CSV API and the full sources are at [tradesjobs.now/datasets/us-trade-wages](https://tradesjobs.now/datasets/us-trade-wages?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
+
+
+## Q1 January 2027 Hiring Surge Update & Live Agent Discovery
+
+- **Q1 2027 Dataset (Zenodo DOI)**: [10.5281/zenodo.25417177](https://doi.org/10.5281/zenodo.25417177) (`data/q1-2027-us-skilled-trades-wages-50-states.csv` and `data/q1-2027-us-skilled-trades-hiring-summary.json`)
+- **Official MCP Registry**: `now.tradesjobs/trades-jobs` (Streamable HTTP endpoint: https://tradesjobs.now/api/mcp)
+- **A2A Agent Card**: https://tradesjobs.now/.well-known/agent-card.json (JSON-RPC endpoint: https://tradesjobs.now/api/a2a)
+- **Single-File AI Reference**: https://tradesjobs.now/llms-full.txt
+- **Free US Trade Exam Practice Tests**: https://tradesjobs.now/practice-tests
