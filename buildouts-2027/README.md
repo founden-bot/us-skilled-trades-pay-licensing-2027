@@ -17,11 +17,11 @@ Open dataset and live job-feed directory for US electricians, HVAC/cooling techn
 
 ## Free Live RSS & XML Feeds for Worker Channels, Discord/Telegram Bots & Job Boards
 
-- AI Data Center Buildouts RSS: 
-- Solar, BESS & EV Charging RSS: 
-- Low-Voltage & Fiber RSS: 
+- AI Data Center Buildouts RSS: `https://tradesjobs.now/feeds/rss.xml?specialty=data-center&source=github-buildouts`
+- Solar, BESS & EV Charging RSS: `https://tradesjobs.now/feeds/rss.xml?specialty=solar-ev-installer&source=github-buildouts`
+- Low-Voltage & Fiber RSS: `https://tradesjobs.now/feeds/rss.xml?specialty=low-voltage-fiber-technician&source=github-buildouts`
 - Full XML Feed Documentation: https://tradesjobs.now/job-feed?utm_source=github&utm_medium=open-data&utm_campaign=2027-buildouts
 
 ## Files
 
-- [](data-centers-2027.csv) (140 US data centers under construction with county Davis-Bacon union scales, FY 2027 GSA per diem rates, HUD studio rent, and direct links to live nearby openings).
+- [`data-centers-2027.csv`](data-centers-2027.csv) (140 US data centers under construction with county Davis-Bacon union scales, FY 2027 GSA per diem rates, HUD studio rent, and direct links to live nearby openings).
