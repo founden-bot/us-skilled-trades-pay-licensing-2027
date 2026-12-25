@@ -70,11 +70,38 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 
 The live figures, a free JSON/CSV API and the full sources are at [tradesjobs.now/datasets/us-trade-wages](https://tradesjobs.now/datasets/us-trade-wages?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
 
+## Q1 January 2027 Hiring Surge Update, Wage-Comparison Hubs & Live MCP/A2A Discovery (v1.6.0)
 
-## Q1 January 2027 Hiring Surge Update & Live Agent Discovery
+As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide) indexes **39,291 live open US skilled-trades jobs** across **423 employers** (3,016 newly listed in the last 7 days), refreshed every three hours directly from employers' public career pages. Live posted hourly medians on the board: **Lineworkers $45/hr**, **Electricians $40/hr**, **HVAC Technicians $35/hr**, **Plumbers & Pipefitters $35/hr**, **Welders $30/hr**, **Industrial Maintenance & Millwrights $30/hr**, **Auto/Diesel Mechanics $30/hr**, and **Apprentices & Helpers $20/hr**.
 
-- **Q1 2027 Dataset (Zenodo DOI)**: [10.5281/zenodo.25417177](https://doi.org/10.5281/zenodo.25417177) (`data/q1-2027-us-skilled-trades-wages-50-states.csv` and `data/q1-2027-us-skilled-trades-hiring-summary.json`)
-- **Official MCP Registry**: `now.tradesjobs/trades-jobs` (Streamable HTTP endpoint: https://tradesjobs.now/api/mcp)
-- **A2A Agent Card**: https://tradesjobs.now/.well-known/agent-card.json (JSON-RPC endpoint: https://tradesjobs.now/api/a2a)
-- **Single-File AI Reference**: https://tradesjobs.now/llms-full.txt
-- **Free US Trade Exam Practice Tests**: https://tradesjobs.now/practice-tests
+### January 2027 Job-Switcher & Wage-Comparison Destinations
+- **Data Center Construction Jobs**: https://tradesjobs.now/data-center-jobs (US campuses under construction, nearby electrician, HVAC, pipefitter, welder and low-voltage/fiber openings, union scales, and travel pay)
+- **Solar, BESS & EV Charging Jobs**: https://tradesjobs.now/solar-ev-jobs (utility-scale solar, battery storage, EV charging and low-voltage/fiber hubs)
+- **Storm-Response, Overtime & FY 2027 GSA Per-Diem Travel Pay Comparator**: https://tradesjobs.now/storm-travel-pay (official FY 2027 GSA $181/day standard + 297 metro rates across lineman, commercial HVAC, industrial electrician, pipefitter, welder, and millwright travel schedules)
+- **Union Journeyman Pay Scales by Local**: https://tradesjobs.now/union-pay (IBEW, UA, SMART, Ironworkers, Boilermakers, Sprinkler Fitters, Elevator Constructors, Insulators, Roofers, and OPCMIA Davis-Bacon scales)
+- **First-Year Apprentice Starting Pay & Open Windows**: https://tradesjobs.now/apprenticeships/first-year-pay and https://tradesjobs.now/apprenticeships/openings
+- **Side-by-Side Trade Comparisons**: https://tradesjobs.now/compare (Electrician vs HVAC, Electrician vs Plumber, Welder vs Electrician, Plumber vs HVAC, and 15+ pairs across all 50 states)
+- **Multi-State Trade License Reciprocity**: https://tradesjobs.now/license-transfer (Electrician, HVAC, and Plumbing state-to-state license transfer rules)
+- **Davis-Bacon County Prevailing Wages & Free WH-347 Certified Payroll**: https://tradesjobs.now/prevailing-wage and https://tradesjobs.now/prevailing-wage/certified-payroll
+- **Career Change from Office to Trades**: https://tradesjobs.now/career-change-to-trades
+
+### Public Streamable HTTP MCP Server (v1.6.0, Free, No Auth)
+- **Official MCP Registry**: `now.tradesjobs/trades-jobs` (v1.6.0, active) | **Glama**: https://glama.ai/mcp/connectors/now.tradesjobs/trades-jobs
+- **Streamable HTTP Endpoint**: `https://tradesjobs.now/api/mcp`
+- **Discovery Cards**: `https://tradesjobs.now/.well-known/mcp.json` | `https://tradesjobs.now/.well-known/agent-card.json` (A2A JSON-RPC: `https://tradesjobs.now/api/a2a`) | `https://tradesjobs.now/.well-known/ai-catalog.json`
+- **AI Full Reference**: `https://tradesjobs.now/llms.txt` and `https://tradesjobs.now/llms-full.txt`
+- **Open Q1 2027 Dataset (Zenodo DOI)**: [10.5281/zenodo.25417177](https://doi.org/10.5281/zenodo.25417177) | JSON/CSV API: `https://tradesjobs.now/api/v1/wages` and `https://tradesjobs.now/api/v1/jobs`
+
+12 read-only MCP tools available with zero authentication:
+`search_trades_jobs`, `get_trades_pay`, `compare_trades_wages_and_apprenticeships`, `get_trades_job_market`, `get_trades_employer`, `get_trade_license_requirements`, `get_trade_apprenticeship`, `find_trade_schools`, `compare_office_job_with_trades`, `check_license_in_another_state`, `get_prevailing_wage_rates`, and `compare_storm_travel_pay`.
+
+```json
+{
+  "mcpServers": {
+    "tradesjobs-now": {
+      "type": "streamable-http",
+      "url": "https://tradesjobs.now/api/mcp"
+    }
+  }
+}
+```
