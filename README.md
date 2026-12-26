@@ -114,3 +114,9 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **2027 Adopted Code Editions by State:** [NEC Electrical Code](https://tradesjobs.now/nec-code-by-state) | [Plumbing Code (IPC vs UPC)](https://tradesjobs.now/plumbing-code-by-state) | [Mechanical Code (IMC vs UMC)](https://tradesjobs.now/mechanical-code-by-state)
 - **AI Assistant MCP Server (v1.6.0) & Open API:** [tradesjobs.now/mcp-server](https://tradesjobs.now/mcp-server) | [tradesjobs.now/llms.txt](https://tradesjobs.now/llms.txt)
 - **For Trade Schools & US Contractors:** [Student inquiries for accredited trade schools](https://tradesjobs.now/for-schools) | [Monthly hiring plans for US trade contractors](https://tradesjobs.now/for-employers)
+
+## January 2027 Open-Apply US Skilled Trades & Data Center / Fiber Jobs
+- **Live Open-Apply HTML Index (474 verified US roles with posted pay)**: [jan-2027-open-apply-trades-jobs.html](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jan-2027-open-apply-trades-jobs.html)
+- **CSV / JSON Downloads**: `data/jan-2027-us-open-apply-trades-jobs.csv` | `data/jan-2027-us-open-apply-trades-jobs.json`
+- **Archival Zenodo DOI**: [10.5281/zenodo.25649058](https://zenodo.org/records/25649058)
+- **Live Hourly-Updated Board**: [TradesJobs.Now Open Jobs](https://tradesjobs.now/jobs) | [Data Center & Fiber Jobs](https://tradesjobs.now/data-center-jobs) | [Electrician](https://tradesjobs.now/roles/electrician) | [HVAC](https://tradesjobs.now/roles/hvac) | [Plumbing](https://tradesjobs.now/roles/plumbing) | [Welding](https://tradesjobs.now/roles/welding)
