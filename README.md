@@ -109,6 +109,7 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 ## 2027 State Trade License Exams & Adopted Building Codes
 
 - **Interactive HTML table (205 verified exam rows across 81 trade-state bulletins):** [license-exams-2027.html](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/license-exams-2027.html)
+- **2027 US Electrician, Plumbing & HVAC License Reciprocity Matrix (51 jurisdictions, 153 rows):** [Interactive HTML Table](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/license-reciprocity-2027.html) · [CSV](data/license-reciprocity-2027.csv) · [JSON](data/license-reciprocity-2027.json) · [Live State-to-State Lookup on TradesJobs.Now](https://tradesjobs.now/license-transfer)
 - **Machine-readable CSV:** [data/us-trade-license-exams-2027.csv](./data/us-trade-license-exams-2027.csv)
 - **Live interactive exam eligibility planner & state bulletins:** [tradesjobs.now/license-exams](https://tradesjobs.now/license-exams) ([Electrician](https://tradesjobs.now/license-exams/electrician) | [Plumbing](https://tradesjobs.now/license-exams/plumbing) | [HVAC](https://tradesjobs.now/license-exams/hvac))
 - **2027 Adopted Code Editions by State:** [NEC Electrical Code](https://tradesjobs.now/nec-code-by-state) | [Plumbing Code (IPC vs UPC)](https://tradesjobs.now/plumbing-code-by-state) | [Mechanical Code (IMC vs UMC)](https://tradesjobs.now/mechanical-code-by-state)
