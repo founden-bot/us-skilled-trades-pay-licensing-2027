@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027 US Electrician, Plumbing &amp; HVAC License Reciprocity Matrix | TradesJobs.Now Open Data</title>
+  <meta name="description" content="Verified 51-jurisdiction state licensing and formal reciprocity agreement matrix for US electricians, plumbers, and HVAC technicians. Free CSV, JSON, and state transfer guides by TradesJobs.Now." />
+  <link rel="canonical" href="https://tradesjobs.now/license-transfer" />
+  <style>
+    :root { --primary:#00727A; --pale:#EBF5F5; --ink:#111827; --muted:#4B5563; --border:#D6E2E3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+    .wrap { max-width:1120px; margin:0 auto; padding:28px 20px 64px; }
+    .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; border-bottom:1px solid var(--border); padding-bottom:16px; }
+    .brand { font-weight:700; font-size:18px; color:var(--ink); text-decoration:none; }
+    .nav a { color:var(--primary); text-decoration:none; font-size:14px; font-weight:600; margin-left:16px; }
+    h1 { font-size:clamp(26px,4vw,38px); line-height:1.15; margin:24px 0 10px; }
+    .lede { max-width:740px; color:var(--muted); font-size:16px; margin:0 0 20px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:20px 0 24px; }
+    .card { background:#F8FAFA; border:1px solid var(--border); border-radius:14px; padding:16px; }
+    .card b { display:block; font-size:24px; color:var(--primary); }
+    .card span { font-size:13px; color:var(--muted); }
+    .bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:16px 0 18px; }
+    .bar input, .bar select { padding:9px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; }
+    .btn { display:inline-block; background:var(--primary); color:#fff; text-decoration:none; padding:9px 14px; border-radius:10px; font-size:14px; font-weight:600; }
+    .btn.alt { background:var(--pale); color:var(--primary); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:11px 12px; border-bottom:1px solid #EEF3F3; vertical-align:top; }
+    th { background:#F8FAFA; font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    td a { color:var(--primary); text-decoration:none; font-weight:600; }
+    td a:hover { text-decoration:underline; }
+    footer { margin-top:32px; font-size:13px; color:var(--muted); border-top:1px solid var(--border); padding-top:16px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "2027 US Electrician, Plumbing, and HVAC License Reciprocity Matrix",
+    "description": "Verified state licensing requirements and formal reciprocity agreements across all 50 US states and DC for electricians, plumbers, and HVAC technicians.",
+    "url": "https://tradesjobs.now/license-transfer",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": { "@type": "Organization", "name": "TradesJobs.Now", "url": "https://tradesjobs.now" },
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data/license-reciprocity-2027.csv" },
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data/license-reciprocity-2027.json" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="https://tradesjobs.now">TradesJobs.Now Open Data</a>
+      <div class="nav">
+        <a href="./index.html">All 2027 Datasets</a>
+        <a href="https://tradesjobs.now/license-transfer">Interactive Lookup</a>
+        <a href="https://tradesjobs.now/practice-tests">Practice Exams</a>
+        <a href="https://tradesjobs.now/pay">State Pay</a>
+      </div>
+    </div>
+
+    <h1>2027 US Electrician, Plumbing &amp; HVAC License Reciprocity Matrix</h1>
+    <p class="lede">Verified across all 50 US states and Washington, DC directly against state licensing board statutes and formal reciprocity agreements (checked December 24, 2026). Published under CC BY 4.0 by <a href="https://tradesjobs.now/license-transfer" style="color:var(--primary);font-weight:600;">TradesJobs.Now</a>.</p>
+
+    <div class="cards">
+      <div class="card"><b>31 states</b><span>Electrician formal reciprocity agreements (34 state-licensed)</span></div>
+      <div class="card"><b>23 states</b><span>Plumbing formal reciprocity agreements (34 state-licensed)</span></div>
+      <div class="card"><b>10 states</b><span>HVAC formal reciprocity agreements (15 state-licensed, 16 local)</span></div>
+      <div class="card"><b>153 rows</b><span>Complete 51-jurisdiction x 3-trade open CSV &amp; JSON</span></div>
+    </div>
+
+    <div class="bar">
+      <input id="q" type="search" placeholder="Filter by state, code (TX, OR, OH)..." style="min-width:240px;flex:1;" />
+      <select id="trade">
+        <option value="">All trades (153 rows)</option>
+        <option value="electrician">Electrician (51)</option>
+        <option value="plumbing">Plumbing (51)</option>
+        <option value="hvac">HVAC (51)</option>
+      </select>
+      <a class="btn" href="./data/license-reciprocity-2027.csv" download>Download CSV</a>
+      <a class="btn alt" href="./data/license-reciprocity-2027.json" download>Download JSON</a>
+      <a class="btn alt" href="https://tradesjobs.now/license-transfer">Full State-to-State Tool</a>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Trade</th>
+            <th>Worker Rule</th>
+            <th style="text-align:right;">Agreements</th>
+            <th>Accepted Origin States</th>
+            <th>Verified Guides</th>
+          </tr>
+        </thead>
+        <tbody id="rows">
+          <tr data-trade="electrician" data-text="alabama al electrician la, ms, nc, oh, sc, tn, tx, va unclear">
+      <td><strong>Alabama</strong> (AL)</td>
+      <td>Electrician</td>
+      <td>unclear</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">8</td>
+      <td>LA, MS, NC, OH, SC, TN, TX, VA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/alabama">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alabama">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="alabama al plumbing ms state license">
+      <td><strong>Alabama</strong> (AL)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>MS</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/alabama">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alabama">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="alabama al hvac la, ms, sc, tn, wv no state worker license">
+      <td><strong>Alabama</strong> (AL)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">5</td>
+      <td>LA, MS, SC, TN, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/alabama">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alabama">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="alaska ak electrician al, ar, ca, co, ct, de, hi, ia, id, ky, ma, md, me, mi, mn, mt, nd, ne, nh, nm, ok, or, ri, sd, tx, ut, va, vt, wa, wi, wv, wy state license">
+      <td><strong>Alaska</strong> (AK)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">32</td>
+      <td>AL, AR, CA, CO, CT, DE, HI, IA, ID, KY, MA, MD, ME, MI, MN, MT, ND, NE, NH, NM, OK, OR, RI, SD, TX, UT, VA, VT, WA, WI, WV, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/alaska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alaska">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="alaska ak plumbing ar, ca, ct, hi, id, la, ma, md, mi, mn, mt, nc, nd, nh, nj, nv, ok, or, ri, sd, tx, ut, va, vt, wa, wv state license">
+      <td><strong>Alaska</strong> (AK)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">26</td>
+      <td>AR, CA, CT, HI, ID, LA, MA, MD, MI, MN, MT, NC, ND, NH, NJ, NV, OK, OR, RI, SD, TX, UT, VA, VT, WA, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/alaska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alaska">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="alaska ak hvac none by formal agreement no state worker license">
+      <td><strong>Alaska</strong> (AK)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/alaska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/alaska">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="arizona az electrician none by formal agreement no state worker license">
+      <td><strong>Arizona</strong> (AZ)</td>
+      <td>Electrician</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/arizona">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arizona">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="arizona az plumbing none by formal agreement no state worker license">
+      <td><strong>Arizona</strong> (AZ)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/arizona">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arizona">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="arizona az hvac none by formal agreement no state worker license">
+      <td><strong>Arizona</strong> (AZ)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/arizona">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arizona">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="arkansas ar electrician ak, co, ia, id, me, mn, mt, nd, ne, nh, nm, ok, or, sd, tx, vt, wi, wy state license">
+      <td><strong>Arkansas</strong> (AR)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">18</td>
+      <td>AK, CO, IA, ID, ME, MN, MT, ND, NE, NH, NM, OK, OR, SD, TX, VT, WI, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/arkansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arkansas">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="arkansas ar plumbing la, oh, ok, tx state license">
+      <td><strong>Arkansas</strong> (AR)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">4</td>
+      <td>LA, OH, OK, TX</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/arkansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arkansas">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="arkansas ar hvac none by formal agreement registration">
+      <td><strong>Arkansas</strong> (AR)</td>
+      <td>HVAC</td>
+      <td>registration</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/arkansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/arkansas">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="california ca electrician az state license">
+      <td><strong>California</strong> (CA)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>AZ</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/california">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/california">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="california ca plumbing az no state worker license">
+      <td><strong>California</strong> (CA)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>AZ</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/california">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/california">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="california ca hvac az, nv no state worker license">
+      <td><strong>California</strong> (CA)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>AZ, NV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/california">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/california">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="colorado co electrician ak, ar, ia, id, mn, mt, nd, ne, nh, nm, ok, sd, ut, wy state license">
+      <td><strong>Colorado</strong> (CO)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">14</td>
+      <td>AK, AR, IA, ID, MN, MT, ND, NE, NH, NM, OK, SD, UT, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/colorado">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/colorado">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="colorado co plumbing none by formal agreement state license">
+      <td><strong>Colorado</strong> (CO)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/colorado">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/colorado">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="colorado co hvac none by formal agreement local / county">
+      <td><strong>Colorado</strong> (CO)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/colorado">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/colorado">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="connecticut ct electrician none by formal agreement state license">
+      <td><strong>Connecticut</strong> (CT)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/connecticut">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/connecticut">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="connecticut ct plumbing none by formal agreement state license">
+      <td><strong>Connecticut</strong> (CT)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/connecticut">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/connecticut">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="connecticut ct hvac none by formal agreement state license">
+      <td><strong>Connecticut</strong> (CT)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/connecticut">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/connecticut">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="delaware de electrician none by formal agreement state license">
+      <td><strong>Delaware</strong> (DE)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/delaware">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/delaware">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="delaware de plumbing none by formal agreement no state worker license">
+      <td><strong>Delaware</strong> (DE)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/delaware">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/delaware">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="delaware de hvac none by formal agreement no state worker license">
+      <td><strong>Delaware</strong> (DE)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/delaware">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/delaware">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="district of columbia dc electrician md, va state license">
+      <td><strong>District of Columbia</strong> (DC)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>MD, VA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/district-of-columbia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/district-of-columbia">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="district of columbia dc plumbing md state license">
+      <td><strong>District of Columbia</strong> (DC)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>MD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/district-of-columbia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/district-of-columbia">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="district of columbia dc hvac none by formal agreement state license">
+      <td><strong>District of Columbia</strong> (DC)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/district-of-columbia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/district-of-columbia">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="florida fl electrician none by formal agreement local / county">
+      <td><strong>Florida</strong> (FL)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/florida">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/florida">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="florida fl plumbing none by formal agreement local / county">
+      <td><strong>Florida</strong> (FL)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/florida">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/florida">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="florida fl hvac none by formal agreement local / county">
+      <td><strong>Florida</strong> (FL)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/florida">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/florida">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="georgia ga electrician none by formal agreement no state worker license">
+      <td><strong>Georgia</strong> (GA)</td>
+      <td>Electrician</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/georgia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/georgia">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="georgia ga plumbing none by formal agreement state license">
+      <td><strong>Georgia</strong> (GA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/georgia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/georgia">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="georgia ga hvac none by formal agreement no state worker license">
+      <td><strong>Georgia</strong> (GA)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/georgia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/georgia">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="hawaii hi electrician none by formal agreement state license">
+      <td><strong>Hawaii</strong> (HI)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/hawaii">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/hawaii">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="hawaii hi plumbing none by formal agreement state license">
+      <td><strong>Hawaii</strong> (HI)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/hawaii">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/hawaii">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="hawaii hi hvac none by formal agreement no state worker license">
+      <td><strong>Hawaii</strong> (HI)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/hawaii">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/hawaii">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="idaho id electrician ak, ar, az, co, ia, il, me, mn, mt, nd, nh, nm, ok, or, sd, tx, wi, wy state license">
+      <td><strong>Idaho</strong> (ID)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">18</td>
+      <td>AK, AR, AZ, CO, IA, IL, ME, MN, MT, ND, NH, NM, OK, OR, SD, TX, WI, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/idaho">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/idaho">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="idaho id plumbing mt, or, wa state license">
+      <td><strong>Idaho</strong> (ID)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">3</td>
+      <td>MT, OR, WA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/idaho">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/idaho">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="idaho id hvac none by formal agreement state license">
+      <td><strong>Idaho</strong> (ID)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/idaho">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/idaho">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="illinois il electrician none by formal agreement local / county">
+      <td><strong>Illinois</strong> (IL)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/illinois">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/illinois">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="illinois il plumbing none by formal agreement state license">
+      <td><strong>Illinois</strong> (IL)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/illinois">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/illinois">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="illinois il hvac none by formal agreement local / county">
+      <td><strong>Illinois</strong> (IL)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/illinois">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/illinois">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="indiana in electrician none by formal agreement local / county">
+      <td><strong>Indiana</strong> (IN)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/indiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/indiana">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="indiana in plumbing none by formal agreement state license">
+      <td><strong>Indiana</strong> (IN)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/indiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/indiana">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="indiana in hvac none by formal agreement local / county">
+      <td><strong>Indiana</strong> (IN)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/indiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/indiana">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="iowa ia electrician ak, ar, co, mn, mt, nd, ne, nh, ok, sd, tx, wi, wy state license">
+      <td><strong>Iowa</strong> (IA)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">13</td>
+      <td>AK, AR, CO, MN, MT, ND, NE, NH, OK, SD, TX, WI, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/iowa">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/iowa">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="iowa ia plumbing sd state license">
+      <td><strong>Iowa</strong> (IA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>SD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/iowa">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/iowa">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="iowa ia hvac none by formal agreement state license">
+      <td><strong>Iowa</strong> (IA)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/iowa">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/iowa">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="kansas ks electrician none by formal agreement local / county">
+      <td><strong>Kansas</strong> (KS)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/kansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kansas">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="kansas ks plumbing none by formal agreement local / county">
+      <td><strong>Kansas</strong> (KS)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/kansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kansas">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="kansas ks hvac none by formal agreement local / county">
+      <td><strong>Kansas</strong> (KS)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/kansas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kansas">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="kentucky ky electrician oh, va, wv state license">
+      <td><strong>Kentucky</strong> (KY)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">3</td>
+      <td>OH, VA, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/kentucky">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kentucky">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="kentucky ky plumbing none by formal agreement state license">
+      <td><strong>Kentucky</strong> (KY)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/kentucky">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kentucky">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="kentucky ky hvac none by formal agreement no state worker license">
+      <td><strong>Kentucky</strong> (KY)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/kentucky">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/kentucky">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="louisiana la electrician none by formal agreement no state worker license">
+      <td><strong>Louisiana</strong> (LA)</td>
+      <td>Electrician</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/louisiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/louisiana">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="louisiana la plumbing ar, tx state license">
+      <td><strong>Louisiana</strong> (LA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>AR, TX</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/louisiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/louisiana">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="louisiana la hvac none by formal agreement no state worker license">
+      <td><strong>Louisiana</strong> (LA)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/louisiana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/louisiana">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="maine me electrician id, nd, nh, or, vt, wy state license">
+      <td><strong>Maine</strong> (ME)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">6</td>
+      <td>ID, ND, NH, OR, VT, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/maine">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maine">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="maine me plumbing none by formal agreement state license">
+      <td><strong>Maine</strong> (ME)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/maine">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maine">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="maine me hvac none by formal agreement state license">
+      <td><strong>Maine</strong> (ME)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/maine">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maine">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="maryland md electrician dc, de, va, wv state license">
+      <td><strong>Maryland</strong> (MD)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">4</td>
+      <td>DC, DE, VA, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/maryland">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maryland">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="maryland md plumbing de state license">
+      <td><strong>Maryland</strong> (MD)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>DE</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/maryland">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maryland">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="maryland md hvac de, va state license">
+      <td><strong>Maryland</strong> (MD)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>DE, VA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/maryland">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/maryland">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="massachusetts ma electrician nh state license">
+      <td><strong>Massachusetts</strong> (MA)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>NH</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/massachusetts">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/massachusetts">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="massachusetts ma plumbing none by formal agreement state license">
+      <td><strong>Massachusetts</strong> (MA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/massachusetts">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/massachusetts">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="massachusetts ma hvac none by formal agreement state license">
+      <td><strong>Massachusetts</strong> (MA)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/massachusetts">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/massachusetts">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="michigan mi electrician none by formal agreement state license">
+      <td><strong>Michigan</strong> (MI)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/michigan">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/michigan">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="michigan mi plumbing none by formal agreement state license">
+      <td><strong>Michigan</strong> (MI)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/michigan">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/michigan">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="michigan mi hvac none by formal agreement no state worker license">
+      <td><strong>Michigan</strong> (MI)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/michigan">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/michigan">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="minnesota mn electrician ak, ar, co, ia, mt, nd, ne, sd, wy state license">
+      <td><strong>Minnesota</strong> (MN)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">9</td>
+      <td>AK, AR, CO, IA, MT, ND, NE, SD, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/minnesota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/minnesota">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="minnesota mn plumbing nd, sd state license">
+      <td><strong>Minnesota</strong> (MN)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>ND, SD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/minnesota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/minnesota">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="minnesota mn hvac none by formal agreement local / county">
+      <td><strong>Minnesota</strong> (MN)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/minnesota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/minnesota">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="mississippi ms electrician al, la, nc, oh, sc, tn, tx local / county">
+      <td><strong>Mississippi</strong> (MS)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">7</td>
+      <td>AL, LA, NC, OH, SC, TN, TX</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/mississippi">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/mississippi">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="mississippi ms plumbing al, oh, sc, tn local / county">
+      <td><strong>Mississippi</strong> (MS)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">4</td>
+      <td>AL, OH, SC, TN</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/mississippi">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/mississippi">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="mississippi ms hvac al, la, oh, sc, tn local / county">
+      <td><strong>Mississippi</strong> (MS)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">5</td>
+      <td>AL, LA, OH, SC, TN</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/mississippi">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/mississippi">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="missouri mo electrician none by formal agreement local / county">
+      <td><strong>Missouri</strong> (MO)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/missouri">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/missouri">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="missouri mo plumbing none by formal agreement local / county">
+      <td><strong>Missouri</strong> (MO)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/missouri">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/missouri">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="missouri mo hvac none by formal agreement local / county">
+      <td><strong>Missouri</strong> (MO)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/missouri">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/missouri">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="montana mt electrician none by formal agreement state license">
+      <td><strong>Montana</strong> (MT)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/montana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/montana">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="montana mt plumbing id, nd, or, sd state license">
+      <td><strong>Montana</strong> (MT)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">4</td>
+      <td>ID, ND, OR, SD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/montana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/montana">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="montana mt hvac none by formal agreement no state worker license">
+      <td><strong>Montana</strong> (MT)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/montana">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/montana">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="nebraska ne electrician ak, ar, co, ia, id, mn, mt, nd, nm, ok, sd, tx, wy state license">
+      <td><strong>Nebraska</strong> (NE)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">13</td>
+      <td>AK, AR, CO, IA, ID, MN, MT, ND, NM, OK, SD, TX, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/nebraska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nebraska">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="nebraska ne plumbing none by formal agreement local / county">
+      <td><strong>Nebraska</strong> (NE)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/nebraska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nebraska">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="nebraska ne hvac none by formal agreement local / county">
+      <td><strong>Nebraska</strong> (NE)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/nebraska">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nebraska">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="nevada nv electrician none by formal agreement local / county">
+      <td><strong>Nevada</strong> (NV)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/nevada">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nevada">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="nevada nv plumbing none by formal agreement local / county">
+      <td><strong>Nevada</strong> (NV)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/nevada">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nevada">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="nevada nv hvac none by formal agreement local / county">
+      <td><strong>Nevada</strong> (NV)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/nevada">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/nevada">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="new hampshire nh electrician ct, de, id, ma, me, nd, nj, or, ri, vt, wa state license">
+      <td><strong>New Hampshire</strong> (NH)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">11</td>
+      <td>CT, DE, ID, MA, ME, ND, NJ, OR, RI, VT, WA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/new-hampshire">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-hampshire">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="new hampshire nh plumbing ak, ar, az, ca, co, ct, de, fl, ga, hi, ia, id, in, la, md, mi, mn, mt, nc, nd, nj, nm, nv, oh, or, ri, tx, ut, va, vt, wa, wi, wv, wy state license">
+      <td><strong>New Hampshire</strong> (NH)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">34</td>
+      <td>AK, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IN, LA, MD, MI, MN, MT, NC, ND, NJ, NM, NV, OH, OR, RI, TX, UT, VA, VT, WA, WI, WV, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/new-hampshire">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-hampshire">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="new hampshire nh hvac none by formal agreement state license">
+      <td><strong>New Hampshire</strong> (NH)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/new-hampshire">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-hampshire">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="new jersey nj electrician none by formal agreement state license">
+      <td><strong>New Jersey</strong> (NJ)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/new-jersey">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-jersey">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="new jersey nj plumbing none by formal agreement no state worker license">
+      <td><strong>New Jersey</strong> (NJ)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/new-jersey">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-jersey">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="new jersey nj hvac none by formal agreement no state worker license">
+      <td><strong>New Jersey</strong> (NJ)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/new-jersey">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-jersey">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="new mexico nm electrician ak, ar, co, id, mt, ne, ok, sd, tx, wy state license">
+      <td><strong>New Mexico</strong> (NM)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">10</td>
+      <td>AK, AR, CO, ID, MT, NE, OK, SD, TX, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/new-mexico">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-mexico">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="new mexico nm plumbing none by formal agreement state license">
+      <td><strong>New Mexico</strong> (NM)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/new-mexico">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-mexico">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="new mexico nm hvac none by formal agreement state license">
+      <td><strong>New Mexico</strong> (NM)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/new-mexico">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-mexico">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="new york ny electrician none by formal agreement local / county">
+      <td><strong>New York</strong> (NY)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/new-york">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-york">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="new york ny plumbing none by formal agreement local / county">
+      <td><strong>New York</strong> (NY)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/new-york">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-york">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="new york ny hvac none by formal agreement local / county">
+      <td><strong>New York</strong> (NY)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/new-york">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/new-york">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="north carolina nc electrician al, fl, ga, ms, oh, sc, tn, tx, va, wv no state worker license">
+      <td><strong>North Carolina</strong> (NC)</td>
+      <td>Electrician</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">10</td>
+      <td>AL, FL, GA, MS, OH, SC, TN, TX, VA, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/north-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="north carolina nc plumbing sc no state worker license">
+      <td><strong>North Carolina</strong> (NC)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>SC</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/north-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="north carolina nc hvac sc no state worker license">
+      <td><strong>North Carolina</strong> (NC)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>SC</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/north-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="north dakota nd electrician ak, ar, co, ia, id, me, mn, mt, ne, nh, sd, ut, wy state license">
+      <td><strong>North Dakota</strong> (ND)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">13</td>
+      <td>AK, AR, CO, IA, ID, ME, MN, MT, NE, NH, SD, UT, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/north-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="north dakota nd plumbing mn, mt, sd state license">
+      <td><strong>North Dakota</strong> (ND)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">3</td>
+      <td>MN, MT, SD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/north-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="north dakota nd hvac none by formal agreement local / county">
+      <td><strong>North Dakota</strong> (ND)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/north-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/north-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="ohio oh electrician ky, la, ms, nc, sc, tn, tx, va, wv local / county">
+      <td><strong>Ohio</strong> (OH)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">9</td>
+      <td>KY, LA, MS, NC, SC, TN, TX, VA, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/ohio">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/ohio">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="ohio oh plumbing ar, ms, sc, tn, wv local / county">
+      <td><strong>Ohio</strong> (OH)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">5</td>
+      <td>AR, MS, SC, TN, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/ohio">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/ohio">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="ohio oh hvac al, ky, la, ms, sc, tn, wv local / county">
+      <td><strong>Ohio</strong> (OH)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">7</td>
+      <td>AL, KY, LA, MS, SC, TN, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/ohio">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/ohio">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="oklahoma ok electrician ak, ar, co, ia, id, mt, ne, sd, tx, wy state license">
+      <td><strong>Oklahoma</strong> (OK)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">10</td>
+      <td>AK, AR, CO, IA, ID, MT, NE, SD, TX, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/oklahoma">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oklahoma">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="oklahoma ok plumbing ar state license">
+      <td><strong>Oklahoma</strong> (OK)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>AR</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/oklahoma">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oklahoma">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="oklahoma ok hvac none by formal agreement state license">
+      <td><strong>Oklahoma</strong> (OK)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/oklahoma">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oklahoma">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="oregon or electrician ar, id, me, mt, ut, wa, wy state license">
+      <td><strong>Oregon</strong> (OR)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">7</td>
+      <td>AR, ID, ME, MT, UT, WA, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/oregon">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oregon">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="oregon or plumbing id, mt state license">
+      <td><strong>Oregon</strong> (OR)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>ID, MT</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/oregon">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oregon">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="oregon or hvac none by formal agreement part">
+      <td><strong>Oregon</strong> (OR)</td>
+      <td>HVAC</td>
+      <td>part</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/oregon">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/oregon">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="pennsylvania pa electrician none by formal agreement local / county">
+      <td><strong>Pennsylvania</strong> (PA)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/pennsylvania">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/pennsylvania">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="pennsylvania pa plumbing none by formal agreement local / county">
+      <td><strong>Pennsylvania</strong> (PA)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/pennsylvania">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/pennsylvania">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="pennsylvania pa hvac none by formal agreement local / county">
+      <td><strong>Pennsylvania</strong> (PA)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/pennsylvania">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/pennsylvania">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="rhode island ri electrician none by formal agreement state license">
+      <td><strong>Rhode Island</strong> (RI)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/rhode-island">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/rhode-island">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="rhode island ri plumbing none by formal agreement state license">
+      <td><strong>Rhode Island</strong> (RI)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/rhode-island">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/rhode-island">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="rhode island ri hvac none by formal agreement state license">
+      <td><strong>Rhode Island</strong> (RI)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/rhode-island">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/rhode-island">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="south carolina sc electrician al, ga, ms, nc, oh, pa, tn, ut no state worker license">
+      <td><strong>South Carolina</strong> (SC)</td>
+      <td>Electrician</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">8</td>
+      <td>AL, GA, MS, NC, OH, PA, TN, UT</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/south-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="south carolina sc plumbing ms, nc, oh, tn no state worker license">
+      <td><strong>South Carolina</strong> (SC)</td>
+      <td>Plumbing</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">4</td>
+      <td>MS, NC, OH, TN</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/south-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="south carolina sc hvac al, ga, la, ms, nc, oh, tn, tx, ut no state worker license">
+      <td><strong>South Carolina</strong> (SC)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">9</td>
+      <td>AL, GA, LA, MS, NC, OH, TN, TX, UT</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/south-carolina">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-carolina">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="south dakota sd electrician ak, ar, co, ia, id, mn, mt, nd, ne, nh, nm, ok, tx, wy state license">
+      <td><strong>South Dakota</strong> (SD)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">14</td>
+      <td>AK, AR, CO, IA, ID, MN, MT, ND, NE, NH, NM, OK, TX, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/south-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="south dakota sd plumbing none by formal agreement state license">
+      <td><strong>South Dakota</strong> (SD)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/south-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="south dakota sd hvac none by formal agreement local / county">
+      <td><strong>South Dakota</strong> (SD)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/south-dakota">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/south-dakota">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="tennessee tn electrician al, la, ms, nc, oh, sc, wv local / county">
+      <td><strong>Tennessee</strong> (TN)</td>
+      <td>Electrician</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">7</td>
+      <td>AL, LA, MS, NC, OH, SC, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/tennessee">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/tennessee">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="tennessee tn plumbing la, ms, oh, sc, wv local / county">
+      <td><strong>Tennessee</strong> (TN)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">5</td>
+      <td>LA, MS, OH, SC, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/tennessee">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/tennessee">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="tennessee tn hvac al, la, ms, oh, sc, wv unclear">
+      <td><strong>Tennessee</strong> (TN)</td>
+      <td>HVAC</td>
+      <td>unclear</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">6</td>
+      <td>AL, LA, MS, OH, SC, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/tennessee">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/tennessee">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="texas tx electrician ak, al, ar, ia, id, la, ms, nc, ne, nm, oh, ok, sd, tn, wy state license">
+      <td><strong>Texas</strong> (TX)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">15</td>
+      <td>AK, AL, AR, IA, ID, LA, MS, NC, NE, NM, OH, OK, SD, TN, WY</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/texas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/texas">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="texas tx plumbing ar, la state license">
+      <td><strong>Texas</strong> (TX)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>AR, LA</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/texas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/texas">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="texas tx hvac ga, sc registration">
+      <td><strong>Texas</strong> (TX)</td>
+      <td>HVAC</td>
+      <td>registration</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>GA, SC</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/texas">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/texas">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="utah ut electrician none by formal agreement state license">
+      <td><strong>Utah</strong> (UT)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/utah">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/utah">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="utah ut plumbing none by formal agreement state license">
+      <td><strong>Utah</strong> (UT)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/utah">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/utah">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="utah ut hvac none by formal agreement no state worker license">
+      <td><strong>Utah</strong> (UT)</td>
+      <td>HVAC</td>
+      <td>No state worker license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/utah">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/utah">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="vermont vt electrician me, nh state license">
+      <td><strong>Vermont</strong> (VT)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>ME, NH</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/vermont">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/vermont">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="vermont vt plumbing none by formal agreement state license">
+      <td><strong>Vermont</strong> (VT)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/vermont">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/vermont">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="vermont vt hvac none by formal agreement state license">
+      <td><strong>Vermont</strong> (VT)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/vermont">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/vermont">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="virginia va electrician al, dc, ky, md, nc, oh, wv state license">
+      <td><strong>Virginia</strong> (VA)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">7</td>
+      <td>AL, DC, KY, MD, NC, OH, WV</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="virginia va plumbing md state license">
+      <td><strong>Virginia</strong> (VA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>MD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="virginia va hvac md state license">
+      <td><strong>Virginia</strong> (VA)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>MD</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="washington wa electrician or state license">
+      <td><strong>Washington</strong> (WA)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>OR</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/washington">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/washington">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="washington wa plumbing id state license">
+      <td><strong>Washington</strong> (WA)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">1</td>
+      <td>ID</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/washington">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/washington">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="washington wa hvac none by formal agreement state license">
+      <td><strong>Washington</strong> (WA)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/washington">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/washington">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="west virginia wv electrician none by formal agreement state license">
+      <td><strong>West Virginia</strong> (WV)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/west-virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/west-virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="west virginia wv plumbing none by formal agreement state license">
+      <td><strong>West Virginia</strong> (WV)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/west-virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/west-virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="west virginia wv hvac none by formal agreement state license">
+      <td><strong>West Virginia</strong> (WV)</td>
+      <td>HVAC</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/west-virginia">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/west-virginia">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="wisconsin wi electrician ia, nh state license">
+      <td><strong>Wisconsin</strong> (WI)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">2</td>
+      <td>IA, NH</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/wisconsin">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wisconsin">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="wisconsin wi plumbing none by formal agreement state license">
+      <td><strong>Wisconsin</strong> (WI)</td>
+      <td>Plumbing</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/wisconsin">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wisconsin">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="wisconsin wi hvac none by formal agreement registration">
+      <td><strong>Wisconsin</strong> (WI)</td>
+      <td>HVAC</td>
+      <td>registration</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/wisconsin">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wisconsin">Contractor</a></td>
+    </tr>
+<tr data-trade="electrician" data-text="wyoming wy electrician ak, ar, co, ia, id, me, mn, mt, nd, ne, nh, nm, ok, or, sd, tx, ut state license">
+      <td><strong>Wyoming</strong> (WY)</td>
+      <td>Electrician</td>
+      <td>State license</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">17</td>
+      <td>AK, AR, CO, IA, ID, ME, MN, MT, ND, NE, NH, NM, OK, OR, SD, TX, UT</td>
+      <td><a href="https://tradesjobs.now/license-transfer/electrician/wyoming">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wyoming">Contractor</a></td>
+    </tr>
+<tr data-trade="plumbing" data-text="wyoming wy plumbing none by formal agreement local / county">
+      <td><strong>Wyoming</strong> (WY)</td>
+      <td>Plumbing</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/plumbing/wyoming">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wyoming">Contractor</a></td>
+    </tr>
+<tr data-trade="hvac" data-text="wyoming wy hvac none by formal agreement local / county">
+      <td><strong>Wyoming</strong> (WY)</td>
+      <td>HVAC</td>
+      <td>Local / county</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums;">0</td>
+      <td>None by formal agreement</td>
+      <td><a href="https://tradesjobs.now/license-transfer/hvac/wyoming">Transfer guide</a> · <a href="https://tradesjobs.now/contractor-license/wyoming">Contractor</a></td>
+    </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      Source: <a href="https://tradesjobs.now/license-transfer" style="color:var(--primary);">TradesJobs.Now License Transfer</a> · Free US trades pay benchmarks at <a href="https://tradesjobs.now/pay" style="color:var(--primary);">tradesjobs.now/pay</a> · 205 free state license practice exams at <a href="https://tradesjobs.now/practice-tests" style="color:var(--primary);">tradesjobs.now/practice-tests</a> · Interactive HVAC &amp; lineman simulators at <a href="https://tradesjobs.now/hvac-troubleshooting-simulator" style="color:var(--primary);">tradesjobs.now/hvac-troubleshooting-simulator</a>.
+    </footer>
+  </div>
+  <script>
+    const q = document.getElementById("q");
+    const tr = document.getElementById("trade");
+    const rows = [...document.querySelectorAll("#rows tr")];
+    function filter() {
+      const term = q.value.trim().toLowerCase();
+      const t = tr.value;
+      for (const r of rows) {
+        const okT = !t || r.dataset.trade === t;
+        const okQ = !term || r.dataset.text.includes(term);
+        r.style.display = okT && okQ ? "" : "none";
+      }
+    }
+    q.addEventListener("input", filter);
+    tr.addEventListener("change", filter);
+  </script>
+</body>
+</html>
