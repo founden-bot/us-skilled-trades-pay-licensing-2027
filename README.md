@@ -146,3 +146,9 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV:** [data/apprenticeship-openings-2027.csv](data/apprenticeship-openings-2027.csv)
 - **JSON:** [data/apprenticeship-openings-2027.json](data/apprenticeship-openings-2027.json)
 - **Live apprenticeship openings:** https://tradesjobs.now/apprenticeships/openings
+
+### FY 2027 US GSA Per Diem Rates (297 High-Cost Metros + Standard CONUS)
+- **HTML table:** https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/fy2027-gsa-per-diem-297-metros.html
+- **CSV:** [data/fy2027-gsa-per-diem-297-metros.csv](data/fy2027-gsa-per-diem-297-metros.csv)
+- **JSON:** [data/fy2027-gsa-per-diem-297-metros.json](data/fy2027-gsa-per-diem-297-metros.json)
+- **Interactive comparator:** https://tradesjobs.now/storm-travel-pay
