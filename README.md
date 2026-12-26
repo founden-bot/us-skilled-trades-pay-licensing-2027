@@ -152,3 +152,16 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV:** [data/fy2027-gsa-per-diem-297-metros.csv](data/fy2027-gsa-per-diem-297-metros.csv)
 - **JSON:** [data/fy2027-gsa-per-diem-297-metros.json](data/fy2027-gsa-per-diem-297-metros.json)
 - **Interactive comparator:** https://tradesjobs.now/storm-travel-pay
+
+## Permanent CERN Zenodo DOIs (CC BY 4.0)
+
+| Dataset | Coverage | Zenodo DOI | Live Interactive Lookup |
+|---|---|---|---|
+| 2027 US Building-Trades Union Journeyman Pay Scales | 883 locals, 10 unions (DOL SAM.gov) | [10.5281/zenodo.25655187](https://doi.org/10.5281/zenodo.25655187) | [tradesjobs.now/union-pay](https://tradesjobs.now/union-pay) |
+| 2027 US 51-State Contractor Licensing, Bonds & Insurance | 50 states + DC board statutes | [10.5281/zenodo.25655300](https://doi.org/10.5281/zenodo.25655300) | [tradesjobs.now/contractor-license](https://tradesjobs.now/contractor-license) |
+| 2027 US Electrician, Plumbing & HVAC License Reciprocity | 51 jurisdictions x 3 trades (153 rows) | [10.5281/zenodo.25654684](https://doi.org/10.5281/zenodo.25654684) | [tradesjobs.now/license-transfer](https://tradesjobs.now/license-transfer) |
+| 2027 US Hyperscale & AI Data Center Construction Projects | 140 sites, 37 states, 27,877 MW | [10.5281/zenodo.25655327](https://doi.org/10.5281/zenodo.25655327) | [tradesjobs.now/data-center-jobs](https://tradesjobs.now/data-center-jobs) |
+| 2027 US Union & JATC Skilled-Trades Apprenticeships | 385 programs across 48 states | [10.5281/zenodo.25655454](https://doi.org/10.5281/zenodo.25655454) | [tradesjobs.now/apprenticeships/openings](https://tradesjobs.now/apprenticeships/openings) |
+| FY 2027 US GSA Per Diem Rates (297 Metros + CONUS) | Official lodging, M&IE & seasonal peaks | [10.5281/zenodo.25655653](https://doi.org/10.5281/zenodo.25655653) | [tradesjobs.now/storm-travel-pay](https://tradesjobs.now/storm-travel-pay) |
+| 2027 US State Trade License Exams & Pass Marks | 205 exams across 47 jurisdictions | [10.5281/zenodo.25646501](https://doi.org/10.5281/zenodo.25646501) | [tradesjobs.now/license-exams](https://tradesjobs.now/license-exams) |
+| January 2027 Open-Apply Skilled Trades & Data Center Jobs | 474 open-apply employer roles | [10.5281/zenodo.25649058](https://doi.org/10.5281/zenodo.25649058) | [tradesjobs.now/mcp-server](https://tradesjobs.now/mcp-server) |
