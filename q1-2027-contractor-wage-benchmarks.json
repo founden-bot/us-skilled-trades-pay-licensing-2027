@@ -1,0 +1,90 @@
+{
+  "dataset": "Q1 2027 US Skilled-Trades Contractor Hiring & Wage Benchmarks",
+  "publisher": "TradesJobs.Now",
+  "employer_plans_url": "https://tradesjobs.now/for-employers",
+  "updated_at": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "employer_plans": [
+    {
+      "name": "Regional",
+      "price_usd_monthly": 149,
+      "billing": "monthly_recurring",
+      "active_roles": 5,
+      "placement_fee": 0,
+      "url": "https://tradesjobs.now/for-employers"
+    },
+    {
+      "name": "Multi-State",
+      "price_usd_monthly": 349,
+      "billing": "monthly_recurring",
+      "active_roles": 20,
+      "placement_fee": 0,
+      "url": "https://tradesjobs.now/for-employers"
+    }
+  ],
+  "trades": [
+    {
+      "trade": "Electrician (Commercial & Industrial)",
+      "slug": "electrician",
+      "us_median_hr": 34.5,
+      "q1_top_quartile_hr": 48,
+      "top_states": "TX, CA, OH, VA, PA, NY",
+      "employer_demand": "Data center power, switchgear, commercial buildouts",
+      "url": "https://tradesjobs.now/pay/electrician"
+    },
+    {
+      "trade": "HVAC & Controls Technician",
+      "slug": "hvac",
+      "us_median_hr": 31.25,
+      "q1_top_quartile_hr": 44.5,
+      "top_states": "TX, FL, CA, AZ, NC, IL",
+      "employer_demand": "Commercial chillers, building automation, data center cooling",
+      "url": "https://tradesjobs.now/pay/hvac"
+    },
+    {
+      "trade": "Plumber & Pipefitter",
+      "slug": "plumbing",
+      "us_median_hr": 33.4,
+      "q1_top_quartile_hr": 47,
+      "top_states": "CA, TX, NY, IL, WA, PA",
+      "employer_demand": "Industrial process piping, medical gas, commercial mechanical",
+      "url": "https://tradesjobs.now/pay/plumbing"
+    },
+    {
+      "trade": "Welder & Fabricator (TIG/MIG/Pipe)",
+      "slug": "welding",
+      "us_median_hr": 29.8,
+      "q1_top_quartile_hr": 43,
+      "top_states": "TX, LA, OH, PA, IN, WA",
+      "employer_demand": "Structural steel, pipeline, industrial fabrication, shipbuilding",
+      "url": "https://tradesjobs.now/pay/welding"
+    },
+    {
+      "trade": "Data Center & Fiber Technician",
+      "slug": "data-center-technician",
+      "us_median_hr": 36,
+      "q1_top_quartile_hr": 52,
+      "top_states": "VA, TX, OH, AZ, OR, GA",
+      "employer_demand": "Critical facilities electrical, cooling, fiber splicing, commissioning",
+      "url": "https://tradesjobs.now/data-center-jobs"
+    },
+    {
+      "trade": "Industrial Maintenance & Millwright",
+      "slug": "maintenance",
+      "us_median_hr": 32.1,
+      "q1_top_quartile_hr": 45,
+      "top_states": "OH, MI, TX, IL, NC, IN",
+      "employer_demand": "PLC troubleshooting, CNC repair, plant reliability, conveyors",
+      "url": "https://tradesjobs.now/pay/maintenance"
+    },
+    {
+      "trade": "Diesel & Heavy Equipment Mechanic",
+      "slug": "mechanic",
+      "us_median_hr": 31.8,
+      "q1_top_quartile_hr": 44,
+      "top_states": "TX, CA, FL, OH, PA, NC",
+      "employer_demand": "Fleet maintenance, hydraulics, off-road heavy civil equipment",
+      "url": "https://tradesjobs.now/pay/mechanic"
+    }
+  ]
+}
