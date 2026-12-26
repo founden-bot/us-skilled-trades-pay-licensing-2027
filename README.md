@@ -140,3 +140,9 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV:** [data/data-center-projects-2027.csv](data/data-center-projects-2027.csv)
 - **JSON:** [data/data-center-projects-2027.json](data/data-center-projects-2027.json)
 - **Live interactive site directory:** https://tradesjobs.now/data-center-jobs
+
+### 2027 US Union & JATC Skilled-Trades Apprenticeship Programs (385 Programs, 48 States)
+- **HTML table:** https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/apprenticeship-openings-2027.html
+- **CSV:** [data/apprenticeship-openings-2027.csv](data/apprenticeship-openings-2027.csv)
+- **JSON:** [data/apprenticeship-openings-2027.json](data/apprenticeship-openings-2027.json)
+- **Live apprenticeship openings:** https://tradesjobs.now/apprenticeships/openings
