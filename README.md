@@ -120,3 +120,4 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV / JSON Downloads**: `data/jan-2027-us-open-apply-trades-jobs.csv` | `data/jan-2027-us-open-apply-trades-jobs.json`
 - **Archival Zenodo DOI**: [10.5281/zenodo.25649058](https://zenodo.org/records/25649058)
 - **Live Hourly-Updated Board**: [TradesJobs.Now Open Jobs](https://tradesjobs.now/jobs) | [Data Center & Fiber Jobs](https://tradesjobs.now/data-center-jobs) | [Electrician](https://tradesjobs.now/roles/electrician) | [HVAC](https://tradesjobs.now/roles/hvac) | [Plumbing](https://tradesjobs.now/roles/plumbing) | [Welding](https://tradesjobs.now/roles/welding)
+- **January 2027 US Data Center & Fiber Optic Technician Jobs (199 live roles)**: [data-center-fiber-jobs-2027.html](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data-center-fiber-jobs-2027.html)
