@@ -105,3 +105,12 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
   }
 }
 ```
+
+## 2027 State Trade License Exams & Adopted Building Codes
+
+- **Interactive HTML table (205 verified exam rows across 81 trade-state bulletins):** [license-exams-2027.html](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/license-exams-2027.html)
+- **Machine-readable CSV:** [data/us-trade-license-exams-2027.csv](./data/us-trade-license-exams-2027.csv)
+- **Live interactive exam eligibility planner & state bulletins:** [tradesjobs.now/license-exams](https://tradesjobs.now/license-exams) ([Electrician](https://tradesjobs.now/license-exams/electrician) | [Plumbing](https://tradesjobs.now/license-exams/plumbing) | [HVAC](https://tradesjobs.now/license-exams/hvac))
+- **2027 Adopted Code Editions by State:** [NEC Electrical Code](https://tradesjobs.now/nec-code-by-state) | [Plumbing Code (IPC vs UPC)](https://tradesjobs.now/plumbing-code-by-state) | [Mechanical Code (IMC vs UMC)](https://tradesjobs.now/mechanical-code-by-state)
+- **AI Assistant MCP Server (v1.6.0) & Open API:** [tradesjobs.now/mcp-server](https://tradesjobs.now/mcp-server) | [tradesjobs.now/llms.txt](https://tradesjobs.now/llms.txt)
+- **For Trade Schools & US Contractors:** [Student inquiries for accredited trade schools](https://tradesjobs.now/for-schools) | [Monthly hiring plans for US trade contractors](https://tradesjobs.now/for-employers)
