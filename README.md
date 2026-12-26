@@ -180,3 +180,7 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
   - [January 2027 US Electrician and Data Center Jobs ($35 to $76/hr)](https://telegra.ph/January-2027-US-Electrician-and-Data-Center-Jobs-3609-Live-Roles-35-to-76hr-12-26)
   - [2027 US Electrician, Plumbing and HVAC License Reciprocity Audit (All 51 Jurisdictions)](https://telegra.ph/2027-US-Electrician-Plumbing-and-HVAC-License-Reciprocity-Audit-All-51-Jurisdictions-12-26)
   - [January 2027 US HVAC, Plumbing, Welding and Lineman Open-Apply Hiring Index](https://telegra.ph/January-2027-US-HVAC-Plumbing-Welding-and-Lineman-Open-Apply-Hiring-Index-5787-Live-Roles-12-26)
+
+## Q1 2027 US Skilled-Trades Contractor Hiring & Wage Benchmark Guide
+
+For US electrical, HVAC, plumbing, welding, and data-center contractors opening Q1 2027 hiring budgets: [Q1 2027 Contractor Hiring & Wage Benchmark Guide](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/q1-2027-us-contractor-hiring-guide.html) ([JSON](q1-2027-contractor-wage-benchmarks.json) · [CSV](q1-2027-contractor-wage-benchmarks.csv)) and [recurring monthly employer hiring plans on TradesJobs.Now](https://tradesjobs.now/for-employers).
