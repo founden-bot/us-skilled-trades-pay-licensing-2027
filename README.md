@@ -134,3 +134,9 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV:** [data/contractor-licenses-2027.csv](data/contractor-licenses-2027.csv)
 - **JSON:** [data/contractor-licenses-2027.json](data/contractor-licenses-2027.json)
 - **Live interactive guides:** https://tradesjobs.now/contractor-license
+
+### 2027 US Hyperscale & AI Data Center Construction Projects (140 Sites, 27,877 MW)
+- **HTML table:** https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data-center-projects-2027.html
+- **CSV:** [data/data-center-projects-2027.csv](data/data-center-projects-2027.csv)
+- **JSON:** [data/data-center-projects-2027.json](data/data-center-projects-2027.json)
+- **Live interactive site directory:** https://tradesjobs.now/data-center-jobs
