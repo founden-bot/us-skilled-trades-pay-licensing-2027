@@ -1,0 +1,206 @@
+state,trade,level,exam_name,testing_vendor,questions,minutes,pass_percent,open_or_closed_book,code_edition,exam_fee_usd,live_page
+AK,electrician,journeyman,Electrical Journeyman (certificate of fitness),Alaska Department of Labor and Workforce Development,,,70,open,National Electrical Code 2020,,https://tradesjobs.now/license-exams/electrician/alaska
+AK,electrician,residential,Residential Wireman (certificate of fitness),Alaska Department of Labor and Workforce Development,,,70,open,National Electrical Code 2020,,https://tradesjobs.now/license-exams/electrician/alaska
+AK,plumbing,journeyman,Plumber Journeyman,Alaska Department of Labor and Workforce Development,,,70,open,Uniform Plumbing Code 2018,,https://tradesjobs.now/license-exams/plumbing/alaska
+AL,electrician,journeyman,Alabama Electrical Journeyman,Prov,80,240,75,open,"NFPA 70, National Electrical Code 2023",,https://tradesjobs.now/license-exams/electrician/alabama
+AL,electrician,journeyman,NASCLA Journey-level Electrician,Prov,110,300,75,open,,,https://tradesjobs.now/license-exams/electrician/alabama
+AL,electrician,master,NASCLA Electrical Contractor (Master Electrician/Unlimited Electrician),Prov,110,270,,open,,,https://tradesjobs.now/license-exams/electrician/alabama
+AL,electrician,contractor,"Alabama Electrical Contractor (Theory, with Business and Law)",Prov,110,300,75,open,NFPA 70 National Electric Code 2026,,https://tradesjobs.now/license-exams/electrician/alabama
+AL,hvac,contractor,Heating & Air Conditioning Contractors Examination,,,,,,,175,https://tradesjobs.now/license-exams/hvac/alabama
+AL,plumbing,journeyman,"Alabama Journeyman Plumber (Prov, theory)",Prov,75,175,70,open,International Plumbing Code 2021,,https://tradesjobs.now/license-exams/plumbing/alabama
+AL,plumbing,master,"Alabama Master Plumber (Prov, theory)",Prov,100,250,70,open,,,https://tradesjobs.now/license-exams/plumbing/alabama
+AL,plumbing,other,"Alabama Journeyman Gasfitter (Prov, theory)",Prov,40,100,70,open,,,https://tradesjobs.now/license-exams/plumbing/alabama
+AL,plumbing,other,"Alabama Master Gasfitter (Prov, theory)",Prov,50,125,70,open,,,https://tradesjobs.now/license-exams/plumbing/alabama
+AR,electrician,journeyman,Arkansas Journeyman Electrician,Prov,60,180,70,open,2026 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/arkansas
+AR,electrician,residential,Arkansas Residential Journeyman Electrician,Prov,40,120,70,open,2020 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/arkansas
+AR,electrician,residential,Arkansas Residential Master Electrician,Prov,60,180,70,open,2020 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/arkansas
+AR,electrician,master,Arkansas Master Electrician,Prov,60,180,70,open,2026 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/arkansas
+AR,plumbing,journeyman,Journeyman Plumber,,,240,,,2018 Arkansas Plumbing Code (APC),,https://tradesjobs.now/license-exams/plumbing/arkansas
+AR,plumbing,master,Master Plumber,,,240,,,2018 Arkansas Plumbing Code (APC),,https://tradesjobs.now/license-exams/plumbing/arkansas
+AZ,electrician,residential,R-11 Electrical (Residential) contractor exam,PSI,110,240,70,open,NFPA 70 National Electrical Code 2017 (outline last revised 6/8/23),66,https://tradesjobs.now/license-exams/electrician/arizona
+AZ,electrician,contractor,C-11 Electrical (Commercial) contractor exam,PSI,110,240,70,open,NFPA 70 National Electrical Code 2017 (outline last revised 6/8/23),66,https://tradesjobs.now/license-exams/electrician/arizona
+AZ,hvac,contractor,C-39 Air Conditioning and Refrigeration (CR-39) contractor exam,PSI,80,210,70,open,,66,https://tradesjobs.now/license-exams/hvac/arizona
+AZ,plumbing,contractor,CR-37 Plumbing (Commercial/Residential) contractor exam,PSI,100,240,70,open,International Plumbing Code 2018,66,https://tradesjobs.now/license-exams/plumbing/arizona
+CA,electrician,journeyman,General Electrician (certified by the Electrician Certification Unit),Pearson VUE,100,270,70,supplied,"NFPA 70, National Electrical Code, 2023 Edition",100,https://tradesjobs.now/license-exams/electrician/california
+CA,electrician,residential,Residential Electrician (certified by the Electrician Certification Unit),Pearson VUE,80,210,70,supplied,"NFPA 70, National Electrical Code, 2023 Edition",100,https://tradesjobs.now/license-exams/electrician/california
+CA,electrician,contractor,C-10 Electrical contractor license exam (CSLB),PSI,,,,closed,,51.43,https://tradesjobs.now/license-exams/electrician/california
+CA,hvac,contractor,"C-20 Warm-Air Heating, Ventilating and Air-Conditioning contractor license exam (CSLB)",PSI,,,,closed,,51.43,https://tradesjobs.now/license-exams/hvac/california
+CA,plumbing,contractor,C-36 Plumbing contractor license exam (CSLB),PSI,,,,closed,,51.43,https://tradesjobs.now/license-exams/plumbing/california
+CO,electrician,journeyman,Journeyman Wireman,PSI,90,240,70,supplied,2026 National Electrical Code (from 1 August 2026; the 2023 book was provided until 1 December 2026),78,https://tradesjobs.now/license-exams/electrician/colorado
+CO,electrician,residential,Residential Wireman,PSI,90,240,70,supplied,2026 National Electrical Code (from 1 August 2026; the 2023 book was provided until 1 December 2026),78,https://tradesjobs.now/license-exams/electrician/colorado
+CO,electrician,master,Master Electrician,PSI,90,240,70,supplied,2026 National Electrical Code (from 1 August 2026; the 2023 book was provided until 1 December 2026),78,https://tradesjobs.now/license-exams/electrician/colorado
+CO,plumbing,journeyman,Journeyworker Plumber (6 plus Year Apprentice Examination),PSI,100,240,70,supplied,2024 International Plumbing Code and 2024 International Residential Code,78,https://tradesjobs.now/license-exams/plumbing/colorado
+CO,plumbing,residential,Residential Plumber,PSI,100,240,70,supplied,2024 International Plumbing Code and 2024 International Residential Code,78,https://tradesjobs.now/license-exams/plumbing/colorado
+CO,plumbing,master,Master Plumber,PSI,120,270,70,supplied,2024 International Plumbing Code and 2024 International Residential Code,78,https://tradesjobs.now/license-exams/plumbing/colorado
+CT,electrician,journeyman,E-2 Unlimited Electrical Journeyperson,PSI,80,210,70,open,"National Electrical Code, 2020 or 2023 edition",59,https://tradesjobs.now/license-exams/electrician/connecticut
+CT,electrician,contractor,E-1 Unlimited Electrical Contractor,PSI,100,240,70,open,"National Electrical Code, 2020 or 2023 edition",59,https://tradesjobs.now/license-exams/electrician/connecticut
+CT,hvac,journeyman,"S-2 Unlimited Heating, Piping, and Cooling Journeyperson",PSI,70,180,70,,,59,https://tradesjobs.now/license-exams/hvac/connecticut
+CT,hvac,contractor,"S-1 Unlimited Heating, Piping, and Cooling Contractor",PSI,80,180,70,,,59,https://tradesjobs.now/license-exams/hvac/connecticut
+DC,electrician,journeyman,Journeyman Electrician,PSI,80,240,,open,"2011 National Electrical Code, as the bulletin of 2022 names it",52,https://tradesjobs.now/license-exams/electrician/district-of-columbia
+DC,electrician,master,Master Electrician,PSI,100,300,,open,"2011 National Electrical Code, as the bulletin of 2022 names it",52,https://tradesjobs.now/license-exams/electrician/district-of-columbia
+DC,hvac,journeyman,Journeyman Air Conditioning and Refrigeration,PSI,60,120,,open,,52,https://tradesjobs.now/license-exams/hvac/district-of-columbia
+DC,hvac,master,Master A/C and Refrigeration Mechanical Unlimited,PSI,80,,,open,"2012 International Mechanical Code, as the bulletin of 2022 names it",52,https://tradesjobs.now/license-exams/hvac/district-of-columbia
+DC,plumbing,journeyman,Journeyman Plumber,PSI,70,180,,open,"2012 International Plumbing Code, as the bulletin of 2022 names it",52,https://tradesjobs.now/license-exams/plumbing/district-of-columbia
+DC,plumbing,master,Master Plumber,PSI,100,240,,open,"2012 International Plumbing Code, as the bulletin of 2022 names it",52,https://tradesjobs.now/license-exams/plumbing/district-of-columbia
+FL,electrician,contractor,Electrical Contractor (state certification exam),,,,,,,,https://tradesjobs.now/license-exams/electrician/florida
+GA,electrician,contractor,Electrical Contractor Class I (Restricted),PSI,140,480,,open,2023 National Electrical Code (Georgia State Electrical Code),,https://tradesjobs.now/license-exams/electrician/georgia
+GA,electrician,contractor,Electrical Contractor Class II (Unrestricted),PSI,140,480,,open,2023 National Electrical Code (Georgia State Electrical Code),,https://tradesjobs.now/license-exams/electrician/georgia
+GA,hvac,contractor,Conditioned Air Contractor Class I (Restricted),PSI,100,420,,open,"2018 Georgia Mechanical Code and 2018 Georgia Gas Code, or 2024 editions",,https://tradesjobs.now/license-exams/hvac/georgia
+GA,hvac,contractor,Conditioned Air Contractor Class II (Unrestricted),PSI,100,420,,open,"2018 Georgia Mechanical Code and 2018 Georgia Gas Code, or 2024 editions",,https://tradesjobs.now/license-exams/hvac/georgia
+GA,plumbing,journeyman,Journeyman Plumber,PSI,100,300,,open,"2024 Georgia Plumbing Code (2024 International Plumbing Code), from 1 May 2026",,https://tradesjobs.now/license-exams/plumbing/georgia
+GA,plumbing,master,Master Plumber Class I (Restricted),PSI,120,420,,closed,"2024 Georgia Plumbing Code (2024 International Plumbing Code), from 1 May 2026",,https://tradesjobs.now/license-exams/plumbing/georgia
+GA,plumbing,master,Master Plumber Class II (Unrestricted),PSI,140,420,,closed,"2024 Georgia Plumbing Code (2024 International Plumbing Code), from 1 May 2026",,https://tradesjobs.now/license-exams/plumbing/georgia
+HI,electrician,journeyman,Journey Worker Electrician,PSI,70,180,70,supplied,"National Electrical Code, 2020 edition",95,https://tradesjobs.now/license-exams/electrician/hawaii
+HI,electrician,master,Supervising Electrician,PSI,70,180,70,supplied,"National Electrical Code, 2020 edition",95,https://tradesjobs.now/license-exams/electrician/hawaii
+HI,plumbing,journeyman,Journey Worker Plumber,PSI,100,180,70,closed,,90,https://tradesjobs.now/license-exams/plumbing/hawaii
+HI,plumbing,master,Master Plumber,PSI,80,180,70,closed,,90,https://tradesjobs.now/license-exams/plumbing/hawaii
+IA,electrician,journeyman,Journeyman Electrician,PSI,80,180,70,open,"NFPA 70 National Electrical Code, 2023 Edition",87,https://tradesjobs.now/license-exams/electrician/iowa
+IA,electrician,master,Master Electrician,PSI,100,240,70,open,"NFPA 70 National Electrical Code, 2023 Edition",87,https://tradesjobs.now/license-exams/electrician/iowa
+IA,hvac,journeyman,Journeyperson HVAC/Refrigeration with Gas,Kirkwood Community College,,,,open,,119,https://tradesjobs.now/license-exams/hvac/iowa
+IA,hvac,master,Master HVAC/Refrigeration with Gas,Kirkwood Community College,,,,open,,119,https://tradesjobs.now/license-exams/hvac/iowa
+IA,plumbing,journeyman,Journeyperson Plumber with Gas,Kirkwood Community College,,,,open,2024 Uniform Plumbing Code,119,https://tradesjobs.now/license-exams/plumbing/iowa
+IA,plumbing,master,Master Plumber with Gas,Kirkwood Community College,,,,open,2024 Uniform Plumbing Code,119,https://tradesjobs.now/license-exams/plumbing/iowa
+ID,electrician,journeyman,Journeyman Electrician,PSI,100,270,70,open,2020 or 2023 NFPA 70 National Electrical Code,75,https://tradesjobs.now/license-exams/electrician/idaho
+ID,electrician,master,Master Electrician,PSI,100,270,75,open,2020 or 2023 NFPA 70 National Electrical Code,75,https://tradesjobs.now/license-exams/electrician/idaho
+ID,electrician,contractor,Electrical Contractor,PSI,100,240,70,open,,75,https://tradesjobs.now/license-exams/electrician/idaho
+ID,hvac,journeyman,HVAC Journeyman,PSI,100,240,70,open,2018 International Mechanical Code and 2018 International Fuel Gas Code,75,https://tradesjobs.now/license-exams/hvac/idaho
+ID,hvac,contractor,HVAC Contractor,PSI,100,240,70,open,,,https://tradesjobs.now/license-exams/hvac/idaho
+ID,plumbing,journeyman,Journeyman Plumber,PSI,100,180,70,open,2015 Uniform Plumbing Code or 2017 Idaho State Plumbing Code,75,https://tradesjobs.now/license-exams/plumbing/idaho
+ID,plumbing,contractor,Plumbing Contractor,PSI,100,240,75,open,,75,https://tradesjobs.now/license-exams/plumbing/idaho
+IL,electrician,master,Chicago Supervising Electrician,Continental Testing Services (CTS),,,,open,Chicago Electrical Code 2018 Edition,150,https://tradesjobs.now/license-exams/electrician/illinois
+IL,plumbing,journeyman,Licensed Plumber,Illinois Department of Public Health,,,,,,,https://tradesjobs.now/license-exams/plumbing/illinois
+KY,electrician,journeyman,Kentucky Standard Journeyman Electrician,PearsonVUE,80,240,,open,"NFPA 70 National Electrical Code, 2023 Edition",100,https://tradesjobs.now/license-exams/electrician/kentucky
+KY,electrician,master,Kentucky Standard Master Electrician,PearsonVUE,100,300,,open,"NFPA 70 National Electrical Code, 2023 Edition",100,https://tradesjobs.now/license-exams/electrician/kentucky
+KY,hvac,journeyman,Kentucky Journeyman HVAC,PearsonVUE,60,180,,open,,100,https://tradesjobs.now/license-exams/hvac/kentucky
+KY,hvac,master,Kentucky Master HVAC,PearsonVUE,100,240,,open,,100,https://tradesjobs.now/license-exams/hvac/kentucky
+LA,electrician,contractor,Electrical Statewide (LSLBC contractor),PSI,,,,,,140,https://tradesjobs.now/license-exams/electrician/louisiana
+LA,hvac,contractor,"Heat, Air Conditioning, Ventilation, Duct Work and Refrigeration (LSLBC)",PSI,,,,,,140,https://tradesjobs.now/license-exams/hvac/louisiana
+MA,electrician,journeyman,Journeyman Electrician,PSI,80,180,70,open,,135,https://tradesjobs.now/license-exams/electrician/massachusetts
+MA,electrician,master,Master Electrician,PSI,90,240,70,open,,135,https://tradesjobs.now/license-exams/electrician/massachusetts
+MA,plumbing,journeyman,Journeyman Plumber,PSI,80,160,70,,,80,https://tradesjobs.now/license-exams/plumbing/massachusetts
+MA,plumbing,master,Master Plumber,PSI,80,160,70,,,80,https://tradesjobs.now/license-exams/plumbing/massachusetts
+MD,electrician,journeyman,Journeyperson Electrician,PSI,70,210,70,open,"NFPA 70, 2020 National Electrical Code",65,https://tradesjobs.now/license-exams/electrician/maryland
+MD,electrician,master,Master Electrician,PSI,90,240,70,open,"NFPA 70, 2020 National Electrical Code",65,https://tradesjobs.now/license-exams/electrician/maryland
+MD,hvac,journeyman,Journeyman HVACR,PSI,100,240,70,open,"International Mechanical Code, 2012 or 2018",150,https://tradesjobs.now/license-exams/hvac/maryland
+MD,hvac,master,Master HVACR Contractor,PSI,100,240,70,open,"International Mechanical Code, 2012",150,https://tradesjobs.now/license-exams/hvac/maryland
+MD,hvac,contractor,Limited HVACR Contractor,PSI,50,120,70,open,"International Mechanical Code, 2012 or 2018",150,https://tradesjobs.now/license-exams/hvac/maryland
+MD,plumbing,journeyman,Journey Plumber/Gas Fitter,PSI,100,240,70,open,"International Plumbing Code, 2018",65,https://tradesjobs.now/license-exams/plumbing/maryland
+MD,plumbing,master,Master Plumber/Gas Fitter,PSI,,,70,open,"International Plumbing Code, 2018",65,https://tradesjobs.now/license-exams/plumbing/maryland
+ME,electrician,journeyman,Journeyman Electrician,PSI,80,180,70,closed,,90,https://tradesjobs.now/license-exams/electrician/maine
+ME,electrician,master,Master Electrician,PSI,100,240,70,part,,90,https://tradesjobs.now/license-exams/electrician/maine
+ME,plumbing,journeyman,Journeyman Plumber,Prov,,,70,,,65,https://tradesjobs.now/license-exams/plumbing/maine
+ME,plumbing,master,Master Plumber,Prov,,,75,,,65,https://tradesjobs.now/license-exams/plumbing/maine
+MI,electrician,journeyman,Journeyman Electrician,PSI,80,150,75,open,2023 National Electrical Code,,https://tradesjobs.now/license-exams/electrician/michigan
+MI,electrician,master,Master Electrician,PSI,76,180,75,open,2023 National Electrical Code,,https://tradesjobs.now/license-exams/electrician/michigan
+MI,hvac,contractor,"Mechanical Contractor, HVAC Equipment (includes ductwork and gas piping)",PSI,150,180,75,open,,100,https://tradesjobs.now/license-exams/hvac/michigan
+MI,plumbing,journeyman,Journey Plumber,PSI,125,180,75,open,,,https://tradesjobs.now/license-exams/plumbing/michigan
+MI,plumbing,master,Master Plumber,PSI,130,180,75,open,,,https://tradesjobs.now/license-exams/plumbing/michigan
+MI,plumbing,contractor,Plumbing Contractor,PSI,50,120,75,open,,,https://tradesjobs.now/license-exams/plumbing/michigan
+MN,electrician,journeyman,Class A Journeyworker Electrician,Minnesota Department of Labor and Industry,80,330,70,supplied,2026 National Electrical Code,,https://tradesjobs.now/license-exams/electrician/minnesota
+MN,electrician,master,Class A Master Electrician,Minnesota Department of Labor and Industry,80,330,70,supplied,2026 National Electrical Code,,https://tradesjobs.now/license-exams/electrician/minnesota
+MN,plumbing,journeyman,Journeyworker Plumber,,,330,,,,,https://tradesjobs.now/license-exams/plumbing/minnesota
+MN,plumbing,master,Master Plumber,,,330,,,,,https://tradesjobs.now/license-exams/plumbing/minnesota
+MO,electrician,contractor,"Electrical Contractor (statewide, optional)","Prov, PSI, ICC or NASCLA (any one the office approves)",,,,,,,https://tradesjobs.now/license-exams/electrician/missouri
+MS,electrician,master,Master Electrician,PSI,80,180,70,open,,240,https://tradesjobs.now/license-exams/electrician/mississippi
+MS,plumbing,contractor,Plumbing Contractor,PSI,70,180,70,,,,https://tradesjobs.now/license-exams/plumbing/mississippi
+MT,electrician,journeyman,Journeyman Electrician,PSI,60,180,70,open,"National Electrical Code, 2020 Edition",75,https://tradesjobs.now/license-exams/electrician/montana
+MT,electrician,residential,Residential Electrician,PSI,50,150,70,open,"National Electrical Code, 2020 Edition",75,https://tradesjobs.now/license-exams/electrician/montana
+MT,electrician,master,Master Electrician,PSI,80,240,75,open,"National Electrical Code, 2020 Edition",85,https://tradesjobs.now/license-exams/electrician/montana
+NC,electrician,contractor,"Limited, Intermediate and Unlimited Electrical Contractor exam",PSI,100,360,70,open,National Electrical Code (NEC) 2020 Edition; NFPA 72 2013 Edition; NASCLA business guide,125,https://tradesjobs.now/license-exams/electrician/north-carolina
+ND,electrician,journeyman,Journeyman Electrician exam,,,,70,part,The current edition of the National Electrical Code,,https://tradesjobs.now/license-exams/electrician/north-dakota
+ND,electrician,residential,Class B Electrician exam,,,,70,part,The current edition of the National Electrical Code,,https://tradesjobs.now/license-exams/electrician/north-dakota
+ND,electrician,master,Master Electrician exam,,,,70,part,The current edition of the National Electrical Code,,https://tradesjobs.now/license-exams/electrician/north-dakota
+ND,plumbing,journeyman,North Dakota Journeyman Plumber exam (five parts),,,300,,part,,,https://tradesjobs.now/license-exams/plumbing/north-dakota
+ND,plumbing,master,North Dakota Master Plumber exam (four parts),,,300,,part,,,https://tradesjobs.now/license-exams/plumbing/north-dakota
+NE,electrician,journeyman,Journeyman Electrician,PSI,80,240,75,open,"NFPA 70, National Electrical Code, 2020 or 2023 Edition",120,https://tradesjobs.now/license-exams/electrician/nebraska
+NE,electrician,residential,Residential Electrician,PSI,50,180,75,open,"NFPA 70, National Electrical Code, 2020 or 2023 Edition",120,https://tradesjobs.now/license-exams/electrician/nebraska
+NE,electrician,contractor,Electrical Contractor,PSI,100,270,75,open,"NFPA 70, National Electrical Code, 2020 or 2023 Edition",120,https://tradesjobs.now/license-exams/electrician/nebraska
+NH,electrician,journeyman,Journeyman Electrician exam,,110,,70,,The edition of the National Electrical Code New Hampshire has adopted,,https://tradesjobs.now/license-exams/electrician/new-hampshire
+NH,electrician,master,Master Electrician exam,,125,,70,,The edition of the National Electrical Code New Hampshire has adopted,,https://tradesjobs.now/license-exams/electrician/new-hampshire
+NJ,electrician,contractor,Electrical Contractor,PSI,100,255,70,open,"NFPA 70 National Electrical Code, 2023 Edition",84,https://tradesjobs.now/license-exams/electrician/new-jersey
+NJ,plumbing,master,Master Plumber,PSI,100,195,70,open,,87,https://tradesjobs.now/license-exams/plumbing/new-jersey
+NM,electrician,journeyman,EE-98J Journeyman Residential and Commercial Electrical,PSI,,,75,,,,https://tradesjobs.now/license-exams/electrician/new-mexico
+NM,electrician,residential,ER-1J Journeyman Residential Electrical Wiring,PSI,,,75,,,,https://tradesjobs.now/license-exams/electrician/new-mexico
+NM,electrician,contractor,EE-98 Residential and Commercial Electrical Contractor,PSI,,,75,,,269.06,https://tradesjobs.now/license-exams/electrician/new-mexico
+NM,hvac,journeyman,JR Journeyman Refrigeration,PSI,50,120,75,,,,https://tradesjobs.now/license-exams/hvac/new-mexico
+NY,electrician,master,Master Electrician,New York City Department of Buildings,80,180,70,closed,2025 New York City Electrical Code,585,https://tradesjobs.now/license-exams/electrician/new-york
+NY,electrician,master,Special Electrician,New York City Department of Buildings,80,180,70,closed,2025 New York City Electrical Code,585,https://tradesjobs.now/license-exams/electrician/new-york
+NY,plumbing,master,Master Plumber,New York City Department of Buildings,,,70,closed,NYC Construction Codes,585,https://tradesjobs.now/license-exams/plumbing/new-york
+OH,electrician,contractor,Electrical Contractor,PSI,100,240,70,open,"NFPA 70, National Electrical Code, 2023 edition",69,https://tradesjobs.now/license-exams/electrician/ohio
+OH,hvac,contractor,HVAC Contractor,PSI,100,240,70,open,"Ohio Mechanical Code, 2024",69,https://tradesjobs.now/license-exams/hvac/ohio
+OH,plumbing,contractor,Plumbing Contractor,PSI,100,240,70,open,"Ohio Plumbing Code, 2024",69,https://tradesjobs.now/license-exams/plumbing/ohio
+OK,electrician,journeyman,Unlimited Electrical Journeyman,PSI,100,240,70,open,"NFPA 70, National Electrical Code, 2023 Edition",92,https://tradesjobs.now/license-exams/electrician/oklahoma
+OK,electrician,residential,Residential Electrical Journeyman,PSI,80,210,70,open,"NFPA 70, National Electrical Code, 2023 Edition",92,https://tradesjobs.now/license-exams/electrician/oklahoma
+OK,electrician,contractor,Unlimited Electrical Contractor,PSI,100,240,70,open,"NFPA 70, National Electrical Code, 2023 Edition",92,https://tradesjobs.now/license-exams/electrician/oklahoma
+OK,electrician,contractor,Residential Electrical Contractor,PSI,80,210,70,open,"NFPA 70, National Electrical Code, 2023 Edition",92,https://tradesjobs.now/license-exams/electrician/oklahoma
+OK,hvac,journeyman,HVACR Journeyman Unlimited,PSI,70,180,70,open,"International Mechanical Code, 2024 edition",92,https://tradesjobs.now/license-exams/hvac/oklahoma
+OK,hvac,residential,Limited Residential Journeyman (Mechanical),PSI,40,100,70,open,"International Residential Code for One- and Two-Family Dwellings, 2024 edition",92,https://tradesjobs.now/license-exams/hvac/oklahoma
+OK,hvac,contractor,HVACR Contractor Unlimited,PSI,90,240,70,open,"International Mechanical Code, 2024 edition",92,https://tradesjobs.now/license-exams/hvac/oklahoma
+OK,hvac,other,HVACR Journeyman Limited,PSI,60,180,70,open,"International Mechanical Code, 2024 edition",92,https://tradesjobs.now/license-exams/hvac/oklahoma
+OK,plumbing,journeyman,Plumbing Journeyman and Natural Gas,PSI,85,180,70,open,"International Plumbing Code, 2024 edition",92,https://tradesjobs.now/license-exams/plumbing/oklahoma
+OK,plumbing,residential,Residential Journeyman Plumbing and Natural Gas,PSI,85,180,70,open,"International Plumbing Code, 2024 edition",92,https://tradesjobs.now/license-exams/plumbing/oklahoma
+OK,plumbing,contractor,Plumbing Contractor and Natural Gas,PSI,85,180,70,open,"International Plumbing Code, 2024 edition",92,https://tradesjobs.now/license-exams/plumbing/oklahoma
+OK,plumbing,contractor,Residential Contractor Plumbing and Natural Gas,PSI,85,180,70,open,"International Plumbing Code, 2024 edition",92,https://tradesjobs.now/license-exams/plumbing/oklahoma
+OR,electrician,journeyman,General Journeyman Electrician (J),,52,180,75,open,,,https://tradesjobs.now/license-exams/electrician/oregon
+OR,electrician,master,General Supervising Electrician (S),,64,240,,open,,,https://tradesjobs.now/license-exams/electrician/oregon
+OR,plumbing,journeyman,General Journeyman Plumber,,64,240,75,open,,,https://tradesjobs.now/license-exams/plumbing/oregon
+PA,electrician,master,Standard Master Electrician,ICC,100,300,,open,2020 National Electrical Code,115,https://tradesjobs.now/license-exams/electrician/pennsylvania
+PA,plumbing,journeyman,Journeyman Plumber,ICC,75,180,,closed,Philadelphia Plumbing Code 2018,115,https://tradesjobs.now/license-exams/plumbing/pennsylvania
+PA,plumbing,master,Master Plumber,ICC,100,240,,closed,Philadelphia Plumbing Code 2018,115,https://tradesjobs.now/license-exams/plumbing/pennsylvania
+RI,electrician,journeyman,Journeyperson Electrician (Certificate B),Board of Examiners of Electricians,,,70,closed,National Electrical Code as adopted by Rhode Island at the time of the exam,,https://tradesjobs.now/license-exams/electrician/rhode-island
+RI,electrician,contractor,Electrical Contractor (Certificate A),Board of Examiners of Electricians,,,70,closed,National Electrical Code as adopted by Rhode Island at the time of the exam,,https://tradesjobs.now/license-exams/electrician/rhode-island
+RI,hvac,journeyman,Refrigeration Journeyperson Class I,Division of Professional Regulation,,,70,,,,https://tradesjobs.now/license-exams/hvac/rhode-island
+RI,hvac,master,Refrigeration Master Class I,Division of Professional Regulation,,,70,,,,https://tradesjobs.now/license-exams/hvac/rhode-island
+RI,plumbing,journeyman,Journeyperson Plumber,State Board of Plumbing Examiners,50,,,,2018 International Plumbing Code,,https://tradesjobs.now/license-exams/plumbing/rhode-island
+RI,plumbing,master,Master Plumber,State Board of Plumbing Examiners,50,,,,2018 International Plumbing Code,,https://tradesjobs.now/license-exams/plumbing/rhode-island
+SC,electrician,residential,Residential Electrical,PSI Services LLC,60,180,73.3,open,2023 National Electrical Code with SC modifications,,https://tradesjobs.now/license-exams/electrician/south-carolina
+SC,hvac,residential,Residential HVAC,PSI Services LLC,80,240,65,open,2024 International Mechanical Code (with SC modifications),,https://tradesjobs.now/license-exams/hvac/south-carolina
+SC,plumbing,residential,Residential Plumbing,PSI Services LLC,65,180,67.7,open,2024 International Plumbing Code (or 2024 South Carolina Plumbing Code),,https://tradesjobs.now/license-exams/plumbing/south-carolina
+SD,electrician,journeyman,Journeyman Electrician (531),ICC,80,240,,open,"NFPA 70: National Electrical Code, 2023",115,https://tradesjobs.now/license-exams/electrician/south-dakota
+SD,electrician,contractor,Electrical Contractor (530),ICC,100,300,,open,"NFPA 70: National Electrical Code, 2023",115,https://tradesjobs.now/license-exams/electrician/south-dakota
+SD,electrician,other,Class B Electrician (533),ICC,60,180,,open,"NFPA 70: National Electrical Code, 2023",115,https://tradesjobs.now/license-exams/electrician/south-dakota
+SD,plumbing,journeyman,Plumber exam,State Plumbing Commission,,300,70,part,,100,https://tradesjobs.now/license-exams/plumbing/south-dakota
+SD,plumbing,contractor,Plumbing Contractor exam,State Plumbing Commission,,300,80,part,,100,https://tradesjobs.now/license-exams/plumbing/south-dakota
+TN,electrician,contractor,Electrical Contractor (CE) trade exam,Prov,100,300,73,open,NFPA 70 - National Electric Code 2017,53,https://tradesjobs.now/license-exams/electrician/tennessee
+TN,hvac,contractor,HVAC/Refrigeration Contractor (CMC-C) exam,Prov,100,300,73,open,,53,https://tradesjobs.now/license-exams/hvac/tennessee
+TN,plumbing,contractor,Plumbing Contractor (CMC-A) exam,Prov,100,300,73,open,,53,https://tradesjobs.now/license-exams/plumbing/tennessee
+TX,electrician,journeyman,Journeyman Electrician,PSI,80,240,70,open,2026 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/texas
+TX,electrician,master,Master Electrician,PSI,100,320,70,open,2026 National Electrical Code,80,https://tradesjobs.now/license-exams/electrician/texas
+TX,hvac,contractor,Environmental Air Class B (Air Conditioning and Refrigeration Contractor),PSI,100,170,70,open,"2024 International Fuel Gas Code, 2024 International Mechanical Code and 2024 Uniform Mechanical Code",60,https://tradesjobs.now/license-exams/hvac/texas
+TX,hvac,contractor,Environmental Air Class A (Air Conditioning and Refrigeration Contractor),PSI,120,230,70,open,"2024 International Fuel Gas Code, 2024 International Mechanical Code and 2024 Uniform Mechanical Code",74,https://tradesjobs.now/license-exams/hvac/texas
+TX,hvac,other,Certified Technician,PSI,60,112,70,open,"2024 International Fuel Gas Code, 2024 International Mechanical Code and 2024 Uniform Mechanical Code",60,https://tradesjobs.now/license-exams/hvac/texas
+TX,plumbing,journeyman,Journeyman Plumber,Pearson VUE,100,120,70,closed,,68.5,https://tradesjobs.now/license-exams/plumbing/texas
+TX,plumbing,master,Master Plumber,Pearson VUE,308,360,70,closed,,128.5,https://tradesjobs.now/license-exams/plumbing/texas
+UT,electrician,journeyman,"Journeyman Electrician (Code, Theory and Practical exams)",,,,75,,,,https://tradesjobs.now/license-exams/electrician/utah
+UT,electrician,master,"Master Electrician (Code, Theory and Practical exams)",,,,75,,,,https://tradesjobs.now/license-exams/electrician/utah
+UT,plumbing,journeyman,Journeyman Plumber (Written and Practical exams),,,,70,,,,https://tradesjobs.now/license-exams/plumbing/utah
+UT,plumbing,master,Master Plumber (Law and Rule exam),,,,75,,,,https://tradesjobs.now/license-exams/plumbing/utah
+VA,electrician,journeyman,Journeyman Electrician,PSI,70,210,,open,"National Electrical Code, NFPA 70, 2020",100,https://tradesjobs.now/license-exams/electrician/virginia
+VA,electrician,master,Master Electrician,PSI,90,270,,open,"National Electrical Code, NFPA 70, 2020",125,https://tradesjobs.now/license-exams/electrician/virginia
+VA,hvac,journeyman,Journeyman HVAC,PSI,85,210,,open,,100,https://tradesjobs.now/license-exams/hvac/virginia
+VA,hvac,residential,Residential HVAC,PSI,55,120,,open,,100,https://tradesjobs.now/license-exams/hvac/virginia
+VA,hvac,master,Master HVAC,PSI,85,210,,open,,125,https://tradesjobs.now/license-exams/hvac/virginia
+VA,plumbing,journeyman,Journeyman Plumber,PSI,80,210,,open,"International Plumbing Code, 2021",100,https://tradesjobs.now/license-exams/plumbing/virginia
+VA,plumbing,residential,Residential Plumber,PSI,50,120,,open,"International Plumbing Code, 2021",100,https://tradesjobs.now/license-exams/plumbing/virginia
+VA,plumbing,master,Master Plumber,PSI,80,210,,open,"International Plumbing Code, 2021",125,https://tradesjobs.now/license-exams/plumbing/virginia
+VT,electrician,journeyman,Journeyman Electrician (written and practical skills exam),a testing agency under contract to the board (not named in the rule),,,,,,,https://tradesjobs.now/license-exams/electrician/vermont
+VT,electrician,master,Master Electrician (written and practical skills exam),a testing agency under contract to the board (not named in the rule),,,,,,,https://tradesjobs.now/license-exams/electrician/vermont
+VT,plumbing,journeyman,"Journeyman Plumber (written exam, may include practical)",a national testing organization under contract to the board (not named in the rule),,,,,,,https://tradesjobs.now/license-exams/plumbing/vermont
+VT,plumbing,master,"Master Plumber (written exam, may include practical)",a national testing organization under contract to the board (not named in the rule),,,,,,,https://tradesjobs.now/license-exams/plumbing/vermont
+WA,electrician,journeyman,General Journey Level Electrician (01),PSI,77,240,70,open,"2020 National Electrical Code, RCW 19.28 and WAC 296-46B",,https://tradesjobs.now/license-exams/electrician/washington
+WA,electrician,master,Master Electrician,PSI,110,420,70,open,"2020 National Electrical Code, RCW 19.28 and WAC 296-46B",,https://tradesjobs.now/license-exams/electrician/washington
+WA,hvac,other,06A HVAC/Refrigeration Specialty Electrician (06A),PSI,51,180,70,open,"2020 National Electrical Code, RCW 19.28 and WAC 296-46B",,https://tradesjobs.now/license-exams/hvac/washington
+WA,hvac,other,Restricted HVAC/Refrigeration Specialty Electrician (6B),PSI,37,120,70,open,"2020 National Electrical Code, RCW 19.28 and WAC 296-46B",,https://tradesjobs.now/license-exams/hvac/washington
+WA,plumbing,journeyman,Journey Level Plumber (PL01),PSI,150,270,70,closed,2015 Uniform Plumbing Code with Washington State amendments,84,https://tradesjobs.now/license-exams/plumbing/washington
+WA,plumbing,residential,Residential Plumber (PL02),PSI,150,270,70,closed,2015 Uniform Plumbing Code with Washington State amendments,84,https://tradesjobs.now/license-exams/plumbing/washington
+WI,electrician,journeyman,Journeyman Electrician,Pearson,,240,70,open,"2023 National Electrical Code (NEC) or handbook, with Wis. Admin. Code SPS 305 and SPS 316",,https://tradesjobs.now/license-exams/electrician/wisconsin
+WI,electrician,master,Master Electrician,Pearson,,240,70,open,"2023 National Electrical Code (NEC) or handbook, with Wis. Admin. Code SPS 305 and SPS 316",,https://tradesjobs.now/license-exams/electrician/wisconsin
+WI,hvac,other,HVAC Qualifier,Pearson,,240,70,open,,,https://tradesjobs.now/license-exams/hvac/wisconsin
+WI,plumbing,journeyman,Journeyman Plumber,Pearson,,360,70,open,,,https://tradesjobs.now/license-exams/plumbing/wisconsin
+WI,plumbing,master,Master Plumber,Pearson,,480,70,open,,,https://tradesjobs.now/license-exams/plumbing/wisconsin
+WV,hvac,residential,HVAC Residential Technician,ProV,,,,,,,https://tradesjobs.now/license-exams/hvac/west-virginia
+WV,hvac,other,HVAC Technician,ProV,,,,,,,https://tradesjobs.now/license-exams/hvac/west-virginia
+WV,plumbing,journeyman,Journeyman Plumber,ProV,,,,,,,https://tradesjobs.now/license-exams/plumbing/west-virginia
+WV,plumbing,master,Master Plumber,ProV,,,,,,,https://tradesjobs.now/license-exams/plumbing/west-virginia
+WY,electrician,journeyman,Journeyman Electrician,,,,70,,Current edition of the National Electrical Code (edition not named on the page),,https://tradesjobs.now/license-exams/electrician/wyoming
+WY,electrician,master,Master Electrician,,,,75,,Current edition of the National Electrical Code (edition not named on the page),,https://tradesjobs.now/license-exams/electrician/wyoming
