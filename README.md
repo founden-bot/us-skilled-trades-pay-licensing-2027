@@ -169,3 +169,14 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 | **2027 US Davis-Bacon Federal Prevailing Wage Rates** (9 trades, 56 jurisdictions) | [HTML Guide](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/davis-bacon-prevailing-wages-2027.html) · [CSV](datasets/davis-bacon-prevailing-wages-2027.csv) · [JSON](datasets/davis-bacon-prevailing-wages-2027.json) | [`10.5281/zenodo.25656405`](https://zenodo.org/records/25656405) | [tradesjobs.now/prevailing-wage](https://tradesjobs.now/prevailing-wage) |
 | 2027 US State Trade License Exams & Pass Marks | 205 exams across 47 jurisdictions | [10.5281/zenodo.25646501](https://doi.org/10.5281/zenodo.25646501) | [tradesjobs.now/license-exams](https://tradesjobs.now/license-exams) |
 | January 2027 Open-Apply Skilled Trades & Data Center Jobs | 474 open-apply employer roles | [10.5281/zenodo.25649058](https://doi.org/10.5281/zenodo.25649058) | [tradesjobs.now/mcp-server](https://tradesjobs.now/mcp-server) |
+
+## New (December 26, 2026): January & Q1 2027 US Union JATC Apprenticeship Openings Calendar (385 Programs)
+- **Interactive HTML Table (57 Q1 2027 dated deadlines + 138 open/year-round locals)**: https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jan-2027-us-union-apprenticeship-openings.html
+- **CSV Dataset (385 rows, CC BY 4.0)**: https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data/us-union-apprenticeship-openings-2027.csv
+- **JSON Dataset**: https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/data/us-union-apprenticeship-openings-2027.json
+- **Live Daily Calendar & Email Reopen Alerts**: https://tradesjobs.now/apprenticeships/openings
+- **Telegraph Instant-View Q1 2027 Guides**:
+  - [January and Q1 2027 US Union JATC Apprenticeship Openings](https://telegra.ph/January-and-Q1-2027-US-Union-JATC-Apprenticeship-Openings-385-Programs-Tracked-12-26)
+  - [January 2027 US Electrician and Data Center Jobs ($35 to $76/hr)](https://telegra.ph/January-2027-US-Electrician-and-Data-Center-Jobs-3609-Live-Roles-35-to-76hr-12-26)
+  - [2027 US Electrician, Plumbing and HVAC License Reciprocity Audit (All 51 Jurisdictions)](https://telegra.ph/2027-US-Electrician-Plumbing-and-HVAC-License-Reciprocity-Audit-All-51-Jurisdictions-12-26)
+  - [January 2027 US HVAC, Plumbing, Welding and Lineman Open-Apply Hiring Index](https://telegra.ph/January-2027-US-HVAC-Plumbing-Welding-and-Lineman-Open-Apply-Hiring-Index-5787-Live-Roles-12-26)
