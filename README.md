@@ -128,3 +128,9 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 - **CSV:** [data/union-pay-scales-2027.csv](data/union-pay-scales-2027.csv)
 - **JSON:** [data/union-pay-scales-2027.json](data/union-pay-scales-2027.json)
 - **Live interactive pages:** https://tradesjobs.now/union-pay
+
+### 2027 US 51-State Contractor Licensing, Exam, Bond & Insurance Dataset
+- **HTML table:** https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/contractor-licenses-2027.html
+- **CSV:** [data/contractor-licenses-2027.csv](data/contractor-licenses-2027.csv)
+- **JSON:** [data/contractor-licenses-2027.json](data/contractor-licenses-2027.json)
+- **Live interactive guides:** https://tradesjobs.now/contractor-license
