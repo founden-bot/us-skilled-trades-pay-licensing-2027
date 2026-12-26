@@ -184,3 +184,4 @@ As of **2026-12-25**, [TradesJobs.Now](https://tradesjobs.now/?utm_source=github
 ## Q1 2027 US Skilled-Trades Contractor Hiring & Wage Benchmark Guide
 
 For US electrical, HVAC, plumbing, welding, and data-center contractors opening Q1 2027 hiring budgets: [Q1 2027 Contractor Hiring & Wage Benchmark Guide](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/q1-2027-us-contractor-hiring-guide.html) ([JSON](q1-2027-contractor-wage-benchmarks.json) · [CSV](q1-2027-contractor-wage-benchmarks.csv)) and [recurring monthly employer hiring plans on TradesJobs.Now](https://tradesjobs.now/for-employers).
+- [Guía 2027 de Empleos, Salarios y Licencias de Oficios en EE. UU. (Español)](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/guia-oficios-licencias-eeuu-2027.html)
