@@ -2,6 +2,9 @@
 
 Open guides and tables for **electricians, HVAC technicians, plumbers and pipefitters, welders and lineworkers** in all 50 states and DC: hourly pay (U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), May 2025), projected openings a year, what each state's licensing body requires, and how each apprenticeship works. Edition 2027.1, issued 2026-12-13. Published by [TradesJobs.Now](https://tradesjobs.now/?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
 
+> **Interactive 2027 State Trade License, Pay & Job Matcher:** [Match your state, trade, and license stage (Helper, Apprentice, Certified EPA 608 / AWS / ASE, Journeyman, or Master)](https://tradesjobs.now/license-to-job-matcher?utm_source=github&utm_medium=open-data&utm_campaign=jan-2027-licensed-trades) against official state board rules, May 2025 BLS hourly pay percentiles, and live US employer openings · [January 2027 Licensed Trades Hiring Hub (MI, OH, NY, OR, NJ, PA, MO, KS, TX, FL, CA, NC)](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jan-2027-licensed-trades-hiring-matcher.html)
+
+
 | Guide | US median an hour | Open jobs on 2026-12-13 | Live pages |
 |---|---:|---:|---|
 | [2027 US Electrician Pay & Licensing by State](TradesJobs.Now-2027-US-Electrician-Pay-and-Licensing-by-State.pdf) | $30.38 | 355 | [pay](https://tradesjobs.now/pay/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [licensing](https://tradesjobs.now/licenses/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) · [jobs](https://tradesjobs.now/roles/electrician?utm_source=github&utm_medium=open-data&utm_campaign=2027-electrician-guide) |
