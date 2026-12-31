@@ -2,7 +2,7 @@
 
 Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=github), tracking **49,790 open US skilled-trades jobs** read directly from employers' career pages across all 50 states.
 
-**Last refreshed:** `2026-12-31 07:30 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
+**Last refreshed:** `2026-12-31 07:31 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
 
 ## Quick Links for Workers & AI Assistants
 

@@ -1,6 +1,6 @@
 # Open US Plumber & Pipefitter Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github). **1,381 open US roles** live on the board right now. US BLS May 2025 median: **$30.67/hr** (top 10%: **$52.13/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github). **1,381 open US roles** live on the board right now. US BLS May 2025 median: **$30.67/hr** (top 10%: **$52.13/hr**).
 
 - Browse all 1,381 open plumber & pipefitter roles: [tradesjobs.now/roles/plumbing](https://tradesjobs.now/roles/plumbing?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/plumbing](https://tradesjobs.now/pay/plumbing?src=github)

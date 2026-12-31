@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Texas (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/texas?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Texas**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/texas?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Texas**.
 
 - All open trades jobs in Texas: [tradesjobs.now/states/texas](https://tradesjobs.now/states/texas?src=github)
 - Compare Texas pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

@@ -1,6 +1,6 @@
 # Open US HVAC Technician Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github). **3,178 open US roles** live on the board right now. US BLS May 2025 median: **$29.33/hr** (top 10%: **$45.78/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github). **3,178 open US roles** live on the board right now. US BLS May 2025 median: **$29.33/hr** (top 10%: **$45.78/hr**).
 
 - Browse all 3,178 open hvac technician roles: [tradesjobs.now/roles/hvac](https://tradesjobs.now/roles/hvac?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/hvac](https://tradesjobs.now/pay/hvac?src=github)

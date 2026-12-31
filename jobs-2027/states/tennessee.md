@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Tennessee (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/tennessee?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Tennessee**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/tennessee?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Tennessee**.
 
 - All open trades jobs in Tennessee: [tradesjobs.now/states/tennessee](https://tradesjobs.now/states/tennessee?src=github)
 - Compare Tennessee pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

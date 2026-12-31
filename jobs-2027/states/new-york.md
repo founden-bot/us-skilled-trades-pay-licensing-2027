@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in New York (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
 
 - All open trades jobs in New York: [tradesjobs.now/states/new-york](https://tradesjobs.now/states/new-york?src=github)
 - Compare New York pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

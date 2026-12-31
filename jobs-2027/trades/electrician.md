@@ -1,6 +1,6 @@
 # Open US Electrician Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/electrician?src=github). **4,037 open US roles** live on the board right now. US BLS May 2025 median: **$30.38/hr** (top 10%: **$52.17/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/electrician?src=github). **4,037 open US roles** live on the board right now. US BLS May 2025 median: **$30.38/hr** (top 10%: **$52.17/hr**).
 
 - Browse all 4,037 open electrician roles: [tradesjobs.now/roles/electrician](https://tradesjobs.now/roles/electrician?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/electrician](https://tradesjobs.now/pay/electrician?src=github)

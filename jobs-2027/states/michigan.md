@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Michigan (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/michigan?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Michigan**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/michigan?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Michigan**.
 
 - All open trades jobs in Michigan: [tradesjobs.now/states/michigan](https://tradesjobs.now/states/michigan?src=github)
 - Compare Michigan pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

@@ -1,6 +1,6 @@
 # Open US Lineworker & Utility Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/lineworker?src=github). **335 open US roles** live on the board right now. US BLS May 2025 median: **$45.83/hr** (top 10%: **$61.87/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/lineworker?src=github). **335 open US roles** live on the board right now. US BLS May 2025 median: **$45.83/hr** (top 10%: **$61.87/hr**).
 
 - Browse all 335 open lineworker & utility roles: [tradesjobs.now/roles/lineworker](https://tradesjobs.now/roles/lineworker?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/lineworker](https://tradesjobs.now/pay/lineworker?src=github)

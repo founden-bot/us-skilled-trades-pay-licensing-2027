@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Georgia (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
 
 - All open trades jobs in Georgia: [tradesjobs.now/states/georgia](https://tradesjobs.now/states/georgia?src=github)
 - Compare Georgia pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

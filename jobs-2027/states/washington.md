@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Washington (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/washington?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Washington**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/washington?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Washington**.
 
 - All open trades jobs in Washington: [tradesjobs.now/states/washington](https://tradesjobs.now/states/washington?src=github)
 - Compare Washington pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

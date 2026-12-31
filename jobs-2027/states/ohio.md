@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Ohio (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
 
 - All open trades jobs in Ohio: [tradesjobs.now/states/ohio](https://tradesjobs.now/states/ohio?src=github)
 - Compare Ohio pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

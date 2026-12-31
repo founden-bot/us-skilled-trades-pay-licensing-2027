@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in California (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
 
 - All open trades jobs in California: [tradesjobs.now/states/california](https://tradesjobs.now/states/california?src=github)
 - Compare California pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

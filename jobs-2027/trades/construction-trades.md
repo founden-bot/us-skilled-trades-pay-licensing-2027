@@ -1,6 +1,6 @@
 # Open US Construction Trades Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/construction-trades?src=github). **5,418 open US roles** live on the board right now. US BLS May 2025 median: **$29.12/hr** (top 10%: **$48.03/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/construction-trades?src=github). **5,418 open US roles** live on the board right now. US BLS May 2025 median: **$29.12/hr** (top 10%: **$48.03/hr**).
 
 - Browse all 5,418 open construction trades roles: [tradesjobs.now/roles/construction-trades](https://tradesjobs.now/roles/construction-trades?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/construction-trades](https://tradesjobs.now/pay/construction-trades?src=github)

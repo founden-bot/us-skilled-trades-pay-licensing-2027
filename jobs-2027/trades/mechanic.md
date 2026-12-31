@@ -1,6 +1,6 @@
 # Open US Diesel & Auto Mechanic Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github). **18,940 open US roles** live on the board right now. US BLS May 2025 median: **$29.70/hr** (top 10%: **$42.66/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github). **18,940 open US roles** live on the board right now. US BLS May 2025 median: **$29.70/hr** (top 10%: **$42.66/hr**).
 
 - Browse all 18,940 open diesel & auto mechanic roles: [tradesjobs.now/roles/mechanic](https://tradesjobs.now/roles/mechanic?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/mechanic](https://tradesjobs.now/pay/mechanic?src=github)

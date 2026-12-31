@@ -1,6 +1,6 @@
 # Open US Paid Apprenticeships Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github). **2,587 open US roles** live on the board right now. US BLS May 2025 median: **$20.51/hr** (top 10%: **$28.05/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github). **2,587 open US roles** live on the board right now. US BLS May 2025 median: **$20.51/hr** (top 10%: **$28.05/hr**).
 
 - Browse all 2,587 open paid apprenticeships roles: [tradesjobs.now/roles/apprenticeship](https://tradesjobs.now/roles/apprenticeship?src=github)
 - State pay benchmarks: [tradesjobs.now/apprenticeships/first-year-pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github)

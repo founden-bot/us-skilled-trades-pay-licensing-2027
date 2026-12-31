@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Virginia (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/virginia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Virginia**.
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/virginia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Virginia**.
 
 - All open trades jobs in Virginia: [tradesjobs.now/states/virginia](https://tradesjobs.now/states/virginia?src=github)
 - Compare Virginia pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)

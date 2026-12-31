@@ -1,6 +1,6 @@
 # Open US Industrial Maintenance Jobs (2027)
 
-Updated **2026-12-31 07:30 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github). **11,805 open US roles** live on the board right now. US BLS May 2025 median: **$31.02/hr** (top 10%: **$45.76/hr**).
+Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github). **11,805 open US roles** live on the board right now. US BLS May 2025 median: **$31.02/hr** (top 10%: **$45.76/hr**).
 
 - Browse all 11,805 open industrial maintenance roles: [tradesjobs.now/roles/maintenance](https://tradesjobs.now/roles/maintenance?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/maintenance](https://tradesjobs.now/pay/maintenance?src=github)
