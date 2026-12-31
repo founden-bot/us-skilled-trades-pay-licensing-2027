@@ -1,0 +1,179 @@
+{
+  "updated_at": "2026-12-31 07:30 UTC",
+  "updated_day": "2026-12-31",
+  "source": "https://tradesjobs.now",
+  "board_total_open_roles": 49790,
+  "q1_2027_verified_programs": 306,
+  "trades": [
+    {
+      "slug": "electrician",
+      "name": "Electrician",
+      "open_roles": 4037,
+      "bls_median_hourly": 30.38,
+      "url": "https://tradesjobs.now/roles/electrician?src=github"
+    },
+    {
+      "slug": "hvac",
+      "name": "HVAC Technician",
+      "open_roles": 3178,
+      "bls_median_hourly": 29.33,
+      "url": "https://tradesjobs.now/roles/hvac?src=github"
+    },
+    {
+      "slug": "plumbing",
+      "name": "Plumber & Pipefitter",
+      "open_roles": 1381,
+      "bls_median_hourly": 30.67,
+      "url": "https://tradesjobs.now/roles/plumbing?src=github"
+    },
+    {
+      "slug": "welding",
+      "name": "Welder & Fabricator",
+      "open_roles": 1683,
+      "bls_median_hourly": 25.84,
+      "url": "https://tradesjobs.now/roles/welding?src=github"
+    },
+    {
+      "slug": "mechanic",
+      "name": "Diesel & Auto Mechanic",
+      "open_roles": 18940,
+      "bls_median_hourly": 29.7,
+      "url": "https://tradesjobs.now/roles/mechanic?src=github"
+    },
+    {
+      "slug": "maintenance",
+      "name": "Industrial Maintenance",
+      "open_roles": 11805,
+      "bls_median_hourly": 31.02,
+      "url": "https://tradesjobs.now/roles/maintenance?src=github"
+    },
+    {
+      "slug": "lineworker",
+      "name": "Lineworker & Utility",
+      "open_roles": 335,
+      "bls_median_hourly": 45.83,
+      "url": "https://tradesjobs.now/roles/lineworker?src=github"
+    },
+    {
+      "slug": "construction-trades",
+      "name": "Construction Trades",
+      "open_roles": 5418,
+      "bls_median_hourly": 29.12,
+      "url": "https://tradesjobs.now/roles/construction-trades?src=github"
+    },
+    {
+      "slug": "apprenticeship",
+      "name": "Paid Apprenticeships",
+      "open_roles": 2587,
+      "bls_median_hourly": 20.51,
+      "url": "https://tradesjobs.now/roles/apprenticeship?src=github"
+    }
+  ],
+  "states": [
+    {
+      "code": "TX",
+      "name": "Texas",
+      "slug": "texas",
+      "sample_openings": 30,
+      "q1_programs": 6
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "slug": "california",
+      "sample_openings": 30,
+      "q1_programs": 23
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "slug": "florida",
+      "sample_openings": 30,
+      "q1_programs": 9
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "slug": "ohio",
+      "sample_openings": 30,
+      "q1_programs": 21
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "sample_openings": 30,
+      "q1_programs": 3
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "sample_openings": 30,
+      "q1_programs": 11
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "slug": "georgia",
+      "sample_openings": 30,
+      "q1_programs": 4
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "slug": "illinois",
+      "sample_openings": 30,
+      "q1_programs": 19
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "slug": "new-york",
+      "sample_openings": 30,
+      "q1_programs": 85
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "slug": "virginia",
+      "sample_openings": 30,
+      "q1_programs": 2
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "slug": "washington",
+      "sample_openings": 30,
+      "q1_programs": 6
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "slug": "arizona",
+      "sample_openings": 30,
+      "q1_programs": 4
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "slug": "michigan",
+      "sample_openings": 30,
+      "q1_programs": 14
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "slug": "colorado",
+      "sample_openings": 30,
+      "q1_programs": 3
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "sample_openings": 30,
+      "q1_programs": 7
+    }
+  ]
+}

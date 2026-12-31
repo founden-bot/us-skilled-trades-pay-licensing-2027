@@ -1,5 +1,8 @@
 # 2027 US Skilled Trades Pay & Licensing by State
 
+> **Auto-Updated Live US Skilled Trades Jobs Directory (Twice Daily, 49,000+ Open Roles):** [Browse live tables by trade, state & Q1 2027 apprenticeships](jobs-2027/README.md) · [Live GitHub Pages Directory](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jobs-2027/index.html) · [Q1 2027 Apprenticeship Program Catalog](https://tradesjobs.now/apprenticeships/q1-2027?src=github) · [Free Tue & Fri Job Alerts](https://tradesjobs.now/alerts?src=github)
+
+
 Open guides and tables for **electricians, HVAC technicians, plumbers and pipefitters, welders and lineworkers** in all 50 states and DC: hourly pay (U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), May 2025), projected openings a year, what each state's licensing body requires, and how each apprenticeship works. Edition 2027.1, issued 2026-12-13. Published by [TradesJobs.Now](https://tradesjobs.now/?utm_source=github&utm_medium=open-data&utm_campaign=2027-readme-guide).
 
 > **Interactive 2027 State Trade License, Pay & Job Matcher:** [Match your state, trade, and license stage (Helper, Apprentice, Certified EPA 608 / AWS / ASE, Journeyman, or Master)](https://tradesjobs.now/license-to-job-matcher?utm_source=github&utm_medium=open-data&utm_campaign=jan-2027-licensed-trades) against official state board rules, May 2025 BLS hourly pay percentiles, and live US employer openings · [January 2027 Licensed Trades Hiring Hub (MI, OH, NY, OR, NJ, PA, MO, KS, TX, FL, CA, NC)](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jan-2027-licensed-trades-hiring-matcher.html)

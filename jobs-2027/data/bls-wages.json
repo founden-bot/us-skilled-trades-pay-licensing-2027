@@ -1,0 +1,68 @@
+{
+  "source": "U.S. Bureau of Labor Statistics OEWS (May 2025)",
+  "trades": {
+    "electrician": {
+      "soc": "47-2111",
+      "label": "Electricians",
+      "median_hourly": 30.38,
+      "p90_hourly": 52.17,
+      "employment": 757220
+    },
+    "hvac": {
+      "soc": "49-9021",
+      "label": "HVAC & Refrigeration Technicians",
+      "median_hourly": 29.33,
+      "p90_hourly": 45.78,
+      "employment": 409670
+    },
+    "plumbing": {
+      "soc": "47-2152",
+      "label": "Plumbers, Pipefitters & Steamfitters",
+      "median_hourly": 30.67,
+      "p90_hourly": 52.13,
+      "employment": 465840
+    },
+    "welding": {
+      "soc": "51-4121",
+      "label": "Welders, Cutters, Solderers & Brazers",
+      "median_hourly": 25.84,
+      "p90_hourly": 37.28,
+      "employment": 416210
+    },
+    "maintenance": {
+      "soc": "49-9041",
+      "label": "Industrial Machinery Mechanics & Maintenance",
+      "median_hourly": 31.02,
+      "p90_hourly": 45.76,
+      "employment": 439640
+    },
+    "lineworker": {
+      "soc": "49-9051",
+      "label": "Electrical Power-Line Installers & Repairers",
+      "median_hourly": 45.83,
+      "p90_hourly": 61.87,
+      "employment": 131070
+    },
+    "construction-trades": {
+      "soc": "47-2031",
+      "label": "Carpenters & Building Trades",
+      "median_hourly": 29.12,
+      "p90_hourly": 48.03,
+      "employment": 670090
+    },
+    "mechanic": {
+      "soc": "49-3031",
+      "label": "Bus & Truck Mechanics and Diesel Specialists",
+      "median_hourly": 29.7,
+      "p90_hourly": 42.66,
+      "employment": 289960
+    },
+    "apprenticeship": {
+      "soc": "47-3013",
+      "label": "Trade Helpers & Apprentices",
+      "median_hourly": 20.51,
+      "p90_hourly": 28.05,
+      "employment": 63630
+    }
+  }
+}
