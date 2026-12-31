@@ -14,6 +14,8 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 | [2027 US Lineworker Pay & Licensing by State](TradesJobs.Now-2027-US-Lineworker-Pay-and-Licensing-by-State.pdf) | $40.85 | 3 | [pay](https://tradesjobs.now/pay/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [licensing](https://tradesjobs.now/licenses/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [apprenticeship](https://tradesjobs.now/apprenticeships/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) · [jobs](https://tradesjobs.now/roles/lineworker?utm_source=github&utm_medium=open-data&utm_campaign=2027-lineworker-guide) |
 
 
+- **2027 US Employer-Supplied Tools & Tool Allowance Guide (Experienced Trades)**: [HTML Guide](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/us-trades-employer-supplied-tools-2027.html) · [Live Finder](https://tradesjobs.now/trades-jobs-with-tool-allowance?supplied=1&noOwnSet=1&utm_source=github&utm_medium=readme&utm_campaign=tools_supplied) · [RSS Feed](https://tradesjobs.now/feeds/rss.xml?tools=1&supplied=1&noOwnSet=1)
+
 ## Top-state 2027 guides (all 5 trades + metro wages + licensing + IPEDS schools)
 
 | State guide (PDF) | Employed (BLS) | IPEDS schools | Open jobs | Links |
