@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in New York (2027)
 
-Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
+Updated **2026-12-31 16:29 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
 
 - All open trades jobs in New York: [tradesjobs.now/states/new-york](https://tradesjobs.now/states/new-york?src=github)
 - Compare New York pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Main Shop Service Technician](https://tradesjobs.now/jobs/main-shop-service-technician-8e5f9c9e98eb?src=github) | Lithia & Driveway | Wappingers Falls, NY | $50,000-$150,000/yr | 2026-12-31 |
+| [Automotive Mechanics](https://tradesjobs.now/jobs/automotive-mechanics-d23b870782af?src=github) | Mavis Tire | Brookhaven, NY | $40,000-$80,000/yr | 2026-12-31 |
+| [Automotive Mechanics](https://tradesjobs.now/jobs/automotive-mechanics-d668bfdca004?src=github) | Mavis Tire | Mt Sinai, NY | $40,000-$80,000/yr | 2026-12-31 |
+| [Diesel Fuel Island Attendant Entry Level](https://tradesjobs.now/jobs/diesel-fuel-island-attendant-entry-level-a047a96f86c6?src=github) | Ryder | Farmingdale, NY | $30.23/hr | 2026-12-31 |
+| [Electronics Technician 1](https://tradesjobs.now/jobs/electronics-technician-1-82f34ff31ea2?src=github) | Northrop Grumman | United States-New York-Buffalo | $42,800.00-$71,500.00/yr | 2026-10-20 |
 | [Furnace Operator 1 - Friday - Sunday 7:00am to 7:00pm](https://tradesjobs.now/jobs/furnace-operator-1-friday-sunday-7-00am-to-7-00pm-dabe711d2b82?src=github) | RTX | CLAYVILLE-2395 ~ 2395 Main St ~ MAIN, NY | $21.00/hr | 2026-11-20 |
-| [Plumbing & Systems Manufacturing Technician I](https://tradesjobs.now/jobs/plumbing-systems-manufacturing-technician-i-e829c7251112?src=github) | Terex | US-NY Hamburg | $16.50-$18.50/hr | 2026-12-17 |
 | [Mechanical Journeyperson (Pipefitter) - Rochester](https://tradesjobs.now/jobs/mechanical-journeyperson-pipefitter-rochester-f1b251eb76f8?src=github) | General Motors | Rochester, NY | $38.55-$44.97/hr | 2026-10-16 |
-| [Fire Sprinkler Service Technician](https://tradesjobs.now/jobs/fire-sprinkler-service-technician-a42d12dc7250?src=github) | Johnson Controls | Clifton Park, NY | $25.00-$34.00/hr | 2026-12-30 |
+| [Plumbing Forman/ Project Manager](https://tradesjobs.now/jobs/plumbing-forman-project-manager-15967cb27f2c?src=github) | Order a Plumber Inc. | Islip Terrace, NY | $30-$45/hr | 2026-07-21 |
 | [Master Plumber - Residential Remodeling!](https://tradesjobs.now/jobs/master-plumber-residential-remodeling-936f6c674e03?src=github) | West Shore Home | Ronkonkoma, NY; Holbrook, NY | $55.00-$70.00/hr | 2026-12-29 |
 | [Welder/Fabricator](https://tradesjobs.now/jobs/welder-fabricator-8241f316035d?src=github) | Superior Steel Door & Trim | Jamestown, NY | $25-$35/hr | 2023-06-05 |
-| [Optical Fabrication Technician (MRF & Conventional Polishing - 2nd, 3rd and Weekend Shift)](https://tradesjobs.now/jobs/optical-fabrication-technician-mrf-conventional-polishing-2nd-3rd-and-weekend-141f975e33e3?src=github) | Corning | Fairport, NY | $30.25/hr | 2026-10-21 |
-| [Heavy Equipment Technician 1](https://tradesjobs.now/jobs/heavy-equipment-technician-1-d142c9535d15?src=github) | CRH | Walworth, NY | $32.00-$36.00/hr | 2026-12-26 |
 | [Heavy Construction Equipment Mechanic](https://tradesjobs.now/jobs/heavy-construction-equipment-mechanic-dd7b308bd6e6?src=github) | Sevenson Environmental Services | Syracuse, NY | $22.00-$35.00/hr | 2026-12-29 |
-| [Machine Operator](https://tradesjobs.now/jobs/machine-operator-1bcfc4b5e332?src=github) | Chipton-Ross | Owego, NY | Up to $21.00/hr | 2026-09-04 |
-| [Line Mechanic 1/C 2/C Acceptable](https://tradesjobs.now/jobs/line-mechanic-1-c-2-c-acceptable-6df10d5f116c?src=github) | Avangrid | United States Of America, New York, Geneva | $45.78-$62.68/hr | 2026-12-08 |
+| [Heavy Equipment Technician 1](https://tradesjobs.now/jobs/heavy-equipment-technician-1-d142c9535d15?src=github) | CRH | Walworth, NY | $32.00-$36.00/hr | 2026-12-26 |
+| [Line Mechanic 1/C 2/C Acceptable](https://tradesjobs.now/jobs/line-mechanic-1-c-2-c-acceptable-6df10d5f116c?src=github) | Avangrid | United States Of America, New York, Geneva | $45.78-$62.68/hr | 2026-12-07 |
 | [Experienced Carpenter / Handyman](https://tradesjobs.now/jobs/experienced-carpenter-handyman-97525ff5618e?src=github) | Mr. Handyman | East Northport, NY | $36-$45/hr | 2026-11-03 |
 | [Heavy Equipment Operator-1](https://tradesjobs.now/jobs/heavy-equipment-operator-1-a36ee91009c3?src=github) | GE Vernova | Schenectady, NY | $37.11/hr to $45.64/hr | 2026-12-16 |
 | [New Account Installer](https://tradesjobs.now/jobs/new-account-installer-fd1feddd3789?src=github) | Cintas | Yonkers, NY | $23.49-$29.59/hr | 2026-12-30 |
 | [Construction Superintendent Trainee](https://tradesjobs.now/jobs/construction-superintendent-trainee-0534d8bc4205?src=github) | CRH | Albany, NY | $65,000-$75,000/yr | 2026-12-26 |
 | [Maintenance & Fire Safety Supervisor - Swing Shift - NYC](https://tradesjobs.now/jobs/maintenance-fire-safety-supervisor-swing-shift-nyc-916bccee4fea?src=github) | Compass Group | New York, NY | $73,000-$80,000/yr | 2026-12-30 |
-| [Operating Engineer](https://tradesjobs.now/jobs/operating-engineer-fbb9064dc56c?src=github) | Cushman & Wakefield | New York, NY | $35.08-$41.27/hr | 2026-12-29 |
 | [Master Electrician (My Efficient Home)](https://tradesjobs.now/jobs/master-electrician-my-efficient-home-0354d54637b5?src=github) | JJM Marketing LLC | New York, NY | ~$30-$55/hr typical at JJM Marketing LLC (Electrician jobs) | 2026-12-29 |
+| [Operating Engineer](https://tradesjobs.now/jobs/operating-engineer-fbb9064dc56c?src=github) | Cushman & Wakefield | New York, NY | $35.08-$41.27/hr | 2026-12-28 |
 | [Automotive Fleet Supervisor](https://tradesjobs.now/jobs/automotive-fleet-supervisor-a12b63e34625?src=github) | UPS | New York, Ny | $77,712.00/yr to $145,068.00/yr | 2026-12-28 |
 | [Field Service Technician - Rochester, New York](https://tradesjobs.now/jobs/field-service-technician-rochester-new-york-4cd5535db38e?src=github) | Vertiv | Rochester, NY | $58,915-$73,669/yr | 2026-12-28 |
-| [Automotive Service Technician, Experienced](https://tradesjobs.now/jobs/automotive-service-technician-experienced-87f2c1e1b79e?src=github) | Manhattan Motorcars Group | New York, NY | $75,000-$160,000/yr | 2026-12-23 |
 | [Maintenance Mechanic](https://tradesjobs.now/jobs/maintenance-mechanic-f9324a6188c9?src=github) | Westhab, Inc. | New York, NY | $18-$21/hr | 2026-12-23 |
-| [Master Plumber - W2, Benefits](https://tradesjobs.now/jobs/master-plumber-w2-benefits-0d9fe725eac9?src=github) | West Shore Home | New York | $50.00-$60.00/hr | 2026-12-22 |
+| [Automotive Service Technician, Experienced](https://tradesjobs.now/jobs/automotive-service-technician-experienced-87f2c1e1b79e?src=github) | Manhattan Motorcars Group | New York, NY | $75,000-$160,000/yr | 2026-12-23 |
 | [Journeyman Plumber - Residential Remodeling](https://tradesjobs.now/jobs/journeyman-plumber-residential-remodeling-6282bb708b7e?src=github) | West Shore Home | New York | $35.00-$55.00/hr | 2026-12-22 |
+| [Master Plumber - W2, Benefits](https://tradesjobs.now/jobs/master-plumber-w2-benefits-0d9fe725eac9?src=github) | West Shore Home | New York | $50.00-$60.00/hr | 2026-12-22 |
 
 ## Active Q1 2027 Apprenticeship Programs in New York (85)
 

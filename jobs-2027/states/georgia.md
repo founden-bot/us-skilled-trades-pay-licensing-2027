@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Georgia (2027)
 
-Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
+Updated **2026-12-31 16:29 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
 
 - All open trades jobs in Georgia: [tradesjobs.now/states/georgia](https://tradesjobs.now/states/georgia?src=github)
 - Compare Georgia pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,13 +11,12 @@ Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Machinist 3 ( Second Shift)](https://tradesjobs.now/jobs/machinist-3-second-shift-ff827bf4372a?src=github) | Xylem | Commerce, GA | $28/hr to $35/hr | 2026-12-31 |
 | [Engineering Operations Technician, DCEO, ATL78 DCEO](https://tradesjobs.now/jobs/engineering-operations-technician-dceo-atl78-dceo-4ac5469e4c78?src=github) | Amazon | Lithia Springs, GA | $57.50/hr | 2026-12-16 |
-| [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-8e40dd04365e?src=github) | Cargill | Newnan, GA | $26.50-$33.00/hr | 2026-12-14 |
 | [Parts Helper](https://tradesjobs.now/jobs/parts-helper-ba38f18e5de7?src=github) | Woody Folsom Ford, Inc | Baxley, GA | ~$18-$30/hr typical at Woody Folsom Ford, Inc (Apprenticeship jobs) | 2026-09-01 |
+| [Automotive Paint Tech Helper - Lithia Springs GA](https://tradesjobs.now/jobs/automotive-paint-tech-helper-lithia-springs-ga-357004dc9be1?src=github) | Music City Recon | Lithia Springs, GA | $800-$1,200/wk | 2026-07-09 |
 | [Automotive Technician / Mechanic / Up to $55+/Hr & Air Conditioned Shop / Fayetteville](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-55-hr-air-conditioned-shop-fayetteville-f2689ff94497?src=github) | Christian Brothers Automotive | Fayetteville, Georgia, United States | up to $55+/hr | 2026-12-30 |
-| [Mechatronics & Robotics Technician](https://tradesjobs.now/jobs/mechatronics-robotics-technician-dfa36f74b4ee?src=github) | Cushman & Wakefield | Client Site - USA - IN - Merrillville - Georgia Street & 100th | $26.32-$30.96/hr | 2026-12-29 |
 | [Automotive Technician / Mechanic / Up to $50/hr* & Weekends Off / Jones Bridge](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-50-hr-weekends-off-jones-bridge-5c3b06f757f7?src=github) | Christian Brothers Automotive | Alpharetta, Georgia, United States | up to $50/hr | 2026-12-29 |
+| [Mechatronics & Robotics Technician](https://tradesjobs.now/jobs/mechatronics-robotics-technician-dfa36f74b4ee?src=github) | Cushman & Wakefield | Client Site - USA - IN - Merrillville - Georgia Street & 100th | $26.32-$30.96/hr | 2026-12-28 |
 | [Automotive Technician / Mechanic / Up to $60/Hr & Weekends Off / Newnan](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-60-hr-weekends-off-newnan-0ddbffc7dfd1?src=github) | Christian Brothers Automotive | Newnan, Georgia, United States | up to $60/hr | 2026-12-17 |
 | [Equipment Service Technician - Transmission Manufacturing Plant Georgia](https://tradesjobs.now/jobs/equipment-service-technician-transmission-manufacturing-plant-georgia-926ebe4c1505?src=github) | Honda | Tallapoosa, GA | $77,230.40-$88,254.40/yr | 2026-12-10 |
 | [Auto Maintenance Technician II $4000 New Hire Bonus (Manheim Georgia)](https://tradesjobs.now/jobs/auto-maintenance-technician-ii-4000-new-hire-bonus-manheim-georgia-abb02002247a?src=github) | Cox Enterprises | Atlanta, GA | $22.02-$33.08/hr | 2026-12-01 |
@@ -33,9 +32,10 @@ Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Roswell, Georgia Mechanic 1st Class](https://tradesjobs.now/jobs/roswell-georgia-mechanic-1st-class-182b69fc60b5?src=github) | UPS | Roswell, Ga | $40.11/hr | 2026-10-07 |
 | [Automotive Technician](https://tradesjobs.now/jobs/automotive-technician-e7654a76f3ea?src=github) | Bridgestone Americas | 029459 Mall of Georgia | $20.00-$31.25/hr | 2026-10-06 |
 | [Traveling CNC Maintenance Technician](https://tradesjobs.now/jobs/traveling-cnc-maintenance-technician-2718bc803a29?src=github) | Advanced Technology Services | United States- Atlanta, Georgia | $46.04-$58.91/hr | 2026-09-24 |
+| [Mobile Field Service Technician - South Georgia - $2500 Sign-On Bonus](https://tradesjobs.now/jobs/mobile-field-service-technician-south-georgia-2500-sign-on-bonus-5d50603127af?src=github) | Terex | US-GA Home | $26-$35/hr | 2026-07-20 |
 | [Crane Operator - Savannah, GA](https://tradesjobs.now/jobs/crane-operator-savannah-ga-90bd4f5d7afe?src=github) | The Heico Companies | Georgia | See posting | 2026-12-26 |
 | [Certified Welder - Savannah, GA](https://tradesjobs.now/jobs/certified-welder-savannah-ga-91960d0621d3?src=github) | The Heico Companies | Georgia | See posting | 2026-12-26 |
-| [Data Center Commissioning Electrician - Georgia](https://tradesjobs.now/jobs/data-center-commissioning-electrician-georgia-dbf909436a53?src=github) | Faith Technologies | Atlanta, GA; Covington, GA | See posting | 2026-12-22 |
+| [Data Center Commissioning Electrician - Georgia](https://tradesjobs.now/jobs/data-center-commissioning-electrician-georgia-dbf909436a53?src=github) | Faith Technologies | Atlanta, GA; Covington, GA | See posting | 2026-12-21 |
 
 ## Active Q1 2027 Apprenticeship Programs in Georgia (4)
 

@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in California (2027)
 
-Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
+Updated **2026-12-31 16:29 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
 
 - All open trades jobs in California: [tradesjobs.now/states/california](https://tradesjobs.now/states/california?src=github)
 - Compare California pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2026-12-31 07:31 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Maintenance Supervisor - Meridian Place](https://tradesjobs.now/jobs/maintenance-supervisor-meridian-place-e051eeb65daa?src=github) | MG Properties | Northridge, CA | $31-$34/hr | 2026-12-31 |
 | [Maintenance Mechanic Technician](https://tradesjobs.now/jobs/maintenance-mechanic-technician-fc9817dcf228?src=github) | Filmax Tech Inc | Jurupa Valley, CA | $100,000/yr | 2026-12-31 |
+| [Maintenance Supervisor - Meridian Place](https://tradesjobs.now/jobs/maintenance-supervisor-meridian-place-e051eeb65daa?src=github) | MG Properties | Northridge, CA | $31-$34/hr | 2026-12-31 |
 | [Instrumentation & Controls Tech](https://tradesjobs.now/jobs/instrumentation-controls-tech-96efd9bc72fb?src=github) | DTE Energy | Woodland, CA | $42.63-$54.09/hr | 2026-12-20 |
-| [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-e184b609f7c6?src=github) | Owens Corning | Compton, CA | $58.44/hr | 2026-12-20 |
 | [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-698ba0cd9b46?src=github) | GE Aerospace | Victorville, CA | $112,026.72-$131,137.76/yr | 2026-12-01 |
-| [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-ad5ad077e0f2?src=github) | Marathon Petroleum | Carson, CA; Wilmington, CA | $52.49-$58.60/hr | 2026-12-11 |
-| [Lead, Automation & Controls Technician, NA](https://tradesjobs.now/jobs/lead-automation-controls-technician-na-91c44c4f67ba?src=github) | Vantage Data Centers | Santa Clara, CA | $130,000-$140,000/yr | 2026-12-30 |
-| [Solar Field Service Technician 2 (Lost Hills, CA)](https://tradesjobs.now/jobs/solar-field-service-technician-2-lost-hills-ca-a8d8df37f506?src=github) | SOLV Energy | Lost Hills, CA; Bakersfield, CA | $27.18-$33.97/hr | 2026-12-30 |
-| [Commercial HVAC Journeyman](https://tradesjobs.now/jobs/commercial-hvac-journeyman-5d51cd684e1a?src=github) | EMCOR Group | Fresno, CA | $43.97-$48.85/hr | 2026-12-16 |
+| [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-e184b609f7c6?src=github) | Owens Corning | Compton, CA | $58.44/hr | 2026-12-20 |
+| [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-ad5ad077e0f2?src=github) | Marathon Petroleum | Carson, CA; Wilmington, CA | $52.49-$58.60/hr | 2026-12-10 |
+| [Electronics Technician](https://tradesjobs.now/jobs/electronics-technician-4ea8a91b6816?src=github) | Chipton-Ross | Ventura, CA | Up to $43.00/hr | 2026-12-30 |
 | [Furnace Operator - First Shift (8:00am - 4:30pm)](https://tradesjobs.now/jobs/furnace-operator-first-shift-8-00am-4-30pm-bfbabf2ce139?src=github) | Cardinal Glass Industries | Dixon, CA | $19.25-$22/hr | 2026-07-28 |
 | [Commercial HVAC/R & Mechanical Systems Technician, Maritime](https://tradesjobs.now/jobs/commercial-hvac-r-mechanical-systems-technician-maritime-ba49c50e41dc?src=github) | Anduril Industries | Santa Ana, California, United States | $53.85-$71.64/hr | 2026-06-25 |
-| [Trailer Technician](https://tradesjobs.now/jobs/trailer-technician-962a88e306ac?src=github) | J.B. Hunt | Stockton, CA | $23.55-$35.30/hr | 2026-12-31 |
-| [HVAC Technician](https://tradesjobs.now/jobs/hvac-technician-550ff9950592?src=github) | JLL | San Diego, CA | $75,000.00/yr | 2026-12-31 |
+| [Trailer Technician](https://tradesjobs.now/jobs/trailer-technician-962a88e306ac?src=github) | J.B. Hunt | Stockton, CA | $23.55-$35.30/hr | 2026-12-30 |
 | [Pipe Fitter/Welder](https://tradesjobs.now/jobs/pipe-fitter-welder-bc28c4bb642d?src=github) | Anduril Industries | Santa Ana, California, United States | $68,000-$90,000/yr | 2026-06-23 |
 | [Plumbing Service Technician](https://tradesjobs.now/jobs/plumbing-service-technician-ed852f147cec?src=github) | ASI Heating, Air & Plumbing | San Diego, CA | $90,000-$100,000/yr | 2026-12-30 |
 | [Sewer and Drain Technician](https://tradesjobs.now/jobs/sewer-and-drain-technician-98cb0119e914?src=github) | Allbritten Heating, Air Conditioning, Plumbing, and Electrical | Fresno, CA | $18-$32/hr | 2026-12-30 |
 | [Welder](https://tradesjobs.now/jobs/welder-6f002b2e1b88?src=github) | Anduril Industries | Santa Ana, California, United States | $68,000-$90,000/yr | 2026-06-30 |
-| [Heavy Equipment Mechanic](https://tradesjobs.now/jobs/heavy-equipment-mechanic-eaaa70eba097?src=github) | CalPortland | Fillmore, CA | $30.00-$45.00/hr | 2026-12-26 |
+| [Optical Fabrication Technician I - 1st Shift (Onsite)](https://tradesjobs.now/jobs/optical-fabrication-technician-i-1st-shift-onsite-22f710836967?src=github) | RTX | CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER, CA | $42,000-$68,869/yr | 2026-12-01 |
+| [Optics Fabricator 5](https://tradesjobs.now/jobs/optics-fabricator-5-60f2a3789e15?src=github) | MKS Instruments | Irvine, CA | $26.51-$44.18/hr | 2026-10-22 |
+| [Heavy Equipment Rental Shop Mechanic](https://tradesjobs.now/jobs/heavy-equipment-rental-shop-mechanic-2e5af8aef788?src=github) | Papé | Fremont, CA | $38-$48/hr | 2026-11-04 |
+| [Automotive Technician - Mercedes Benz](https://tradesjobs.now/jobs/automotive-technician-mercedes-benz-c658e9996259?src=github) | Murgado Automotive Group | Laguna Niguel, CA | $72,960-$96000/yr | 2025-01-24 |
+| [Field Service Repair Technician](https://tradesjobs.now/jobs/field-service-repair-technician-443430ceceb8?src=github) | STERIS | Fresno, CA | $24.00-$26.00/hr | 2026-12-16 |
 | [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-84630b7e3252?src=github) | Cushman & Wakefield | Client Site - USA - CA - Glendale - 611 N Brand Blvd | $27.54-$32.40/hr | 2026-10-22 |
-| [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-a26378177b40?src=github) | PPG | Mojave, CA | $30.00/hr | 2026-12-17 |
-| [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-3ac95699d549?src=github) | JLL | Costa Mesa, CA | $33.65-$38.45/hr | 2026-12-16 |
 | [Journey Lineworker Line of Progression](https://tradesjobs.now/jobs/journey-lineworker-line-of-progression-82262f208f7a?src=github) | PG&E | Hayward, CA | $73.78/hr | 2026-12-20 |
+| [Fiber Optic Splicer 2 (Remote - Travel Required)](https://tradesjobs.now/jobs/fiber-optic-splicer-2-remote-travel-required-bbd4d9e2f166?src=github) | SOLV Energy | Remote, CA; Remote +48 more | $28.32-$35.40/hr | 2026-12-22 |
 | [End of Line Technician](https://tradesjobs.now/jobs/end-of-line-technician-f94ae367e527?src=github) | Mainspring Energy | Menlo Park, CA | $28-$37/hr | 2026-11-04 |
 | [Substation Power Line Technician - Remote](https://tradesjobs.now/jobs/substation-power-line-technician-remote-4614f59b63c2?src=github) | Hubbell | Remote (Foothill Ranch, CA) | $105,000-$125,000/yr | 2026-12-20 |
-| [Fiber Optic Splicer 2 (Remote - Travel Required)](https://tradesjobs.now/jobs/fiber-optic-splicer-2-remote-travel-required-bbd4d9e2f166?src=github) | SOLV Energy | Remote, CA; Remote +48 more | $28.32-$35.40/hr | 2026-12-23 |
+| [Heavy Equipment Operator](https://tradesjobs.now/jobs/heavy-equipment-operator-a539a0ca7214?src=github) | Republic Services | El Mirage, CA | $19.95-$27.45/hr | 2026-12-21 |
 
 ## Active Q1 2027 Apprenticeship Programs in California (23)
 
