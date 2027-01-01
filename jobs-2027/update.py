@@ -138,6 +138,68 @@ def load_json_safe(path: Path) -> dict:
         return {}
 
 
+NEW_GRADUATES_PAGE = "/trades-jobs-for-new-graduates"
+WELCOMES = {
+    "says_so": "says it takes people new to the work",
+    "instead": "taken in place of experience",
+    "only_this": "asked for, with no experience beside it",
+    "plus": "a plus, and no experience asked for",
+}
+
+
+def campaign(url: str) -> str:
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}utm_source=github&utm_medium=open-data&utm_campaign=new-graduates"
+
+
+def write_new_graduates(updated_iso: str) -> int:
+    """Write new-graduates.md: the openings whose posting says it takes someone who has just qualified, each with the employer's sentence.
+
+    Returns how many there are; 0 when they could not be read, and then the last page written stays as it is.
+    """
+    req = urllib.request.Request(
+        f"{BASE_URL}/feeds/new-graduates.json",
+        headers={"User-Agent": "US-Skilled-Trades-Jobs-2027-Updater/1.0 (+https://github.com/founden-bot/us-skilled-trades-pay-licensing-2027)", "Accept": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=40) as resp:
+            feed = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        print(f"The openings for new graduates could not be read: {exc}")
+        return 0
+    openings = feed.get("openings") or []
+    kinds = feed.get("qualifications") or []
+    if not openings or not kinds:
+        return 0
+    page = campaign(f"{BASE_URL}{NEW_GRADUATES_PAGE}")
+    lines = [
+        "# US Trades Jobs for New Graduates and Newly Licensed Workers",
+        "",
+        f"{len(openings)} openings whose own posting takes someone who has just finished a trade program or passed a license test. Each one shows the sentence that says so. Every posting was read whole, and it leaves this list when its text changes or it closes.",
+        "",
+        f"Put in your ZIP code to see the nearest first: [tradesjobs.now{NEW_GRADUATES_PAGE}]({page})",
+        "",
+        "These are openings anyone can apply to through the linked page, not every trades job in the country. TradesJobs.Now is paid by some employers when someone applies.",
+        "",
+        f"**Last refreshed:** `{updated_iso}`",
+        "",
+        "| You have | Openings today |",
+        "| --- | ---: |",
+    ]
+    lines.extend(f"| [{esc(k['name'])}]({campaign(k['page'])}) | {k['openings']} |" for k in kinds)
+    for k in kinds:
+        rows = [(o, t) for o in openings for t in o.get("takes", []) if t.get("got") == k["got"]]
+        lines.extend(["", f"## {esc(k['name'])}", ""])
+        for o, t in rows[:40]:
+            pay = f", {esc(o['pay'])}" if o.get("pay") else ""
+            lines.append(f"- **[{esc(o['title'])}]({campaign(o['url'])})**, {esc(o['employer'])}, {esc(o.get('location') or 'US')}{pay}. {WELCOMES.get(t['how'], '').capitalize()}: \"{esc(t['sentence'])}\"")
+        if len(rows) > 40:
+            lines.append(f"- [All {len(rows)}]({campaign(k['page'])})")
+    lines.extend(["", "[Back to all US skilled trades](README.md)", ""])
+    (ROOT / "new-graduates.md").write_text("\n".join(lines), encoding="utf-8")
+    return len(openings)
+
+
 def main() -> int:
     now = datetime.now(timezone.utc)
     updated_day = now.strftime("%Y-%m-%d")
@@ -334,6 +396,7 @@ def main() -> int:
 
     # 6. Write root README.md
     newest_paid = dedupe_roles(all_pool, limit=20)
+    new_graduates = write_new_graduates(updated_iso)
     readme = [
         "# US Skilled Trades Jobs 2027 (Live Auto-Updating Directory)",
         "",
@@ -345,6 +408,7 @@ def main() -> int:
         "",
         f"- **Live Job Board ({board_total:,} open roles):** [tradesjobs.now]({with_src('/')})",
         f"- **Q1 2027 Apprenticeship Program Catalog ({len(q1_programs)} verified programs):** [q1-2027-apprenticeships.md](q1-2027-apprenticeships.md) · [Interactive Catalog]({with_src('/apprenticeships/q1-2027')})",
+        *([f"- **Jobs for New Graduates and Newly Licensed Workers ({new_graduates} openings, each with the employer's own sentence):** [new-graduates.md](new-graduates.md) · [Nearest to your ZIP code]({campaign(BASE_URL + NEW_GRADUATES_PAGE)})"] if new_graduates else []),
         f"- **Employer-Paid Apprenticeships (Career Changers):** [tradesjobs.now/paid-apprenticeships]({with_src('/paid-apprenticeships')})",
         f"- **50-State Pay, Union Scale & Licensing Comparator:** [tradesjobs.now/compare/states]({with_src('/compare/states')})",
         f"- **Free Trade Exam Practice Tests & Timed Mocks:** [tradesjobs.now/practice-tests]({with_src('/practice-tests')})",
@@ -463,6 +527,9 @@ def main() -> int:
         f"<td class='num'>{h(esc(r.get('pay') or 'See posting'))}</td></tr>"
         for r in newest_paid[:15]
     )
+    new_graduates_html = (
+        f"<a class='btn-outline' href='{h(campaign(BASE_URL + NEW_GRADUATES_PAGE))}'>Jobs for New Graduates ({new_graduates})</a>" if new_graduates else ""
+    )
     index_html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -499,6 +566,7 @@ def main() -> int:
     <div class="cta-row">
       <a class="btn" href="{h(with_src('/'))}">Browse all {board_total:,} live jobs</a>
       <a class="btn-outline" href="{h(with_src('/apprenticeships/q1-2027'))}">Q1 2027 Apprenticeships ({len(q1_programs)})</a>
+      {new_graduates_html}
       <a class="btn-outline" href="{h(with_src('/alerts'))}">Free Tue &amp; Fri Job Alerts</a>
       <a class="btn-outline" href="{h(with_src('/compare/states'))}">Compare 50 States</a>
       <a class="btn-outline" href="{h(with_src('/apps'))}">Offline iOS Exam Apps</a>
