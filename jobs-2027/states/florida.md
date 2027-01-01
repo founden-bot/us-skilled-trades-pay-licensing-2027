@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Florida (2027)
 
-Updated **2026-12-31 16:29 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/florida?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Florida**.
+Updated **2027-01-01 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/florida?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Florida**.
 
 - All open trades jobs in Florida: [tradesjobs.now/states/florida](https://tradesjobs.now/states/florida?src=github)
 - Compare Florida pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2026-12-31 16:29 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Maintenance Tech II - Night Shift](https://tradesjobs.now/jobs/maintenance-tech-ii-night-shift-246734a3264f?src=github) | MITER Brands | Fort Myers, FL | $25-$37/hr | 2026-12-31 |
+| [General Maintenance Engineer](https://tradesjobs.now/jobs/general-maintenance-engineer-1c6fedb0fc65?src=github) | Hilton Sandestin Beach | Miramar Beach, FL | ~$18-$35/hr typical at Hilton Sandestin Beach (Maintenance jobs) | 2026-12-31 |
+| [Cranes, Doors, & Platforms Electrician](https://tradesjobs.now/jobs/cranes-doors-platforms-electrician-cc0a757ee15a?src=github) | Amentum | Kennedy Space Center, FL | ~$35-$55/hr typical at Amentum (Electrician jobs) | 2026-12-15 |
 | [Commercial Electrical Foreman - Direct Hire](https://tradesjobs.now/jobs/commercial-electrical-foreman-direct-hire-5f5048e284d1?src=github) | CCS Construction Staffing | Fort Myers, FL | $72,000/yr | 2026-08-14 |
-| [Electrical and Controls Tech](https://tradesjobs.now/jobs/electrical-and-controls-tech-da93e45eabea?src=github) | MITER Brands | Nokomis, FL | $32-$38/hr | 2026-09-10 |
 | [Junior Technician at Boateka Clearwater](https://tradesjobs.now/jobs/junior-technician-at-boateka-clearwater-6708dcdbea44?src=github) | Brunswick | Clearwater, FL | $15-$19/hr | 2026-12-09 |
-| [Electrical Worker Supervisor](https://tradesjobs.now/jobs/electrical-worker-supervisor-7589e9881233?src=github) | Bureau of Prisons/Federal Prison System | Miami, FL | $43.29-$50.50/hr | 2026-12-30 |
+| [Fac Oper. Svcs Hiring Event- Area Mech HVAC Refrigeration Tech-1/19/27](https://tradesjobs.now/jobs/fac-oper-svcs-hiring-event-area-mech-hvac-refrigeration-tech-1-19-27-0dc40e1b5ecb?src=github) | Disney | Lake Buena Vista, FL; Orlando, FL | $29.59/hr | 2026-12-20 |
 | [Senior Plumbing Service Technician](https://tradesjobs.now/jobs/senior-plumbing-service-technician-9983b7a13026?src=github) | Mr. Rooter Plumbing | Fort Myers, FL | $30-$40/hr | 2026-03-10 |
 | [Fire Sprinkler Install/Retrofit Foreman](https://tradesjobs.now/jobs/fire-sprinkler-install-retrofit-foreman-7b38e7b7214f?src=github) | Pye-Barker Fire & Safety | Tampa, FL | $28-$31/hr | 2026-12-02 |
 | [Fabricator - 1st shift ($20.45+ per hr)](https://tradesjobs.now/jobs/fabricator-1st-shift-20-45-per-hr-9c18b7a0117d?src=github) | Oshkosh | Bradenton, FL | $20.45+/hr | 2026-11-24 |
+| [Brazer - 1st Shift M -F 6AM - 2:30 PM](https://tradesjobs.now/jobs/brazer-1st-shift-m-f-6am-2-30-pm-b4af4403adf3?src=github) | Johnson Controls | Largo, FL | $19.18/hr | 2026-08-19 |
 | [Automotive Service Technician](https://tradesjobs.now/jobs/automotive-service-technician-2ce5802e042d?src=github) | Mercedes-Benz of North Palm Beach | North Palm Beach, FL | $55,000-$150,000/yr | 2026-09-29 |
-| [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-59cf6635558d?src=github) | Pyramid Global Hospitality | Sarasota, FL | $18.00-$18.50/hr | 2026-12-16 |
+| [NOW HIRING Heavy Equipment/Yellow Iron Mechanic ASAP! (JED Landfill St Cloud)](https://tradesjobs.now/jobs/now-hiring-heavy-equipment-yellow-iron-mechanic-asap-jed-landfill-st-cloud-0628bf9455e2?src=github) | Waste Connections | St Cloud, FL | $42.00/hr | 2026-08-20 |
+| [MOBILE SERVICE TECHNICIAN](https://tradesjobs.now/jobs/mobile-service-technician-2af986c14b42?src=github) | Starling Ford - Titusville | Titusville, FL | $55,000-$90,000/yr | 2026-12-31 |
+| [Resort Maintenance Technician](https://tradesjobs.now/jobs/resort-maintenance-technician-9954442e7a79?src=github) | Sun Communities | Sarasota, FL | $17/hr | 2026-12-23 |
 | [Lineman](https://tradesjobs.now/jobs/lineman-bfbff9239c61?src=github) | Amentum | Kennedy Space Center, FL | $42.68/hr | 2026-12-07 |
+| [Crane Operator](https://tradesjobs.now/jobs/crane-operator-4e2a2310aa34?src=github) | TEL Staffing & HR | Panama City, FL | $40/hr | 2026-09-29 |
 | [Heavy Equipment Operator](https://tradesjobs.now/jobs/heavy-equipment-operator-e9617e31db46?src=github) | Nucor | Orlando, FL | average $77,000+/yr | 2026-12-20 |
-| [Commercial Construction Laborers](https://tradesjobs.now/jobs/commercial-construction-laborers-20a2314a5412?src=github) | CCS Construction Staffing | Gainesville, FL | ~$20-$40/hr typical at CCS Construction Staffing (Construction jobs) | 2026-12-30 |
-| [Construction Laborers](https://tradesjobs.now/jobs/construction-laborers-1fe8ef8852ec?src=github) | CCS Construction Staffing | Riviera Beach, FL | $14-$20/hr | 2026-12-30 |
-| [Construction Laborers](https://tradesjobs.now/jobs/construction-laborers-2f736fc8a17d?src=github) | CCS Construction Staffing | Winter Springs, FL | $14-$20/hr | 2026-12-30 |
-| [Construction Laborers](https://tradesjobs.now/jobs/construction-laborers-72cb274f8e95?src=github) | CCS Construction Staffing | Gainesville, FL | $14-$20/hr | 2026-12-30 |
 | [Wastewater Treatment Plant Operator Trainee/C/B/A](https://tradesjobs.now/jobs/wastewater-treatment-plant-operator-trainee-c-b-a-6d9c5a8f9a5b?src=github) | City of Panama City Beach | Pcb, FL | $20.56-$33.10/hr | 2026-09-17 |
-| [Installer / Lead / Apprentice - Ft. Myers FL](https://tradesjobs.now/jobs/installer-lead-apprentice-ft-myers-fl-6aeafd921560?src=github) | Closet Factory - Jacksonville, FL | Fort Myers, FL | $18-$30/hr | 2026-11-11 |
 | [Automotive Top Performers Wanted](https://tradesjobs.now/jobs/automotive-top-performers-wanted-fbbd85b23232?src=github) | Murgado Automotive Group | Miami, FL +24 more | $12.41-$200/hr | 2025-10-06 |
 | [Service Technician](https://tradesjobs.now/jobs/service-technician-bd55ee41e7bc?src=github) | Audi Melbourne | West Melbourne, FL | $80-$150/hr | 2026-09-11 |
 | [Systems Integration](https://tradesjobs.now/jobs/systems-integration-0f85675e228b?src=github) | Chipton-Ross | Orlando, FL | Up to $110.00/hr | 2026-12-07 |
 | [Embedded S/W Engineer](https://tradesjobs.now/jobs/embedded-s-w-engineer-0a625dc68970?src=github) | Chipton-Ross | Orlando, FL | Up to $102.88/hr | 2026-11-23 |
 | [Lube and Tire Technician - FT](https://tradesjobs.now/jobs/lube-and-tire-technician-ft-555e6b45cfa9?src=github) | Avis Budget Group | Southwest Florida International Airport | ~$25-$30/hr typical at Avis Budget Group (Mechanic jobs) | 2026-12-30 |
-| [Automotive Technician / Mechanic / Weekends Off / Valrico](https://tradesjobs.now/jobs/automotive-technician-mechanic-weekends-off-valrico-81697bd85379?src=github) | Christian Brothers Automotive | Brandon, Florida, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
-| [Master Automotive Technician / Mechanic / Weekends Off / Valrico](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-weekends-off-valrico-a0b9c6f34bf4?src=github) | Christian Brothers Automotive | Brandon, Florida, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
+| [Automotive Technician / Mechanic / Weekends Off / Valrico](https://tradesjobs.now/jobs/automotive-technician-mechanic-weekends-off-valrico-81697bd85379?src=github) | Christian Brothers Automotive | Brandon, Florida, United States | ~$35-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
+| [Automotive Master Technician / Mechanic / Up to $50/Hr. & Weekends Off / Air Conditioned Shop/ Bradenton](https://tradesjobs.now/jobs/automotive-master-technician-mechanic-up-to-50-hr-weekends-off-air-conditioned-2cc576e241d1?src=github) | Christian Brothers Automotive | Bradenton, Florida, United States | up to $50/hr | 2026-12-29 |
+| [Master Automotive Technician / Mechanic / Weekends Off / Valrico](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-weekends-off-valrico-a0b9c6f34bf4?src=github) | Christian Brothers Automotive | Brandon, Florida, United States | ~$35-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
 
 ## Active Q1 2027 Apprenticeship Programs in Florida (9)
 
