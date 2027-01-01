@@ -1,13 +1,14 @@
 # US Skilled Trades Jobs 2027 (Live Auto-Updating Directory)
 
-Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=github), tracking **48,160 open US skilled-trades jobs** read directly from employers' career pages across all 50 states.
+Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=github), tracking **49,548 open US skilled-trades jobs** read directly from employers' career pages across all 50 states.
 
-**Last refreshed:** `2027-01-01 00:55 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
+**Last refreshed:** `2027-01-01 16:46 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
 
 ## Quick Links for Workers & AI Assistants
 
-- **Live Job Board (48,160 open roles):** [tradesjobs.now](https://tradesjobs.now/?src=github)
+- **Live Job Board (49,548 open roles):** [tradesjobs.now](https://tradesjobs.now/?src=github)
 - **Q1 2027 Apprenticeship Program Catalog (306 verified programs):** [q1-2027-apprenticeships.md](q1-2027-apprenticeships.md) · [Interactive Catalog](https://tradesjobs.now/apprenticeships/q1-2027?src=github)
+- **Jobs for New Graduates and Newly Licensed Workers (121 openings, each with the employer's own sentence):** [new-graduates.md](new-graduates.md) · [Nearest to your ZIP code](https://tradesjobs.now/trades-jobs-for-new-graduates?utm_source=github&utm_medium=open-data&utm_campaign=new-graduates)
 - **Employer-Paid Apprenticeships (Career Changers):** [tradesjobs.now/paid-apprenticeships](https://tradesjobs.now/paid-apprenticeships?src=github)
 - **50-State Pay, Union Scale & Licensing Comparator:** [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
 - **Free Trade Exam Practice Tests & Timed Mocks:** [tradesjobs.now/practice-tests](https://tradesjobs.now/practice-tests?src=github)
@@ -18,15 +19,15 @@ Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=githu
 
 | Trade | Open US Jobs | BLS May 2025 Median | GitHub List | Live Board & Guides |
 | --- | ---: | ---: | --- | --- |
-| **Electrician** | 3,840 | $30.38/hr | [trades/electrician.md](trades/electrician.md) | [Jobs](https://tradesjobs.now/roles/electrician?src=github) · [Pay](https://tradesjobs.now/pay/electrician?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-electrician?src=github) |
-| **HVAC Technician** | 2,841 | $29.33/hr | [trades/hvac.md](trades/hvac.md) | [Jobs](https://tradesjobs.now/roles/hvac?src=github) · [Pay](https://tradesjobs.now/pay/hvac?src=github) · [Practice](https://tradesjobs.now/practice-tests/epa-608-universal?src=github) |
-| **Plumber & Pipefitter** | 1,240 | $30.67/hr | [trades/plumbing.md](trades/plumbing.md) | [Jobs](https://tradesjobs.now/roles/plumbing?src=github) · [Pay](https://tradesjobs.now/pay/plumbing?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-plumber?src=github) |
-| **Welder & Fabricator** | 1,617 | $25.84/hr | [trades/welding.md](trades/welding.md) | [Jobs](https://tradesjobs.now/roles/welding?src=github) · [Pay](https://tradesjobs.now/pay/welding?src=github) · [Practice](https://tradesjobs.now/practice-tests/aws-welding?src=github) |
-| **Diesel & Auto Mechanic** | 18,813 | $29.70/hr | [trades/mechanic.md](trades/mechanic.md) | [Jobs](https://tradesjobs.now/roles/mechanic?src=github) · [Pay](https://tradesjobs.now/pay/mechanic?src=github) · [Practice](https://tradesjobs.now/practice-tests/ase-diesel?src=github) |
-| **Industrial Maintenance** | 11,272 | $31.02/hr | [trades/maintenance.md](trades/maintenance.md) | [Jobs](https://tradesjobs.now/roles/maintenance?src=github) · [Pay](https://tradesjobs.now/pay/maintenance?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
-| **Lineworker & Utility** | 325 | $45.83/hr | [trades/lineworker.md](trades/lineworker.md) | [Jobs](https://tradesjobs.now/roles/lineworker?src=github) · [Pay](https://tradesjobs.now/pay/lineworker?src=github) · [Practice](https://tradesjobs.now/practice-tests/lineman-njatc-aptitude?src=github) |
-| **Construction Trades** | 5,289 | $29.12/hr | [trades/construction-trades.md](trades/construction-trades.md) | [Jobs](https://tradesjobs.now/roles/construction-trades?src=github) · [Pay](https://tradesjobs.now/pay/construction-trades?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
-| **Paid Apprenticeships** | 2,502 | $20.51/hr | [trades/apprenticeship.md](trades/apprenticeship.md) | [Jobs](https://tradesjobs.now/roles/apprenticeship?src=github) · [Pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github) · [Practice](https://tradesjobs.now/practice-tests/electrical-aptitude-test?src=github) |
+| **Electrician** | 3,970 | $30.38/hr | [trades/electrician.md](trades/electrician.md) | [Jobs](https://tradesjobs.now/roles/electrician?src=github) · [Pay](https://tradesjobs.now/pay/electrician?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-electrician?src=github) |
+| **HVAC Technician** | 2,902 | $29.33/hr | [trades/hvac.md](trades/hvac.md) | [Jobs](https://tradesjobs.now/roles/hvac?src=github) · [Pay](https://tradesjobs.now/pay/hvac?src=github) · [Practice](https://tradesjobs.now/practice-tests/epa-608-universal?src=github) |
+| **Plumber & Pipefitter** | 1,312 | $30.67/hr | [trades/plumbing.md](trades/plumbing.md) | [Jobs](https://tradesjobs.now/roles/plumbing?src=github) · [Pay](https://tradesjobs.now/pay/plumbing?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-plumber?src=github) |
+| **Welder & Fabricator** | 1,775 | $25.84/hr | [trades/welding.md](trades/welding.md) | [Jobs](https://tradesjobs.now/roles/welding?src=github) · [Pay](https://tradesjobs.now/pay/welding?src=github) · [Practice](https://tradesjobs.now/practice-tests/aws-welding?src=github) |
+| **Diesel & Auto Mechanic** | 19,137 | $29.70/hr | [trades/mechanic.md](trades/mechanic.md) | [Jobs](https://tradesjobs.now/roles/mechanic?src=github) · [Pay](https://tradesjobs.now/pay/mechanic?src=github) · [Practice](https://tradesjobs.now/practice-tests/ase-diesel?src=github) |
+| **Industrial Maintenance** | 11,714 | $31.02/hr | [trades/maintenance.md](trades/maintenance.md) | [Jobs](https://tradesjobs.now/roles/maintenance?src=github) · [Pay](https://tradesjobs.now/pay/maintenance?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
+| **Lineworker & Utility** | 322 | $45.83/hr | [trades/lineworker.md](trades/lineworker.md) | [Jobs](https://tradesjobs.now/roles/lineworker?src=github) · [Pay](https://tradesjobs.now/pay/lineworker?src=github) · [Practice](https://tradesjobs.now/practice-tests/lineman-njatc-aptitude?src=github) |
+| **Construction Trades** | 5,476 | $29.12/hr | [trades/construction-trades.md](trades/construction-trades.md) | [Jobs](https://tradesjobs.now/roles/construction-trades?src=github) · [Pay](https://tradesjobs.now/pay/construction-trades?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
+| **Paid Apprenticeships** | 2,519 | $20.51/hr | [trades/apprenticeship.md](trades/apprenticeship.md) | [Jobs](https://tradesjobs.now/roles/apprenticeship?src=github) · [Pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github) · [Practice](https://tradesjobs.now/practice-tests/electrical-aptitude-test?src=github) |
 
 ## Browse by Top US States
 
@@ -52,21 +53,21 @@ Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=githu
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Mechanic - Senior](https://tradesjobs.now/jobs/mechanic-senior-d531b455ebef?src=github) | ONEOK | Watford City, ND | $84,000.00-$126,000.00/yr | 2027-01-01 |
-| [Senior Industrial Maintenance Mechanic](https://tradesjobs.now/jobs/senior-industrial-maintenance-mechanic-3bac350925ae?src=github) | Agropur | USA Wisconsin Little Chute | $38.66/hr | 2027-01-01 |
-| [Engineering / Maintenance Supervisor](https://tradesjobs.now/jobs/engineering-maintenance-supervisor-6ab69ef8a24a?src=github) | HEI Hotels & Resorts | Beacon Hotel and Corporate Quarters - Washington, D.C. | $32.00/hr | 2027-01-01 |
-| [Fiber Technician III (Reno / Sparks, NV areas)](https://tradesjobs.now/jobs/fiber-technician-iii-reno-sparks-nv-areas-ea59ad5a9862?src=github) | Zayo | Remote, NV | $28.00-$39.00/hr | 2027-01-01 |
-| [Mobile Diesel Mechanic II - Wed - Sat 12pm to 10pm](https://tradesjobs.now/jobs/mobile-diesel-mechanic-ii-wed-sat-12pm-to-10pm-a2ed522dacd7?src=github) | Cox Enterprises | Austin, TX | $29.38-$44.09/hr | 2027-01-01 |
-| [Senior Maintenance Technician](https://tradesjobs.now/jobs/senior-maintenance-technician-b183cfbe32e3?src=github) | Agropur | USA Wisconsin Little Chute | $38.66/hr | 2027-01-01 |
-| [Mobile Diesel Mechanic II Tues - Sat 7am to 5pm](https://tradesjobs.now/jobs/mobile-diesel-mechanic-ii-tues-sat-7am-to-5pm-cd4a9a135442?src=github) | Cox Enterprises | Abilene, TX | $29.38-$44.09/hr | 2027-01-01 |
-| [Line Electrician](https://tradesjobs.now/jobs/line-electrician-7333a1df548f?src=github) | Freeport-McMoRan | Climax, CO | $31.00-$41.00/hr | 2027-01-01 |
-| [Mobile Maintenance Handyman](https://tradesjobs.now/jobs/mobile-maintenance-handyman-b6750b6b248b?src=github) | Cushman & Wakefield | Silver Spring, MD | $23.77-$27.96/hr | 2027-01-01 |
-| [Building Maintenance Crew](https://tradesjobs.now/jobs/building-maintenance-crew-5a9b57e978f0?src=github) | Vail Resorts | Hunter, NY | $21.00-$23.00/hr | 2027-01-01 |
-| [Power & HVAC Mechanic](https://tradesjobs.now/jobs/power-hvac-mechanic-a285c23a7153?src=github) | United Rentals | Cottage Grove, MN | $22.45-$40.00/hr | 2027-01-01 |
-| [Industrial Maintenance Technician](https://tradesjobs.now/jobs/industrial-maintenance-technician-6587b2beb2b4?src=github) | Agropur | USA Wisconsin Little Chute | $30.33/hr | 2027-01-01 |
-| [Mobile Maintenance Handyman](https://tradesjobs.now/jobs/mobile-maintenance-handyman-4a60b47d364b?src=github) | Cushman & Wakefield | Client Site - USA - NY - Rochester - 1200 Jefferson Rd | $21.86-$25.72/hr | 2027-01-01 |
-| [Assistant Chief Engineer](https://tradesjobs.now/jobs/assistant-chief-engineer-51bf4fbbf70a?src=github) | Cushman & Wakefield | Irving, TX | $34.43-$40.50/hr | 2027-01-01 |
-| [Inspector Apprentice (Manheim)](https://tradesjobs.now/jobs/inspector-apprentice-manheim-4c4231eb1f2c?src=github) | Cox Enterprises | Omaha, NE | $13.70-$20.53/hr | 2027-01-01 |
+| [Mechanic Maint ME01-ME06 RVI Scranton Truck Shop Sun-Wed Nights](https://tradesjobs.now/jobs/mechanic-maint-me01-me06-rvi-scranton-truck-shop-sun-wed-nights-31ed741823d4?src=github) | Tyson Foods | RVI-Scranton - Scranton, AR | $21.75-$30.30/hr | 2027-01-01 |
+| [Maintenance Supervisor](https://tradesjobs.now/jobs/maintenance-supervisor-1e298f4caf52?src=github) | The Harbor and the Haven at Peace Village | Norwood Young America, MN | $54,080-$69,160/yr | 2027-01-01 |
+| [Papillion Foods- Industrial Maintenance Technician-2nd Shift](https://tradesjobs.now/jobs/papillion-foods-industrial-maintenance-technician-2nd-shift-52fb994e83fd?src=github) | Hormel Foods | Papillion, NE | $31.00/hr | 2027-01-01 |
+| [Tire Technician - Stockton Hammer #657](https://tradesjobs.now/jobs/tire-technician-stockton-hammer-657-11007fde8ee5?src=github) | Les Schwab Tire Centers | Stockton, CA | $16.50-$26.45/hr | 2027-01-01 |
+| [Rochelle Foods - Maintenance Mechanic 2nd/3rd Shift 2027](https://tradesjobs.now/jobs/rochelle-foods-maintenance-mechanic-2nd-3rd-shift-2027-a9845dc3c046?src=github) | Hormel Foods | Rochelle, IL | $33.00-$36.00/hr | 2027-01-01 |
+| [Solar Service Technician](https://tradesjobs.now/jobs/solar-service-technician-61e78361461c?src=github) | Sunrun | SC, North Charleston; SC, Summerville | $25.09-$33.45/hr | 2027-01-01 |
+| [Tire Technician - Ogden #504](https://tradesjobs.now/jobs/tire-technician-ogden-504-eeea797537d3?src=github) | Les Schwab Tire Centers | Ogden, UT | $14.85-$24.50/hr | 2027-01-01 |
+| [Maintenance Technician-Dold](https://tradesjobs.now/jobs/maintenance-technician-dold-f71b22806b70?src=github) | Hormel Foods | Wichita, KS | $26.75-$37.50/hr | 2027-01-01 |
+| [Papillion Foods- Maintenance Training Program](https://tradesjobs.now/jobs/papillion-foods-maintenance-training-program-3c0032d6cce2?src=github) | Hormel Foods | Papillion, NE | $23.00/hr | 2027-01-01 |
+| [Maintenance Generalist - 4 Day Work Week - NEW HIRE Sign On Bonus - Seguin, TX.](https://tradesjobs.now/jobs/maintenance-generalist-4-day-work-week-new-hire-sign-on-bonus-seguin-tx-153f7fd8a29f?src=github) | Tyson Foods | Seguin Plant - Seguin, TX | $21.05-$30.05/hr | 2027-01-01 |
+| [Brake & Alignment Technician - Oak Harbor #414](https://tradesjobs.now/jobs/brake-alignment-technician-oak-harbor-414-788f30640297?src=github) | Les Schwab Tire Centers | Oak Harbor, WA | $16.50-$26.45/hr | 2027-01-01 |
+| [Brake & Alignment Technician - Seattle Ballard #319](https://tradesjobs.now/jobs/brake-alignment-technician-seattle-ballard-319-71e73fa8930f?src=github) | Les Schwab Tire Centers | Seattle, WA | $16.50-$28.00/hr | 2027-01-01 |
+| [Commercial Tire Service Technician - Ogden #504](https://tradesjobs.now/jobs/commercial-tire-service-technician-ogden-504-cd238a1cb5dd?src=github) | Les Schwab Tire Centers | Ogden, UT | $14.85-$24.50/hr | 2027-01-01 |
+| [Papillion Foods-Controls Technician 1st Shift](https://tradesjobs.now/jobs/papillion-foods-controls-technician-1st-shift-350b2bfa6d0b?src=github) | Hormel Foods | Papillion, NE | $36.00/hr | 2027-01-01 |
+| [Tire Technician - Meridian #119](https://tradesjobs.now/jobs/tire-technician-meridian-119-4bc2a533acfc?src=github) | Les Schwab Tire Centers | Meridian, ID | $16.50-$26.45/hr | 2027-01-01 |
 
 ## Open Data & AI Agent Access
 

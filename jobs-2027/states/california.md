@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in California (2027)
 
-Updated **2027-01-01 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
+Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
 
 - All open trades jobs in California: [tradesjobs.now/states/california](https://tradesjobs.now/states/california?src=github)
 - Compare California pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,28 +11,28 @@ Updated **2027-01-01 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Mechatronics & Robotics Technician](https://tradesjobs.now/jobs/mechatronics-robotics-technician-f1d986259d76?src=github) | Cushman & Wakefield | Client Site - USA - CA - Hollister - 1500 Citation Way | $30.06-$35.37/hr | 2027-01-01 |
-| [Mechatronics & Robotics Technician](https://tradesjobs.now/jobs/mechatronics-robotics-technician-b6eb9226c884?src=github) | Cushman & Wakefield | Client Site - USA - CA - Vacaville - 300 Crocker Drive | $29.15-$34.29/hr | 2027-01-01 |
-| [Heavy Equipment Rental Shop Mechanic](https://tradesjobs.now/jobs/heavy-equipment-rental-shop-mechanic-9acb71392f77?src=github) | Papé | Fremont, CA | $38-$48/hr | 2026-12-31 |
+| [Tire Technician - Stockton Hammer #657](https://tradesjobs.now/jobs/tire-technician-stockton-hammer-657-11007fde8ee5?src=github) | Les Schwab Tire Centers | Stockton, CA | $16.50-$26.45/hr | 2027-01-01 |
+| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-01 |
 | [Instrumentation & Controls Tech](https://tradesjobs.now/jobs/instrumentation-controls-tech-96efd9bc72fb?src=github) | DTE Energy | Woodland, CA | $42.63-$54.09/hr | 2026-12-20 |
 | [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-698ba0cd9b46?src=github) | GE Aerospace | Victorville, CA | $112,026.72-$131,137.76/yr | 2026-12-01 |
-| [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-e184b609f7c6?src=github) | Owens Corning | Compton, CA | $58.44/hr | 2026-12-20 |
 | [Instrumentation Technician](https://tradesjobs.now/jobs/instrumentation-technician-ad5ad077e0f2?src=github) | Marathon Petroleum | Carson, CA; Wilmington, CA | $52.49-$58.60/hr | 2026-12-10 |
 | [WWTP Electrical Technician](https://tradesjobs.now/jobs/wwtp-electrical-technician-e1f47c5660af?src=github) | City of San Mateo | San Mateo, CA | $10464.93-$11940.11/mo | 2026-03-25 |
 | [Electrical & Instrumentation Technician](https://tradesjobs.now/jobs/electrical-instrumentation-technician-d7e665956478?src=github) | Avery Dennison | Perris, CA, United States | $32.39-$43.00/hr | 2026-12-28 |
-| [Solar Field Service Technician (Los Banos, CA)](https://tradesjobs.now/jobs/solar-field-service-technician-los-banos-ca-6a104e220759?src=github) | SOLV Energy | Los Banos, CA; Fresno, CA | $25.02-$31.27/hr | 2026-12-31 |
+| [HIGH VOLTAGE ELECTRICIAN](https://tradesjobs.now/jobs/high-voltage-electrician-103a8d333417?src=github) | Commander, Navy Installations Command | Lemoore Naval Air Station, CA | $28.48-$33.22/hr | 2027-01-01 |
 | [Furnace Operator - First Shift (8:00am - 4:30pm)](https://tradesjobs.now/jobs/furnace-operator-first-shift-8-00am-4-30pm-bfbabf2ce139?src=github) | Cardinal Glass Industries | Dixon, CA | $19.25-$22/hr | 2026-07-28 |
 | [Commercial HVAC/R & Mechanical Systems Technician, Maritime](https://tradesjobs.now/jobs/commercial-hvac-r-mechanical-systems-technician-maritime-ba49c50e41dc?src=github) | Anduril Industries | Santa Ana, California, United States | $53.85-$71.64/hr | 2026-06-25 |
 | [Trailer Technician](https://tradesjobs.now/jobs/trailer-technician-962a88e306ac?src=github) | J.B. Hunt | Stockton, CA | $23.55-$35.30/hr | 2026-12-31 |
 | [Pipe Fitter/Welder](https://tradesjobs.now/jobs/pipe-fitter-welder-bc28c4bb642d?src=github) | Anduril Industries | Santa Ana, California, United States | $68,000-$90,000/yr | 2026-06-23 |
-| [Plumbing Journeyman / ServiceMaster Advanced Restoration](https://tradesjobs.now/jobs/plumbing-journeyman-servicemaster-advanced-restoration-1ccc74fbcc4c?src=github) | ServiceMaster Restore | Irvine, CA | $60,000-$75,000/yr | 2021-04-15 |
 | [Plumbing Service Technician](https://tradesjobs.now/jobs/plumbing-service-technician-ed852f147cec?src=github) | ASI Heating, Air & Plumbing | San Diego, CA | $90,000-$100,000/yr | 2026-12-30 |
 | [Sewer and Drain Technician](https://tradesjobs.now/jobs/sewer-and-drain-technician-98cb0119e914?src=github) | Allbritten Heating, Air Conditioning, Plumbing, and Electrical | Fresno, CA | $18-$32/hr | 2026-12-30 |
+| [Senior Welder & Steel Framing Lead / $79K-$100K Annually](https://tradesjobs.now/jobs/senior-welder-steel-framing-lead-79k-100k-annually-490495a25867?src=github) | Blue View Builder | Los Angeles, CA | $38-$48/hr | 2026-12-10 |
 | [Optical Fabrication Technician I - 1st Shift (Onsite)](https://tradesjobs.now/jobs/optical-fabrication-technician-i-1st-shift-onsite-22f710836967?src=github) | RTX | CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER, CA | $42,000-$68,869/yr | 2026-12-02 |
 | [Sheet Metal Fabricator](https://tradesjobs.now/jobs/sheet-metal-fabricator-7bdd592d97f0?src=github) | Anduril Industries | Santa Ana, California, United States | $86,000-$114,000/yr | 2026-06-23 |
 | [IPTW Structural Welder (SHOP)](https://tradesjobs.now/jobs/iptw-structural-welder-shop-53c886adc67b?src=github) | Matrix Service | Bakersfield, CA | $24-$28/hr | 2026-11-04 |
-| [Bridge & Building Welder - Roseville, CA](https://tradesjobs.now/jobs/bridge-building-welder-roseville-ca-4b6919179afe?src=github) | Union Pacific | Roseville, CA | $35.44/hr | 2026-12-20 |
 | [Optics Fabricator 5](https://tradesjobs.now/jobs/optics-fabricator-5-60f2a3789e15?src=github) | MKS Instruments | Irvine, CA | $26.51-$44.18/hr | 2026-10-22 |
+| [Bridge & Building Welder - Roseville, CA](https://tradesjobs.now/jobs/bridge-building-welder-roseville-ca-4b6919179afe?src=github) | Union Pacific | Roseville, CA | $35.44/hr | 2026-12-20 |
+| [Aerospace Welder](https://tradesjobs.now/jobs/aerospace-welder-f0b9342ba1cc?src=github) | APM Manufacturing | Orange, CA | $28-$38/hr | 2026-12-31 |
+| [Heavy Equipment Rental Shop Mechanic](https://tradesjobs.now/jobs/heavy-equipment-rental-shop-mechanic-9acb71392f77?src=github) | Papé | Fremont, CA | $38-$48/hr | 2026-12-31 |
 | [Automotive General Office](https://tradesjobs.now/jobs/automotive-general-office-1f74bf30273f?src=github) | Moss Bros. Auto Group | Moreno Valley, CA | $17.40-$19.40/hr | 2025-12-03 |
 | [Automotive Technician - Mercedes Benz](https://tradesjobs.now/jobs/automotive-technician-mercedes-benz-c658e9996259?src=github) | Murgado Automotive Group | Laguna Niguel, CA | $72,960-$96000/yr | 2025-01-24 |
 | [Maintenance Tech II - 1st Shift](https://tradesjobs.now/jobs/maintenance-tech-ii-1st-shift-adfeea162032?src=github) | MITER Brands | Sacramento, CA | ~$30-$35/hr typical at MITER Brands (Maintenance jobs) | 2026-11-20 |
