@@ -1,0 +1,10 @@
+trade,label,bls_period,bls_p10_hr_usd,bls_p25_hr_usd,bls_median_hr_usd,bls_p75_hr_usd,bls_p90_hr_usd,bls_annual_median_usd,bls_employment,live_board_as_of,live_board_low_hr_usd,live_board_median_hr_usd,live_board_high_hr_usd,live_board_rate_samples,live_board_employers,pay_url
+electrician,Electrician,May 2025,20.5,23.76,30.38,40.36,52.17,63190,757220,2027-01-02,30,35,55,1549,241,https://tradesjobs.now/pay/electrician
+hvac,HVAC Technician,May 2025,19.25,23.25,29.33,37.05,45.78,61010,409670,2027-01-02,30,35,55,1103,110,https://tradesjobs.now/pay/hvac
+plumbing,Plumber and Pipefitter,May 2025,21.22,24.13,30.67,40.92,52.13,63790,465840,2027-01-02,30,35,55,417,69,https://tradesjobs.now/pay/plumbing
+welding,Welder and Fabricator,May 2025,18.87,22.5,25.84,30.29,37.28,53750,416210,2027-01-02,25,30,45,507,132,https://tradesjobs.now/pay/welding
+maintenance,Maintenance Technician and Millwright,May 2025,17.62,20.77,26.06,32.97,39.14,54200,2069690,2027-01-02,25,30,45,4407,347,https://tradesjobs.now/pay/maintenance
+lineworker,Lineworker,May 2025,23.07,29.25,40.85,49.75,57.34,84970,228790,2027-01-02,45,50,70,94,26,https://tradesjobs.now/pay/lineworker
+construction-trades,Construction Trades,May 2025,19.38,22.71,28.04,35.99,45.74,58320,2083250,2027-01-02,25,30,50,1676,161,https://tradesjobs.now/pay/construction-trades
+mechanic,"Auto, Diesel and Equipment Mechanic",May 2025,17.56,21.24,27.83,35.35,40.83,57890,1171200,2027-01-02,20,30,50,6127,213,https://tradesjobs.now/pay/mechanic
+apprenticeship,Apprenticeships and Helpers,May 2025,15.37,17.36,20.15,23.43,27.78,41910,245420,2027-01-02,19,20,35,753,146,https://tradesjobs.now/pay/apprenticeship
