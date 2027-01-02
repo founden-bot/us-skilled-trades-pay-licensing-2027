@@ -26,7 +26,7 @@ Direct candidate-side benchmarks and exam-prep pages verified live on TradesJobs
 | Trade / Pathway | US Median (BLS) | 90th Percentile | Top-Paying States (Hourly Median) | Live Pay, Licensing & Exam Prep |
 | --- | --- | --- | --- | --- |
 | Electrical Power-Line Installers (Linemen) | $45.83/hr | $61.87/hr | HI $64.59, WA $63.97, OR $63.02, CA $62.04 | [Lineman Pay](https://tradesjobs.now/pay/lineworker) · [Free EEI CAST Practice Test](https://tradesjobs.now/practice-tests/eei-cast) |
-| Plumbers, Pipefitters & Steamfitters | $30.67/hr | $52.13/hr | DC $48.57, IL $48.05, OR $46.66, MN $45.39 | [Plumbing Pay](https://tradesjobs.now/pay/plumbing) · [Plumbing Licenses](https://tradesjobs.now/licenses/plumber) |
+| Plumbers, Pipefitters & Steamfitters | $30.67/hr | $52.13/hr | DC $48.57, IL $48.05, OR $46.66, MN $45.39 | [Plumbing Pay](https://tradesjobs.now/pay/plumbing) · [Plumbing Licenses](https://tradesjobs.now/licenses/plumbing) |
 | Electricians | $30.38/hr | $52.17/hr | OR $48.71, IL $47.87, HI $46.38, WA $45.78 | [Electrician Pay](https://tradesjobs.now/pay/electrician) · [IBEW Aptitude Test](https://tradesjobs.now/practice-tests/electrical-aptitude-test) |
 | HVAC Mechanics & Installers | $29.33/hr | $45.78/hr | DC $40.57, AK $37.23, IL $37.21, MA $37.16 | [HVAC Pay](https://tradesjobs.now/pay/hvac) · [EPA 608 Prep](https://tradesjobs.now/practice-tests/epa-608) · [2027 EPA 608 Changes](https://tradesjobs.now/practice-tests/new-epa-608-test-2027) |
 | Welders, Cutters & Brazers | $25.84/hr | $37.28/hr | AK $38.87, HI $37.98, CT $31.19, WY $30.69 | [Welding Pay](https://tradesjobs.now/pay/welding) · [Traveling Trades & Per Diem](https://tradesjobs.now/traveling-trades-jobs) |
