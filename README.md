@@ -19,6 +19,19 @@ Open guides and tables for **electricians, HVAC technicians, plumbers and pipefi
 
 - **2027 US Employer-Supplied Tools & Tool Allowance Guide (Experienced Trades)**: [HTML Guide](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/us-trades-employer-supplied-tools-2027.html) · [Live Finder](https://tradesjobs.now/trades-jobs-with-tool-allowance?supplied=1&noOwnSet=1&utm_source=github&utm_medium=readme&utm_campaign=tools_supplied) · [RSS Feed](https://tradesjobs.now/feeds/rss.xml?tools=1&supplied=1&noOwnSet=1)
 
+## January 2027 Hourly Pay Transparency, Licensing Exam Prep & Paid Apprenticeships
+
+Direct candidate-side benchmarks and exam-prep pages verified live on TradesJobs.Now (US BLS OEWS May 2025 wages + 50-state board filings + live open-apply roles):
+
+| Trade / Pathway | US Median (BLS) | 90th Percentile | Top-Paying States (Hourly Median) | Live Pay, Licensing & Exam Prep |
+| --- | --- | --- | --- | --- |
+| Electrical Power-Line Installers (Linemen) | $45.83/hr | $61.87/hr | HI $64.59, WA $63.97, OR $63.02, CA $62.04 | [Lineman Pay](https://tradesjobs.now/pay/lineworker) · [Free EEI CAST Practice Test](https://tradesjobs.now/practice-tests/eei-cast) |
+| Plumbers, Pipefitters & Steamfitters | $30.67/hr | $52.13/hr | DC $48.57, IL $48.05, OR $46.66, MN $45.39 | [Plumbing Pay](https://tradesjobs.now/pay/plumbing) · [Plumbing Licenses](https://tradesjobs.now/licenses/plumber) |
+| Electricians | $30.38/hr | $52.17/hr | OR $48.71, IL $47.87, HI $46.38, WA $45.78 | [Electrician Pay](https://tradesjobs.now/pay/electrician) · [IBEW Aptitude Test](https://tradesjobs.now/practice-tests/electrical-aptitude-test) |
+| HVAC Mechanics & Installers | $29.33/hr | $45.78/hr | DC $40.57, AK $37.23, IL $37.21, MA $37.16 | [HVAC Pay](https://tradesjobs.now/pay/hvac) · [EPA 608 Prep](https://tradesjobs.now/practice-tests/epa-608) · [2027 EPA 608 Changes](https://tradesjobs.now/practice-tests/new-epa-608-test-2027) |
+| Welders, Cutters & Brazers | $25.84/hr | $37.28/hr | AK $38.87, HI $37.98, CT $31.19, WY $30.69 | [Welding Pay](https://tradesjobs.now/pay/welding) · [Traveling Trades & Per Diem](https://tradesjobs.now/traveling-trades-jobs) |
+| Paid Apprenticeships & No-Experience Entry | $18 to $25+/hr | Step scales | All 50 states (Union JATC + Non-Union) | [Paid Apprenticeships Finder](https://tradesjobs.now/paid-apprenticeships) · [Q1 Openings Calendar](https://tradesjobs.now/apprenticeships/openings) |
+
 ## Top-state 2027 guides (all 5 trades + metro wages + licensing + IPEDS schools)
 
 | State guide (PDF) | Employed (BLS) | IPEDS schools | Open jobs | Links |
