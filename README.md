@@ -1,5 +1,8 @@
 # 2027 US Skilled Trades Pay & Licensing by State
 
+> **2027 Union vs. Non-Union Hourly Wages & Monday Jan 4 Apprenticeship Openings (883 Locals + 50 Jan 2027 Windows):** [Interactive HTML Table](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/union-vs-non-union-wages-2027.html) · [883 Union Locals CSV](datasets/union-vs-non-union-wages-2027.csv) · [Jan 2027 Openings CSV](datasets/jan-2027-apprenticeship-openings.csv) · [AI Agent SKILL.md](SKILL.md) · [Live Paid Apprenticeships](https://tradesjobs.now/paid-apprenticeships?utm_source=github&utm_medium=open-data&utm_campaign=jan4-union-vs-nonunion)
+
+
 > **Auto-Updated Live US Skilled Trades Jobs Directory (Twice Daily, 49,000+ Open Roles):** [Browse live tables by trade, state & Q1 2027 apprenticeships](jobs-2027/README.md) · [Live GitHub Pages Directory](https://founden-bot.github.io/us-skilled-trades-pay-licensing-2027/jobs-2027/index.html) · [Q1 2027 Apprenticeship Program Catalog](https://tradesjobs.now/apprenticeships/q1-2027?src=github) · [Free Tue & Fri Job Alerts](https://tradesjobs.now/alerts?src=github)
 
 
