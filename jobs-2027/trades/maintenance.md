@@ -1,8 +1,8 @@
 # Open US Industrial Maintenance Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github). **12,000 open US roles** live on the board right now. US BLS May 2025 median: **$31.02/hr** (top 10%: **$45.76/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github). **12,049 open US roles** live on the board right now. US BLS May 2025 median: **$31.02/hr** (top 10%: **$45.76/hr**).
 
-- Browse all 12,000 open industrial maintenance roles: [tradesjobs.now/roles/maintenance](https://tradesjobs.now/roles/maintenance?src=github)
+- Browse all 12,049 open industrial maintenance roles: [tradesjobs.now/roles/maintenance](https://tradesjobs.now/roles/maintenance?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/maintenance](https://tradesjobs.now/pay/maintenance?src=github)
 - Licensing & exam requirements: [tradesjobs.now/licenses](https://tradesjobs.now/licenses?src=github)
 - Free practice test: [tradesjobs.now/practice-tests](https://tradesjobs.now/practice-tests?src=github)
@@ -40,14 +40,14 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Maintenance Mechanic 1- 1st Shift](https://tradesjobs.now/jobs/maintenance-mechanic-1-1st-shift-de4f204ee508?src=github) | RR Donnelley | Dallas, TX, United States | $20-$25.00/hr | 2026-09-30 |
 | [Bridge Maintenance Foreman $72,800-$104,000](https://tradesjobs.now/jobs/bridge-maintenance-foreman-72-800-104-000-d5ba4c9a9bdb?src=github) | Curtis Contracting | Richmond, VA | From $72,800-$104,000/yr | 2026-06-09 |
 | [Maintenance Team Leader - 1st shift](https://tradesjobs.now/jobs/maintenance-team-leader-1st-shift-bec6d289148d?src=github) | Owens Corning | Grove City, OH | $38-$40/hr | 2026-12-20 |
-| [Chief Engineer](https://tradesjobs.now/jobs/chief-engineer-8692de6efbe3?src=github) | Agate Beach Inn & Sea Glass Bistro | Newport, OR | $60,000/yr | 2026-10-23 |
-| [Maintenance Technician II](https://tradesjobs.now/jobs/maintenance-technician-ii-8460ccc4840c?src=github) | Carrier | Charlotte, NC | $24-$48/hr | 2027-01-02 |
-| [Maintenance Technician II](https://tradesjobs.now/jobs/maintenance-technician-ii-6714a93e7b85?src=github) | Carrier | Charlotte, NC | $24.00-$48.00/hr | 2027-01-02 |
+| [Process Technician - 1st Shift](https://tradesjobs.now/jobs/process-technician-1st-shift-9d0eb455a4f8?src=github) | nVent | Anoka, MN | $17.20-$31.90/hr | 2026-12-09 |
 | [Lead Building Maintenance](https://tradesjobs.now/jobs/lead-building-maintenance-9b66aef46e5f?src=github) | Vail Resorts | Beaver Creek, CO | $23.00-$30.61/hr | 2027-01-02 |
 | [I&E Technician - National Travel](https://tradesjobs.now/jobs/i-e-technician-national-travel-7f5c2534dd47?src=github) | Interstates | National Travel | ~$30-$45/hr typical at Interstates (Maintenance jobs) | 2027-01-01 |
 | [Jennie-O Turkey Store - Maintenance Technician - Barron, WI](https://tradesjobs.now/jobs/jennie-o-turkey-store-maintenance-technician-barron-wi-1026acc3a1b5?src=github) | Hormel Foods | Barron, WI | $22-$38/hr | 2027-01-01 |
 | [Maintenance Supervisor](https://tradesjobs.now/jobs/maintenance-supervisor-1e298f4caf52?src=github) | The Harbor and the Haven at Peace Village | Norwood Young America, MN | $54,080-$69,160/yr | 2027-01-01 |
+| [Maintenance Engineer - Progressive Processing - Dubuque, IA](https://tradesjobs.now/jobs/maintenance-engineer-progressive-processing-dubuque-ia-9f3fb6071370?src=github) | Hormel Foods | Dubuque, IA | $83,850-$117,400/yr | 2027-01-01 |
+| [Maintenance Supervisor-Progressive Processing - Dubuque, IA](https://tradesjobs.now/jobs/maintenance-supervisor-progressive-processing-dubuque-ia-bebfa0081728?src=github) | Hormel Foods | Dubuque, IA | $72,275-$101,175/yr | 2027-01-01 |
 
-Looking for a specific state or city? Filter all 12,000 openings on [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 12,049 openings on [TradesJobs.Now](https://tradesjobs.now/roles/maintenance?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

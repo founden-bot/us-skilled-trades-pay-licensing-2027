@@ -1,8 +1,8 @@
 # Open US Paid Apprenticeships Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github). **2,611 open US roles** live on the board right now. US BLS May 2025 median: **$20.51/hr** (top 10%: **$28.05/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github). **2,617 open US roles** live on the board right now. US BLS May 2025 median: **$20.51/hr** (top 10%: **$28.05/hr**).
 
-- Browse all 2,611 open paid apprenticeships roles: [tradesjobs.now/roles/apprenticeship](https://tradesjobs.now/roles/apprenticeship?src=github)
+- Browse all 2,617 open paid apprenticeships roles: [tradesjobs.now/roles/apprenticeship](https://tradesjobs.now/roles/apprenticeship?src=github)
 - State pay benchmarks: [tradesjobs.now/apprenticeships/first-year-pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github)
 - Licensing & exam requirements: [tradesjobs.now/apprenticeships/q1-2027](https://tradesjobs.now/apprenticeships/q1-2027?src=github)
 - Free practice test: [tradesjobs.now/practice-tests/electrical-aptitude-test](https://tradesjobs.now/practice-tests/electrical-aptitude-test?src=github)
@@ -13,9 +13,8 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
 | [Auto Glass Installation Technician Trainee](https://tradesjobs.now/jobs/auto-glass-installation-technician-trainee-f102d2c85e9b?src=github) | Safelite | Brunswick, OH | $22.95/hr | 2026-12-11 |
-| [Industrial/Civil Carpenter, Journeyman or Apprentice](https://tradesjobs.now/jobs/industrial-civil-carpenter-journeyman-or-apprentice-a62965b60933?src=github) | Goodwin Brothers Construction Company | St. Louis, MO | ~$18-$30/hr typical at Goodwin Brothers Construction Company (Apprenticeship jobs) | 2026-12-23 |
 | [Corrections Officer (Certified & Trainee) - Corrections Division](https://tradesjobs.now/jobs/corrections-officer-certified-trainee-corrections-division-d69e4838f7be?src=github) | County of Volusia | Fl 32124, FL | $22.82/hr | 2023-11-13 |
-| [GC Construction Helper](https://tradesjobs.now/jobs/gc-construction-helper-726b1213565c?src=github) | JF Petroleum Group | Flower Mound, TX | $20-$25/hr | 2026-10-31 |
+| [GC Construction Helper](https://tradesjobs.now/jobs/gc-construction-helper-726b1213565c?src=github) | JF Petroleum Group | Flower Mound, TX | $20-$25/hr | 2026-10-30 |
 | [Senior Care Helper](https://tradesjobs.now/jobs/senior-care-helper-94aff63d5d10?src=github) | Senior Helpers of The Wasatch Mountains | Kamas, UT | $17-$20/hr | 2024-10-02 |
 | [Bismarck Chrysler Service Technician](https://tradesjobs.now/jobs/bismarck-chrysler-service-technician-6c3aac294d52?src=github) | Eide Chrysler Dodge Jeep Ram | Bismarck, ND | $25-$45/hr | 2022-08-01 |
 | [Mercedes Benz Apprentice Technician](https://tradesjobs.now/jobs/mercedes-benz-apprentice-technician-b75f57fe99c4?src=github) | Mercedes-Benz of Westminster | Westminster, CO | $22-$25/hr | 2022-11-10 |
@@ -30,7 +29,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Home Remodeling Trainee - Carpenter (Full-Time, W2!)](https://tradesjobs.now/jobs/home-remodeling-trainee-carpenter-full-time-w2-bf4581036cc2?src=github) | West Shore Home | Grand Rapids, MI; Jenison +2 more | ~$18-$20/hr typical at West Shore Home (Apprenticeship jobs) | 2025-10-08 |
 | [Ford Asset Student/Entry Level Technician - Sandy OR / Dick Hannah Dealerships](https://tradesjobs.now/jobs/ford-asset-student-entry-level-technician-sandy-or-dick-hannah-dealerships-85b1d51614ab?src=github) | Dick Hannah Ford | Sandy, OR | $20/hr | 2026-03-20 |
 | [DoW SkillBridge Heavy Equipment Service Technician](https://tradesjobs.now/jobs/dow-skillbridge-heavy-equipment-service-technician-c71344f6c1c4?src=github) | Kirby-Smith Machinery, Inc. - Odessa, TX | Odessa, TX | ~$18-$30/hr typical at Kirby-Smith Machinery, Inc. - Odessa, TX (Apprenticeship jobs) | 2026-12-04 |
-| [Journeyman Lineman/Advanced Step (3rd step or higher) Apprentice Lineman - Mankato, MN](https://tradesjobs.now/jobs/journeyman-lineman-advanced-step-3rd-step-or-higher-apprentice-lineman-mankato-9f2bd6206e02?src=github) | Xcel Energy | Mankato, MN | $49.82-$62.27/hr | 2026-12-22 |
+| [Journeyman Lineman/Advanced Step (3rd step or higher) Apprentice Lineman - Mankato, MN](https://tradesjobs.now/jobs/journeyman-lineman-advanced-step-3rd-step-or-higher-apprentice-lineman-mankato-9f2bd6206e02?src=github) | Xcel Energy | Mankato, MN | $49.82-$62.27/hr | 2026-12-21 |
 | [DoW SkillBridge Heavy Equipment Service Technician](https://tradesjobs.now/jobs/dow-skillbridge-heavy-equipment-service-technician-e428533ead9e?src=github) | Kirby-Smith Machinery, Inc. - Oklahoma City, OK | Oklahoma City, OK | ~$18-$30/hr typical at Kirby-Smith Machinery, Inc. - Oklahoma City, OK (Apprenticeship jobs) | 2026-12-04 |
 | [Express Lane Technician](https://tradesjobs.now/jobs/express-lane-technician-b4c546de1f74?src=github) | Apple Chrysler Dodge Jeep Ram | Shakopee, MN | $16-$22/hr | 2026-07-20 |
 | [Conductor Trainee - Creston, IA - Furloughed Employees Encouraged to Apply](https://tradesjobs.now/jobs/conductor-trainee-creston-ia-furloughed-employees-encouraged-to-apply-cbaa05d11cbd?src=github) | BNSF Railway | Creston, IA | average $70,000-$82,000/yr | 2026-12-11 |
@@ -47,7 +46,8 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [High Voltage Electrician Lineman (Apprentice)](https://tradesjobs.now/jobs/high-voltage-electrician-lineman-apprentice-9e7b1eaa1149?src=github) | Western Area Power Administration | Phoenix, Arizona + 20 location(s) | $41.90-$85.95/hr | 2026-08-21 |
 | [DoW SkillBridge Heavy Equipment Service Technician](https://tradesjobs.now/jobs/dow-skillbridge-heavy-equipment-service-technician-dffe71048427?src=github) | Kirby-Smith Machinery, Inc. - Kansas City, KS | Kansas City, KS | ~$18-$30/hr typical at Kirby-Smith Machinery, Inc. - Kansas City, KS (Apprenticeship jobs) | 2026-12-04 |
 | [Apprentice Electrician Largest Generac Dealer Corpus Christi TX](https://tradesjobs.now/jobs/apprentice-electrician-largest-generac-dealer-corpus-christi-tx-0ff22df0a600?src=github) | Generator Supercenter | Corpus Christi, TX | $13-$18/hr | 2026-07-31 |
+| [Virtual Design Construction Apprenticeship Program](https://tradesjobs.now/jobs/virtual-design-construction-apprenticeship-program-633d47e862af?src=github) | Interstates | Omaha, NE | $21.18/hr | 2026-12-03 |
 
-Looking for a specific state or city? Filter all 2,611 openings on [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 2,617 openings on [TradesJobs.Now](https://tradesjobs.now/roles/apprenticeship?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

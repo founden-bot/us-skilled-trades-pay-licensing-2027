@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Georgia (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/georgia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Georgia**.
 
 - All open trades jobs in Georgia: [tradesjobs.now/states/georgia](https://tradesjobs.now/states/georgia?src=github)
 - Compare Georgia pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -35,7 +35,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Automotive Technician](https://tradesjobs.now/jobs/automotive-technician-e7654a76f3ea?src=github) | Bridgestone Americas | 029459 Mall of Georgia | $20.00-$31.25/hr | 2026-10-06 |
 | [Traveling CNC Maintenance Technician](https://tradesjobs.now/jobs/traveling-cnc-maintenance-technician-2718bc803a29?src=github) | Advanced Technology Services | United States- Atlanta, Georgia | $46.04-$58.91/hr | 2026-09-24 |
 | [Mobile Field Service Technician - South Georgia - $2500 Sign-On Bonus](https://tradesjobs.now/jobs/mobile-field-service-technician-south-georgia-2500-sign-on-bonus-5d50603127af?src=github) | Terex | US-GA Home | $26-$35/hr | 2026-07-20 |
-| [Electrical Foreman / Mission Critical](https://tradesjobs.now/jobs/electrical-foreman-mission-critical-a20073cc03a7?src=github) | ISC Constructors | Atlanta, GA | See posting | 2027-01-02 |
+| [Gas Tech in Training](https://tradesjobs.now/jobs/gas-tech-in-training-8eb0c2f9b0cd?src=github) | Inframark | Tifton, GA | See posting | 2027-01-02 |
 
 ## Active Q1 2027 Apprenticeship Programs in Georgia (4)
 

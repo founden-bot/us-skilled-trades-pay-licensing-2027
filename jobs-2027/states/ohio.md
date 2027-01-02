@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Ohio (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
 
 - All open trades jobs in Ohio: [tradesjobs.now/states/ohio](https://tradesjobs.now/states/ohio?src=github)
 - Compare Ohio pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,9 +11,13 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Service Electrician](https://tradesjobs.now/jobs/service-electrician-ecf83c608f44?src=github) | Mister Sparky | Cincinnati, OH | $80,000-$100,000/yr | 2026-11-06 |
+| [Residential Construction Worker - W2, Full-Time](https://tradesjobs.now/jobs/residential-construction-worker-w2-full-time-09b0d345eec5?src=github) | West Shore Home | Fairfield, OH; West Chester Township, OH | $17-$20/hr | 2027-01-02 |
+| [Exterior Residential Carpenter - Paid Training, W2!](https://tradesjobs.now/jobs/exterior-residential-carpenter-paid-training-w2-ac2c78b31b14?src=github) | West Shore Home | Dublin, OH; Columbus, OH | $20-$25/hr | 2027-01-02 |
 | [Electrical Foreman / General Foreman - Construction](https://tradesjobs.now/jobs/electrical-foreman-general-foreman-construction-5c0329569d9c?src=github) | Cupertino Electric | Iowa; Texas; New Mexico; Nevada; Ohio; Utah; Wisconsin | $55.00/hr to $62.00/hr | 2026-06-19 |
 | [Boiler Operator](https://tradesjobs.now/jobs/boiler-operator-eaabd0f3e12e?src=github) | Nestle | Batavia, OH | $37.50/hr | 2026-12-23 |
+| [Plumber I - Single Family](https://tradesjobs.now/jobs/plumber-i-single-family-6d19c148dc6e?src=github) | R. T. Moore | Plain City, OH | $25-$30/hr | 2026-12-31 |
+| [Plumber I - Multi Family](https://tradesjobs.now/jobs/plumber-i-multi-family-4744649421ef?src=github) | R. T. Moore | Plain City, OH | $25-$35/hr | 2026-12-31 |
+| [State of Ohio Licensed Plumber](https://tradesjobs.now/jobs/state-of-ohio-licensed-plumber-dc296086ce1d?src=github) | Liquid Environmental Solutions | Eastlake, OH | $40.00-$65.00/hr | 2026-12-30 |
 | [Stone Fabricator - Handcutter](https://tradesjobs.now/jobs/stone-fabricator-handcutter-9d142c59b823?src=github) | Stone Center | Columbus, OH | $23-$25/hr | 2026-10-31 |
 | [Production Welder - Night Shift **Earn up to $50/hr**](https://tradesjobs.now/jobs/production-welder-night-shift-earn-up-to-50-hr-4944a6f56b33?src=github) | Crest Industries | Washington Court House, Ohio | $33.50-$50/hr | 2024-03-21 |
 | [Automotive Service Technician](https://tradesjobs.now/jobs/automotive-service-technician-36015bf497ea?src=github) | Mercedes-Benz of Easton | Columbus, OH | $75,000-$150,000+/yr | 2026-01-08 |
@@ -28,14 +32,10 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Home Repair Craftsmen, Remodelers & Carpenters - Leaders Looking for More](https://tradesjobs.now/jobs/home-repair-craftsmen-remodelers-carpenters-leaders-looking-for-more-8ea19e13364d?src=github) | ProMaster Home Repair & Handyman | Batavia, OH | $36-$120/hr | 2026-12-29 |
 | [Automotive Technician / Mechanic / Up to $45/hr & Weekends Off / Polaris](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-45-hr-weekends-off-polaris-c1e42b4607d6?src=github) | Christian Brothers Automotive | Columbus, Ohio, United States | up to $45/hr | 2026-12-29 |
 | [General Service Technician / Mechanic / Weekends Off / Loveland](https://tradesjobs.now/jobs/general-service-technician-mechanic-weekends-off-loveland-42f644784db9?src=github) | Christian Brothers Automotive | Loveland, Ohio, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
-| [Field Service Technician HVAC - Data Center](https://tradesjobs.now/jobs/field-service-technician-hvac-data-center-2d7f6fc4a178?src=github) | Munters | Remote - Ohio (MUS) | $36-$42/hr | 2026-12-24 |
+| [Field Service Technician HVAC - Data Center](https://tradesjobs.now/jobs/field-service-technician-hvac-data-center-2d7f6fc4a178?src=github) | Munters | Remote - Ohio (MUS) | $36-$42/hr | 2026-12-23 |
 | [Trimmer Trainee / Solon, Ohio](https://tradesjobs.now/jobs/trimmer-trainee-solon-ohio-5a62ffc01bfd?src=github) | Davey Tree | Solon, OH | ~$20-$25/hr typical at Davey Tree (Apprenticeship jobs) | 2026-12-20 |
 | [Trimmer Trainee / Columbus, Ohio](https://tradesjobs.now/jobs/trimmer-trainee-columbus-ohio-3f71e3c7dc02?src=github) | Davey Tree | Columbus, OH | ~$20-$25/hr typical at Davey Tree (Apprenticeship jobs) | 2026-12-20 |
 | [Master Automotive Technician / Mechanic / Up to $50/Hr & Weekends Off / Avon](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-up-to-50-hr-weekends-off-avon-f7fa2a5bd84f?src=github) | Christian Brothers Automotive | Avon, Ohio, United States | up to $50/hr | 2026-12-19 |
-| [Utilities Electrician- 2nd Shift](https://tradesjobs.now/jobs/utilities-electrician-2nd-shift-321a93920634?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-18 |
-| [Utilities Repair Technician - 2nd Shift](https://tradesjobs.now/jobs/utilities-repair-technician-2nd-shift-151441e98619?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-16 |
-| [Field Service Technician - Columbus, Ohio](https://tradesjobs.now/jobs/field-service-technician-columbus-ohio-85e30c0ea322?src=github) | CVS Health | Columbus, OH | $18.50-$35.29/hr | 2026-12-15 |
-| [Filler/Seamer Field Service Technician](https://tradesjobs.now/jobs/filler-seamer-field-service-technician-d558ba563e8d?src=github) | JBT Marel | US - Middletown, OH; Remote Ohio; Remote Wisconsin; Remote Indiana; Remote Illinois; Remote Missouri; Remote | $25-$38/hr | 2026-12-11 |
 
 ## Active Q1 2027 Apprenticeship Programs in Ohio (21)
 

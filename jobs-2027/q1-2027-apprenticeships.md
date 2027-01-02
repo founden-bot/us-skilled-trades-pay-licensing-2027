@@ -1,6 +1,6 @@
 # Q1 2027 US Skilled-Trades Apprenticeship & Program Catalog
 
-Updated **2027-01-02 00:55 UTC**. **306 verified US apprenticeship programs** active in Q1 2027 (**93** taking applications now with a closing deadline, **75** opening Jan-Mar 2027, and **138** open year-round or monthly).
+Updated **2027-01-02 15:26 UTC**. **306 verified US apprenticeship programs** active in Q1 2027 (**93** taking applications now with a closing deadline, **75** opening Jan-Mar 2027, and **138** open year-round or monthly).
 
 - Interactive Q1 2027 filterable catalog (by trade, state, window & first-year pay): [tradesjobs.now/apprenticeships/q1-2027](https://tradesjobs.now/apprenticeships/q1-2027?src=github)
 - Employer-paid apprenticeships for career changers (direct-apply): [tradesjobs.now/paid-apprenticeships](https://tradesjobs.now/paid-apprenticeships?src=github)

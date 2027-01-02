@@ -1,8 +1,8 @@
 # Open US HVAC Technician Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github). **2,921 open US roles** live on the board right now. US BLS May 2025 median: **$29.33/hr** (top 10%: **$45.78/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github). **2,955 open US roles** live on the board right now. US BLS May 2025 median: **$29.33/hr** (top 10%: **$45.78/hr**).
 
-- Browse all 2,921 open hvac technician roles: [tradesjobs.now/roles/hvac](https://tradesjobs.now/roles/hvac?src=github)
+- Browse all 2,955 open hvac technician roles: [tradesjobs.now/roles/hvac](https://tradesjobs.now/roles/hvac?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/hvac](https://tradesjobs.now/pay/hvac?src=github)
 - Licensing & exam requirements: [tradesjobs.now/licenses/hvac](https://tradesjobs.now/licenses/hvac?src=github)
 - Free practice test: [tradesjobs.now/practice-tests/epa-608-universal](https://tradesjobs.now/practice-tests/epa-608-universal?src=github)
@@ -16,7 +16,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [HVAC Journeyman](https://tradesjobs.now/jobs/hvac-journeyman-1b433551f4cc?src=github) | Daikin Applied | Lincoln, NE | $45.00/hr | 2026-12-17 |
 | [HVAC Journeyman](https://tradesjobs.now/jobs/hvac-journeyman-358cd265f7bf?src=github) | Tradesmen International | Salt Lake City, UT | $28-$32/hr | 2022-09-22 |
 | [Lead Residential Construction Tradesman](https://tradesjobs.now/jobs/lead-residential-construction-tradesman-9a7b615b65d1?src=github) | Dominion Properties | Baltimore, MD | $25/hr | 2026-11-20 |
-| [Commercial HVAC Journeyman - Union](https://tradesjobs.now/jobs/commercial-hvac-journeyman-union-e7a1bdd5965e?src=github) | Carrier | Austin, TX | $24.00-$48.00/hr | 2026-12-25 |
+| [Commercial HVAC Journeyman - Union](https://tradesjobs.now/jobs/commercial-hvac-journeyman-union-e7a1bdd5965e?src=github) | Carrier | Austin, TX | $24.00-$48.00/hr | 2026-12-24 |
 | [Journeyman HVAC](https://tradesjobs.now/jobs/journeyman-hvac-651be7f0148e?src=github) | Amentum | Lorton, VA | $49.12/hr | 2026-05-07 |
 | [HVAC Journeyman with License](https://tradesjobs.now/jobs/hvac-journeyman-with-license-949c83b73665?src=github) | CoolTech Solutions | London, KY | $20-$25/hr | 2026-02-24 |
 | [HVAC Journeyman Pipefitter](https://tradesjobs.now/jobs/hvac-journeyman-pipefitter-b24c977e736a?src=github) | Crete United | Washington, DC | $55/hr | 2026-12-18 |
@@ -34,6 +34,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Boiler Operator](https://tradesjobs.now/jobs/boiler-operator-eaabd0f3e12e?src=github) | Nestle | Batavia, OH | $37.50/hr | 2026-12-23 |
 | [HVAC/Trades Supervisor (Onsite Woburn, MA)](https://tradesjobs.now/jobs/hvac-trades-supervisor-onsite-woburn-ma-ee9291b7797d?src=github) | RTX | WOBURN-WB2 ~ 225 Presidential Way ~ GODDARD BLDG, MA | $86,800-$165,200/yr | 2026-12-23 |
 | [MAINTENANCE TECH, SR (HVAC/JOURNEYMAN)](https://tradesjobs.now/jobs/maintenance-tech-sr-hvac-journeyman-368076f65aa0?src=github) | Compass Group | Casper, WY | $30.00/hr to $35.00/hr | 2026-12-21 |
+| [HVAC Foreman](https://tradesjobs.now/jobs/hvac-foreman-8975fd333dbf?src=github) | R. T. Moore | Fort Myers, FL | $60,000/yr | 2026-12-29 |
 | [Master Automotive Technician / Mechanic / Up to $56/Hr & Air Conditioning / Bixby](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-up-to-56-hr-air-conditioning-bixby-894c5e28bc83?src=github) | Christian Brothers Automotive | Bixby, Oklahoma, United States | up to $56/hr | 2026-12-29 |
 | [Commercial HVAC/R & Mechanical Systems Technician, Maritime](https://tradesjobs.now/jobs/commercial-hvac-r-mechanical-systems-technician-maritime-ba49c50e41dc?src=github) | Anduril Industries | Santa Ana, California, United States | $53.85-$71.64/hr | 2026-06-25 |
 | [Utility Mechanic - Boiler Operator 5PM to 5AM](https://tradesjobs.now/jobs/utility-mechanic-boiler-operator-5pm-to-5am-80da071ec6ec?src=github) | Kraft Heinz | Beaver Dam, WI | $32.25/hr | 2026-09-15 |
@@ -44,10 +45,9 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Powerhouse Boiler Operator](https://tradesjobs.now/jobs/powerhouse-boiler-operator-dc6a5b2a9994?src=github) | Bridgestone Americas | Des Moines | $41.69/hr | 2026-12-02 |
 | [Fac Oper. Svcs Hiring Event- Area Mech HVAC Refrigeration Tech-1/19/27](https://tradesjobs.now/jobs/fac-oper-svcs-hiring-event-area-mech-hvac-refrigeration-tech-1-19-27-0dc40e1b5ecb?src=github) | Disney | Lake Buena Vista, FL; Orlando, FL | $29.59/hr | 2026-12-20 |
 | [Boiler/Refrigeration Operator](https://tradesjobs.now/jobs/boiler-refrigeration-operator-74c1f53df377?src=github) | Lamb Weston | Twin Falls, ID, USA (Plant) | $35.22/hr | 2026-11-18 |
-| [RV Service Technician](https://tradesjobs.now/jobs/rv-service-technician-269aa3a218ef?src=github) | Blue Compass RV South Raleigh | Benson, NC | $30-$40/hr | 2026-10-16 |
-| [HVAC Field Service Lead](https://tradesjobs.now/jobs/hvac-field-service-lead-5219bc4f7174?src=github) | Quarry Hills Plumbing & HVAC Inc | Mansfield, MA | ~$30-$50/hr typical at Quarry Hills Plumbing & HVAC Inc (HVAC jobs) | 2026-09-02 |
-| [HVAC Data Center Chiller Technician -Serviceman - Oklaunion /Vernon/ Wichita Falls TX - Union](https://tradesjobs.now/jobs/hvac-data-center-chiller-technician-serviceman-oklaunion-vernon-wichita-falls-5572fc581447?src=github) | Carrier | Remote City, TX; Oklahoma +2 more | $24.00-$48.00/hr | 2027-01-02 |
+| [Industrial Refrigeration Maintenance- Sanford, N.C](https://tradesjobs.now/jobs/industrial-refrigeration-maintenance-sanford-n-c-695f30b0b02f?src=github) | Tyson Foods | Mexican Original Sanford Plant - Sanford, NC | $26.30-$37.60/hr | 2027-01-01 |
+| [Refrigeration Technician 3S - Cumming, GA.](https://tradesjobs.now/jobs/refrigeration-technician-3s-cumming-ga-f3c26b3d3296?src=github) | Tyson Foods | Cumming Plant - Cumming, GA | $23.65-$33.75/hr | 2027-01-01 |
 
-Looking for a specific state or city? Filter all 2,921 openings on [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 2,955 openings on [TradesJobs.Now](https://tradesjobs.now/roles/hvac?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

@@ -1,8 +1,8 @@
 # Open US Welder & Fabricator Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/welding?src=github). **1,788 open US roles** live on the board right now. US BLS May 2025 median: **$25.84/hr** (top 10%: **$37.28/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/welding?src=github). **1,785 open US roles** live on the board right now. US BLS May 2025 median: **$25.84/hr** (top 10%: **$37.28/hr**).
 
-- Browse all 1,788 open welder & fabricator roles: [tradesjobs.now/roles/welding](https://tradesjobs.now/roles/welding?src=github)
+- Browse all 1,785 open welder & fabricator roles: [tradesjobs.now/roles/welding](https://tradesjobs.now/roles/welding?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/welding](https://tradesjobs.now/pay/welding?src=github)
 - Licensing & exam requirements: [tradesjobs.now/licenses/welding](https://tradesjobs.now/licenses/welding?src=github)
 - Free practice test: [tradesjobs.now/practice-tests/aws-welding](https://tradesjobs.now/practice-tests/aws-welding?src=github)
@@ -42,12 +42,12 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Optics Fabricator 5](https://tradesjobs.now/jobs/optics-fabricator-5-60f2a3789e15?src=github) | MKS Instruments | Irvine, CA | $26.51-$44.18/hr | 2026-10-22 |
 | [Welder 1st Class-Bremerton](https://tradesjobs.now/jobs/welder-1st-class-bremerton-26af4cd781af?src=github) | General Dynamics NASSCO | Bremerton, WA | $29.61-$38.87/hr | 2026-12-20 |
 | [Pipe Welder](https://tradesjobs.now/jobs/pipe-welder-659d7abe7f82?src=github) | Freedom Waterworks | Houston, TX | $18-$21/hr | 2026-10-30 |
-| [Optical Fabrication Technician I - 1st Shift (Onsite)](https://tradesjobs.now/jobs/optical-fabrication-technician-i-1st-shift-onsite-22f710836967?src=github) | RTX | CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER, CA | $42,000-$68,869/yr | 2026-12-02 |
-| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-02 |
 | [Plant Welder & Maintenance](https://tradesjobs.now/jobs/plant-welder-maintenance-53fac2e2f71d?src=github) | CRH | Bridgeport, WV | ~$25-$35/hr typical at CRH (Welding jobs) | 2027-01-01 |
+| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-01 |
 | [CERTIFIED WELDING INSPECTOR](https://tradesjobs.now/jobs/certified-welding-inspector-103a0923b7df?src=github) | Anderson Dahlen | Ramsey, MN | $28-$38/hr | 2026-12-31 |
 | [Production Welder - Day Shift](https://tradesjobs.now/jobs/production-welder-day-shift-c4df9bd4b4ba?src=github) | STERIS | Montgomery, AL | $19.52-$25.26/hr | 2026-12-31 |
+| [Fabricator 1 (Union) - 1st Shift - Metal](https://tradesjobs.now/jobs/fabricator-1-union-1st-shift-metal-5cd15005d091?src=github) | JE Dunn Construction | Kansas City, MO | $24.25/hr | 2026-12-31 |
 
-Looking for a specific state or city? Filter all 1,788 openings on [TradesJobs.Now](https://tradesjobs.now/roles/welding?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 1,785 openings on [TradesJobs.Now](https://tradesjobs.now/roles/welding?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

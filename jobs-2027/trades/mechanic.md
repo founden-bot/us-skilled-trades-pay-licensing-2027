@@ -1,8 +1,8 @@
 # Open US Diesel & Auto Mechanic Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github). **19,285 open US roles** live on the board right now. US BLS May 2025 median: **$29.70/hr** (top 10%: **$42.66/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github). **19,224 open US roles** live on the board right now. US BLS May 2025 median: **$29.70/hr** (top 10%: **$42.66/hr**).
 
-- Browse all 19,285 open diesel & auto mechanic roles: [tradesjobs.now/roles/mechanic](https://tradesjobs.now/roles/mechanic?src=github)
+- Browse all 19,224 open diesel & auto mechanic roles: [tradesjobs.now/roles/mechanic](https://tradesjobs.now/roles/mechanic?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/mechanic](https://tradesjobs.now/pay/mechanic?src=github)
 - Licensing & exam requirements: [tradesjobs.now/licenses/mechanic](https://tradesjobs.now/licenses/mechanic?src=github)
 - Free practice test: [tradesjobs.now/practice-tests/ase-diesel](https://tradesjobs.now/practice-tests/ase-diesel?src=github)
@@ -12,6 +12,8 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
+| [Field Technician](https://tradesjobs.now/jobs/field-technician-dea6fbf5994a?src=github) | AEP | San Angelo, TX | $63,496.00-$79,369.00/yr | 2027-01-02 |
+| [Automotive Mechanics](https://tradesjobs.now/jobs/automotive-mechanics-5bb6cca08d07?src=github) | Mavis Tire | Oak Ridge, NC | $40,000-$80,000/yr | 2026-12-31 |
 | [Heavy Equipment Mechanic Inspector (OGM)](https://tradesjobs.now/jobs/heavy-equipment-mechanic-inspector-ogm-08ca67b6962f?src=github) | Amentum | Fort Polk, LA | $35.06/hr | 2026-12-18 |
 | [Automotive Service Technician](https://tradesjobs.now/jobs/automotive-service-technician-2ce5802e042d?src=github) | Mercedes-Benz of North Palm Beach | North Palm Beach, FL | $55,000-$150,000/yr | 2026-09-29 |
 | [Mercedes-Benz Journeyman Technician](https://tradesjobs.now/jobs/mercedes-benz-journeyman-technician-d67b753e1820?src=github) | MERCEDES BENZ OF ORLAND PARK | Orland Park, IL | $47.70/hr | 2026-12-03 |
@@ -36,18 +38,16 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Automotive Shop Foreman](https://tradesjobs.now/jobs/automotive-shop-foreman-c04c763137f7?src=github) | Sonic Automotive | Centennial, CO, United States | $65/hr | 2026-12-09 |
 | [Mercedes-Benz Service Technician](https://tradesjobs.now/jobs/mercedes-benz-service-technician-eecfbe16ed43?src=github) | Serra Auto Campus | Okemos, MI | $35-$55/hr | 2025-07-10 |
 | [Automotive Technician - Mercedes-Benz](https://tradesjobs.now/jobs/automotive-technician-mercedes-benz-23d46ad5e96f?src=github) | Mercedes-Benz of Rochester | Rochester, MN | $35-$55/hr | 2026-12-14 |
-| [Automotive State Safety & Emissions Inspector](https://tradesjobs.now/jobs/automotive-state-safety-emissions-inspector-c056ec59aca6?src=github) | Valvoline Instant Oil Change | Hollins, VA | $28.00-$45.00/hr | 2026-10-20 |
-| [Lift Truck Operater](https://tradesjobs.now/jobs/lift-truck-operater-3ba64067b283?src=github) | Ryder | Pleasant Prairie, WI | $21.50/hr | 2027-01-01 |
 | [Mechanic Maint ME01-ME06 RVI Scranton Truck Shop Sun-Wed Nights](https://tradesjobs.now/jobs/mechanic-maint-me01-me06-rvi-scranton-truck-shop-sun-wed-nights-31ed741823d4?src=github) | Tyson Foods | RVI-Scranton - Scranton, AR | $21.75-$30.30/hr | 2027-01-01 |
 | [Jennie-O Turkey Store LP - Live Haul Mechanic 3 - Barron, WI](https://tradesjobs.now/jobs/jennie-o-turkey-store-lp-live-haul-mechanic-3-barron-wi-9b0fa0a2f307?src=github) | Hormel Foods | Barron, WI | $28.00-$39.25/hr | 2027-01-01 |
-| [Mechanic - Senior](https://tradesjobs.now/jobs/mechanic-senior-d531b455ebef?src=github) | ONEOK | Watford City, ND | $84,000.00-$126,000.00/yr | 2027-01-01 |
 | [Commercial Tire Service Technician - Ogden #504](https://tradesjobs.now/jobs/commercial-tire-service-technician-ogden-504-cd238a1cb5dd?src=github) | Les Schwab Tire Centers | Ogden, UT | $14.85-$24.50/hr | 2027-01-01 |
-| [Field Service Tech III(Windows/Doors)(Columbia SC)](https://tradesjobs.now/jobs/field-service-tech-iii-windows-doors-columbia-sc-26cd7f17eada?src=github) | MITER Brands | Remote EEs, SC | $25-$35/hr | 2027-01-01 |
 | [Commercial Tire Service Technician - Winnemucca #955](https://tradesjobs.now/jobs/commercial-tire-service-technician-winnemucca-955-a1103c1f3203?src=github) | Les Schwab Tire Centers | Winnemucca, NV | ~$20-$30/hr typical at Les Schwab Tire Centers (Mechanic jobs) | 2027-01-01 |
 | [Brake & Alignment Technician - Reno Kietzke #951](https://tradesjobs.now/jobs/brake-alignment-technician-reno-kietzke-951-2aa202c0782f?src=github) | Les Schwab Tire Centers | Reno, NV | ~$20-$30/hr typical at Les Schwab Tire Centers (Mechanic jobs) | 2027-01-01 |
-| [Mobile Service Technician](https://tradesjobs.now/jobs/mobile-service-technician-e6c84f8ac7b5?src=github) | J.B. Hunt | Stockton, CA | $27.05-$40.56/hr | 2027-01-01 |
 | [Commercial Tire Service Technician - Idaho Falls East #112](https://tradesjobs.now/jobs/commercial-tire-service-technician-idaho-falls-east-112-deeeee38b580?src=github) | Les Schwab Tire Centers | Idaho Falls, ID | $14.85-$24.50/hr | 2027-01-01 |
+| [Brake & Alignment Technician - Winnemucca #955](https://tradesjobs.now/jobs/brake-alignment-technician-winnemucca-955-99761822c226?src=github) | Les Schwab Tire Centers | Winnemucca, NV | ~$20-$30/hr typical at Les Schwab Tire Centers (Mechanic jobs) | 2027-01-01 |
+| [Field Service Technician North Carolina](https://tradesjobs.now/jobs/field-service-technician-north-carolina-7976dc722ff6?src=github) | Timken | Kinston, NC | See posting | 2026-12-20 |
+| [Mercedes Benz Service Technician](https://tradesjobs.now/jobs/mercedes-benz-service-technician-2d83df801db1?src=github) | Mercedes Benz of Myrtle Beach | Myrtle Beach, SC | See posting | 2026-11-09 |
 
-Looking for a specific state or city? Filter all 19,285 openings on [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 19,224 openings on [TradesJobs.Now](https://tradesjobs.now/roles/mechanic?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Virginia (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/virginia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Virginia**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/virginia?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Virginia**.
 
 - All open trades jobs in Virginia: [tradesjobs.now/states/virginia](https://tradesjobs.now/states/virginia?src=github)
 - Compare Virginia pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,6 +11,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
+| [Window and Door Carpenter - W2, Benefits](https://tradesjobs.now/jobs/window-and-door-carpenter-w2-benefits-cbbfdf4a447a?src=github) | West Shore Home | Petersburg, VA | $20-$23/hr | 2027-01-02 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-c21a4837584e?src=github) | Boar's Head | Petersburg, VA | $37.10-$41.10/hr | 2026-04-07 |
 | [Licensed Electrician](https://tradesjobs.now/jobs/licensed-electrician-261d66d00921?src=github) | Helix Electric | Woodford, VA | $40-$50/hr | 2026-12-29 |
 | [Commercial Electrician](https://tradesjobs.now/jobs/commercial-electrician-b1f4968b1e4e?src=github) | ITAC | Chester, VA | $28.00-$32.00/hr | 2026-09-21 |
@@ -21,7 +22,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Welder - Bridge Structure Certified-$25-$50/hr](https://tradesjobs.now/jobs/welder-bridge-structure-certified-25-50-hr-6c3d8c7bfb3d?src=github) | Curtis Contracting | West Point, VA | From $25.00-$50.00/hr | 2025-10-08 |
 | [WELDER/STRUCTURE EXPERIENCED - 10+ YEARS REQUIRED](https://tradesjobs.now/jobs/welder-structure-experienced-10-years-required-dc6b23c51723?src=github) | HII | Newport News, VA | $83,491.20-$85,196.80/yr | 2026-12-21 |
 | [(Marine Welder) Mastertradesperson 3- 29380](https://tradesjobs.now/jobs/marine-welder-mastertradesperson-3-29380-3a2732a103ef?src=github) | HII (Huntington Ingalls) | Chesapeake, VA, Virg | $44,808.00-$55,000.00/yr | 2026-12-16 |
-| [Automotive State Safety & Emissions Inspector](https://tradesjobs.now/jobs/automotive-state-safety-emissions-inspector-c056ec59aca6?src=github) | Valvoline Instant Oil Change | Hollins, VA | $28.00-$45.00/hr | 2026-10-20 |
+| [TIG Welder - (MTP 4 - 31653)](https://tradesjobs.now/jobs/tig-welder-mtp-4-31653-c2955c8da502?src=github) | HII (Huntington Ingalls) | Newport News, VA | $54,127.00-$90,688.00/yr | 2026-12-31 |
 | [Bridge Maintenance Foreman $72,800-$104,000](https://tradesjobs.now/jobs/bridge-maintenance-foreman-72-800-104-000-d5ba4c9a9bdb?src=github) | Curtis Contracting | Richmond, VA | From $72,800-$104,000/yr | 2026-06-09 |
 | [Groundman](https://tradesjobs.now/jobs/groundman-c9fe2c76c81a?src=github) | CRH | Bluefield, VA | $19.00/hr | 2027-01-01 |
 | [Heavy Equipment Operator](https://tradesjobs.now/jobs/heavy-equipment-operator-70b35b4affb6?src=github) | Rogers Group | Staunton, VA | $21.00/hr | 2026-12-13 |
@@ -35,7 +36,6 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Aircraft Mechanic I, Egress](https://tradesjobs.now/jobs/aircraft-mechanic-i-egress-c9fe8dc04d07?src=github) | Amentum | Virginia Beach, VA | $38.70/hr | 2026-12-28 |
 | [Construction Helper - Paid Training!](https://tradesjobs.now/jobs/construction-helper-paid-training-fa3c46c65629?src=github) | West Shore Home | Virginia Beach, VA | $17-$20/hr | 2026-12-26 |
 | [Residential Electrician](https://tradesjobs.now/jobs/residential-electrician-331b5b9d2bfc?src=github) | Mr. Electric | Virginia Beach, VA | $29-$41/hr | 2026-12-24 |
-| [Electronic Technician - Level 2 or Level 3](https://tradesjobs.now/jobs/electronic-technician-level-2-or-level-3-2a16471fccaf?src=github) | Northrop Grumman | United States-Virginia-Dulles | $57,700.00-$96,200.00/yr | 2026-12-23 |
 
 ## Active Q1 2027 Apprenticeship Programs in Virginia (2)
 

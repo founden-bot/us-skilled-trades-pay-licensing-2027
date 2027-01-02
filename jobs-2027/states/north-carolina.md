@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in North Carolina (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/north-carolina?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **North Carolina**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/north-carolina?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **North Carolina**.
 
 - All open trades jobs in North Carolina: [tradesjobs.now/states/north-carolina](https://tradesjobs.now/states/north-carolina?src=github)
 - Compare North Carolina pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -15,15 +15,15 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [HVAC O&M Mechanical Journeyman](https://tradesjobs.now/jobs/hvac-o-m-mechanical-journeyman-7ff2dc15be4d?src=github) | Johnson Controls | High Point, NC | $39.23/hr | 2026-12-28 |
 | [Journeyman HVAC/Sheet Metal Mechanic](https://tradesjobs.now/jobs/journeyman-hvac-sheet-metal-mechanic-4e3a02f3da10?src=github) | CCS Construction Staffing | Arden, NC | ~$30-$60/hr typical at CCS Construction Staffing (HVAC jobs) | 2026-08-26 |
 | [Content Creator / Lead Generation Specialist (HVAC, Plumbing, Electrical)](https://tradesjobs.now/jobs/content-creator-lead-generation-specialist-hvac-plumbing-electrical-734482dd63b2?src=github) | TSG LLC | Wilson, NC | $45,000-$65,000/yr | 2026-04-16 |
-| [RV Service Technician](https://tradesjobs.now/jobs/rv-service-technician-269aa3a218ef?src=github) | Blue Compass RV South Raleigh | Benson, NC | $30-$40/hr | 2026-10-16 |
 | [Industrial Refrigeration Maintenance- Sanford, N.C](https://tradesjobs.now/jobs/industrial-refrigeration-maintenance-sanford-n-c-695f30b0b02f?src=github) | Tyson Foods | Mexican Original Sanford Plant - Sanford, NC | $26.30-$37.60/hr | 2027-01-01 |
 | [Plumbing Foreman](https://tradesjobs.now/jobs/plumbing-foreman-1ec9078a5912?src=github) | Crete United | Raleigh, NC | $33-$42/hr | 2026-10-05 |
+| [Plumber I](https://tradesjobs.now/jobs/plumber-i-9b64a49fb062?src=github) | R. T. Moore | Monroe, NC | $18-$26/hr | 2026-12-31 |
 | [Welder : PTO, Benefits Day 1](https://tradesjobs.now/jobs/welder-pto-benefits-day-1-6d28dd10ffc0?src=github) | WM | Winston Salem, NC | ~$25-$30/hr typical at WM (Welding jobs) | 2026-12-03 |
+| [Automotive Mechanics](https://tradesjobs.now/jobs/automotive-mechanics-5bb6cca08d07?src=github) | Mavis Tire | Oak Ridge, NC | $40,000-$80,000/yr | 2026-12-31 |
 | [Maintenance Technician I 1st Shift](https://tradesjobs.now/jobs/maintenance-technician-i-1st-shift-9b3dd7bc5961?src=github) | Volvo Group | Grover, NC | $24.00-$27.00/hr | 2026-12-20 |
 | [Maintenance Supervisor (1st Shift)](https://tradesjobs.now/jobs/maintenance-supervisor-1st-shift-61b04f241a26?src=github) | Nestle | Eden, NC | $84,885.30-$127,156.00/yr | 2026-12-23 |
 | [Senior Construction Worker (Street Maintenance)](https://tradesjobs.now/jobs/senior-construction-worker-street-maintenance-516da9b7e7c5?src=github) | City of Greenville | Greenville, NC | $53372.80/yr | 2026-09-02 |
-| [Maintenance Technician II](https://tradesjobs.now/jobs/maintenance-technician-ii-8460ccc4840c?src=github) | Carrier | Charlotte, NC | $24-$48/hr | 2027-01-02 |
-| [Maintenance Technician II](https://tradesjobs.now/jobs/maintenance-technician-ii-6714a93e7b85?src=github) | Carrier | Charlotte, NC | $24.00-$48.00/hr | 2027-01-02 |
+| [Maintenance Technician II](https://tradesjobs.now/jobs/maintenance-technician-ii-8460ccc4840c?src=github) | Carrier | Charlotte, NC | $24-$48/hr | 2027-01-01 |
 | [Heavy Equipment Operator](https://tradesjobs.now/jobs/heavy-equipment-operator-aa49f138f145?src=github) | Royal Electric Co. | Charlotte, NC | $25.00-$30.00/hr | 2026-12-28 |
 | [Automotive Technician / Mechanic / Up To $45/HR & Climate-Controlled Shop / Southport](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-45-hr-climate-controlled-shop-southport-8176e1df423d?src=github) | Christian Brothers Automotive | Bolivia, North Carolina, United States | up to $45/hr | 2026-12-29 |
 | [Automotive A-Technician / Mechanic / Weekends Off / Robinhood](https://tradesjobs.now/jobs/automotive-a-technician-mechanic-weekends-off-robinhood-a157476bf9c2?src=github) | Christian Brothers Automotive | Winston-Salem, North Carolina, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |

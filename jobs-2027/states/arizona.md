@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Arizona (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/arizona?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Arizona**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/arizona?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Arizona**.
 
 - All open trades jobs in Arizona: [tradesjobs.now/states/arizona](https://tradesjobs.now/states/arizona?src=github)
 - Compare Arizona pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -27,11 +27,11 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Automotive Technician / Mechanic / Fully Climate Controlled Bays & Weekends Off / Buckeye](https://tradesjobs.now/jobs/automotive-technician-mechanic-fully-climate-controlled-bays-weekends-off-155b6d996fe3?src=github) | Christian Brothers Automotive | Buckeye, Arizona, United States | $35-$55/hr | 2026-12-29 |
 | [Automotive Diesel Technician / Mechanic / Climate Controlled Bays & Weekends Off / Buckeye](https://tradesjobs.now/jobs/automotive-diesel-technician-mechanic-climate-controlled-bays-weekends-off-195bf65ddcf8?src=github) | Christian Brothers Automotive | Buckeye, Arizona, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
 | [Automotive Technician / Mechanic / Full AC Shop & Weekends Off / Lake Pleasant](https://tradesjobs.now/jobs/automotive-technician-mechanic-full-ac-shop-weekends-off-lake-pleasant-f418f7108fa8?src=github) | Christian Brothers Automotive | Peoria, Arizona, United States | up to $30/hr | 2026-12-29 |
-| [Associate Field Service Technician (H)](https://tradesjobs.now/jobs/associate-field-service-technician-h-a9983045da18?src=github) | Munters | Remote - Arizona (MUS) | $30.14-$39.16/hr | 2026-12-18 |
 | [Electronic Integrated Systems Mechanic (EEC) - Journeyman](https://tradesjobs.now/jobs/electronic-integrated-systems-mechanic-eec-journeyman-70f3256cb395?src=github) | Western Area Power Administration | Bullhead City, Arizona + 34 location(s) | $65.61-$92.06/hr | 2026-12-18 |
 | [Electronic Integrated Systems Mechanic (EEC) - Craftsman in Training](https://tradesjobs.now/jobs/electronic-integrated-systems-mechanic-eec-craftsman-in-training-8c4bc65f3594?src=github) | Western Area Power Administration | Bullhead City, Arizona + 31 location(s) | $58.03-$93.50/hr | 2026-12-18 |
 | [Electronic Integrated Systems Mechanic (EEC) - Apprentice](https://tradesjobs.now/jobs/electronic-integrated-systems-mechanic-eec-apprentice-272b53835b72?src=github) | Western Area Power Administration | Coolidge, Arizona + 32 location(s) | $41.91-$91.10/hr | 2026-12-18 |
 | [Automotive Technician / Mechanic / Up to $65/hr* & Closed on Weekends / Ahwatukee](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-65-hr-closed-on-weekends-ahwatukee-a632d2bc29b7?src=github) | Christian Brothers Automotive | Phoenix, Arizona, United States | up to $65/hr | 2026-12-17 |
+| [Associate Field Service Technician (H)](https://tradesjobs.now/jobs/associate-field-service-technician-h-a9983045da18?src=github) | Munters | Remote - Arizona (MUS) | $30.14-$39.16/hr | 2026-12-17 |
 | [EV Charging Field Service Technician](https://tradesjobs.now/jobs/ev-charging-field-service-technician-6a36146eca18?src=github) | Pearce Services | Phoenix, Arizona,, United States | $30-$42/hr | 2026-12-16 |
 | [Building Maintenance](https://tradesjobs.now/jobs/building-maintenance-389653cd2616?src=github) | DHL | Arizona | $22.55/hr | 2026-12-16 |
 | [OSP Maintenance Technician II](https://tradesjobs.now/jobs/osp-maintenance-technician-ii-ecefe81f7ddf?src=github) | GFiber | Mesa, Arizona, United States | $31-$37/hr | 2026-12-15 |

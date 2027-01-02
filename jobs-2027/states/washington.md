@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Washington (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/washington?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Washington**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/washington?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Washington**.
 
 - All open trades jobs in Washington: [tradesjobs.now/states/washington](https://tradesjobs.now/states/washington?src=github)
 - Compare Washington pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -18,8 +18,6 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [WELDER](https://tradesjobs.now/jobs/welder-05a909b11cea?src=github) | WEG Transformers USA | Washington, MO | $24.97-$26.51/hr | 2026-12-11 |
 | [Production Welder - Night Shift **Earn up to $50/hr**](https://tradesjobs.now/jobs/production-welder-night-shift-earn-up-to-50-hr-4944a6f56b33?src=github) | Crest Industries | Washington Court House, Ohio | $33.50-$50/hr | 2024-03-21 |
 | [Welder 1st Class-Bremerton](https://tradesjobs.now/jobs/welder-1st-class-bremerton-26af4cd781af?src=github) | General Dynamics NASSCO | Bremerton, WA | $29.61-$38.87/hr | 2026-12-20 |
-| [Trailer Mechanic](https://tradesjobs.now/jobs/trailer-mechanic-e0a3bc37325f?src=github) | J.B. Hunt | Sumner, WA | $25.19-$35.98/hr | 2027-01-01 |
-| [Commercial Tire Service Technician - Edmonds #390](https://tradesjobs.now/jobs/commercial-tire-service-technician-edmonds-390-9fcc05fa87aa?src=github) | Les Schwab Tire Centers | Edmonds, WA | $16.50-$28.00/hr | 2027-01-01 |
 | [Industrial Maintenance Tech - Benefits Day 1 & Weekly Pay](https://tradesjobs.now/jobs/industrial-maintenance-tech-benefits-day-1-weekly-pay-93a617507e55?src=github) | WM | Tacoma, WA | $41.08/hr | 2026-12-09 |
 | [Engineering / Maintenance Supervisor](https://tradesjobs.now/jobs/engineering-maintenance-supervisor-6ab69ef8a24a?src=github) | HEI Hotels & Resorts | Beacon Hotel and Corporate Quarters - Washington, D.C. | $32.00/hr | 2026-12-31 |
 | [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-5beba2ff93bd?src=github) | Bozzuto | Washington, DC +2 more | $50,000-$52,000/yr | 2026-12-31 |
@@ -36,6 +34,8 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [CARMEN JOURNEYMEN - 90419610 - Washington](https://tradesjobs.now/jobs/carmen-journeymen-90419610-washington-d0f5393cd29e?src=github) | Amtrak | Washington, DC | $30.95-$41.26/hr | 2026-12-23 |
 | [Chief Engineer](https://tradesjobs.now/jobs/chief-engineer-50e52ca785d2?src=github) | Ameresco | Washington - NRL, DC | $37.02-$53.61/hr | 2026-12-23 |
 | [Parks Maintenance- Seasonal](https://tradesjobs.now/jobs/parks-maintenance-seasonal-6400ac5fc8c0?src=github) | Ozaukee County | Port Washington, WI | $14.99-$17.07/hr | 2026-12-23 |
+| [Maintenance Technician](https://tradesjobs.now/jobs/maintenance-technician-ad744e91d5e3?src=github) | Pratum Companies | Washington, DC | ~$20-$40/hr typical at Pratum Companies (Maintenance jobs) | 2026-12-23 |
+| [POWDER COAT PAINTER -- SPECIALITY TRANSFORMERS (3rd Shift)](https://tradesjobs.now/jobs/powder-coat-painter-speciality-transformers-3rd-shift-ada22b4255dd?src=github) | WEG Transformers USA | Washington, MO | $24.14-$25.65/hr | 2026-12-22 |
 
 ## Active Q1 2027 Apprenticeship Programs in Washington (6)
 

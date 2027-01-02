@@ -1,14 +1,14 @@
 # US Skilled Trades Jobs 2027 (Live Auto-Updating Directory)
 
-Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=github), tracking **50,689 open US skilled-trades jobs** read directly from employers' career pages across all 50 states.
+Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=github), tracking **50,875 open US skilled-trades jobs** read directly from employers' career pages across all 50 states.
 
-**Last refreshed:** `2027-01-02 00:55 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
+**Last refreshed:** `2027-01-02 15:26 UTC` · **Live API:** `GET https://tradesjobs.now/api/v1/jobs` · **MCP Server:** `https://tradesjobs.now/api/mcp` ([docs](https://tradesjobs.now/mcp-server?src=github))
 
 ## Quick Links for Workers & AI Assistants
 
-- **Live Job Board (50,689 open roles):** [tradesjobs.now](https://tradesjobs.now/?src=github)
+- **Live Job Board (50,875 open roles):** [tradesjobs.now](https://tradesjobs.now/?src=github)
 - **Q1 2027 Apprenticeship Program Catalog (306 verified programs):** [q1-2027-apprenticeships.md](q1-2027-apprenticeships.md) · [Interactive Catalog](https://tradesjobs.now/apprenticeships/q1-2027?src=github)
-- **Jobs for New Graduates and Newly Licensed Workers (111 openings, each with the employer's own sentence):** [new-graduates.md](new-graduates.md) · [Nearest to your ZIP code](https://tradesjobs.now/trades-jobs-for-new-graduates?utm_source=github&utm_medium=open-data&utm_campaign=new-graduates)
+- **Jobs for New Graduates and Newly Licensed Workers (72 openings, each with the employer's own sentence):** [new-graduates.md](new-graduates.md) · [Nearest to your ZIP code](https://tradesjobs.now/trades-jobs-for-new-graduates?utm_source=github&utm_medium=open-data&utm_campaign=new-graduates)
 - **Employer-Paid Apprenticeships (Career Changers):** [tradesjobs.now/paid-apprenticeships](https://tradesjobs.now/paid-apprenticeships?src=github)
 - **50-State Pay, Union Scale & Licensing Comparator:** [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
 - **Free Trade Exam Practice Tests & Timed Mocks:** [tradesjobs.now/practice-tests](https://tradesjobs.now/practice-tests?src=github)
@@ -19,15 +19,15 @@ Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=githu
 
 | Trade | Open US Jobs | BLS May 2025 Median | GitHub List | Live Board & Guides |
 | --- | ---: | ---: | --- | --- |
-| **Electrician** | 4,274 | $30.38/hr | [trades/electrician.md](trades/electrician.md) | [Jobs](https://tradesjobs.now/roles/electrician?src=github) · [Pay](https://tradesjobs.now/pay/electrician?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-electrician?src=github) |
-| **HVAC Technician** | 2,921 | $29.33/hr | [trades/hvac.md](trades/hvac.md) | [Jobs](https://tradesjobs.now/roles/hvac?src=github) · [Pay](https://tradesjobs.now/pay/hvac?src=github) · [Practice](https://tradesjobs.now/practice-tests/epa-608-universal?src=github) |
-| **Plumber & Pipefitter** | 1,319 | $30.67/hr | [trades/plumbing.md](trades/plumbing.md) | [Jobs](https://tradesjobs.now/roles/plumbing?src=github) · [Pay](https://tradesjobs.now/pay/plumbing?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-plumber?src=github) |
-| **Welder & Fabricator** | 1,788 | $25.84/hr | [trades/welding.md](trades/welding.md) | [Jobs](https://tradesjobs.now/roles/welding?src=github) · [Pay](https://tradesjobs.now/pay/welding?src=github) · [Practice](https://tradesjobs.now/practice-tests/aws-welding?src=github) |
-| **Diesel & Auto Mechanic** | 19,285 | $29.70/hr | [trades/mechanic.md](trades/mechanic.md) | [Jobs](https://tradesjobs.now/roles/mechanic?src=github) · [Pay](https://tradesjobs.now/pay/mechanic?src=github) · [Practice](https://tradesjobs.now/practice-tests/ase-diesel?src=github) |
-| **Industrial Maintenance** | 12,000 | $31.02/hr | [trades/maintenance.md](trades/maintenance.md) | [Jobs](https://tradesjobs.now/roles/maintenance?src=github) · [Pay](https://tradesjobs.now/pay/maintenance?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
-| **Lineworker & Utility** | 363 | $45.83/hr | [trades/lineworker.md](trades/lineworker.md) | [Jobs](https://tradesjobs.now/roles/lineworker?src=github) · [Pay](https://tradesjobs.now/pay/lineworker?src=github) · [Practice](https://tradesjobs.now/practice-tests/lineman-njatc-aptitude?src=github) |
-| **Construction Trades** | 5,622 | $29.12/hr | [trades/construction-trades.md](trades/construction-trades.md) | [Jobs](https://tradesjobs.now/roles/construction-trades?src=github) · [Pay](https://tradesjobs.now/pay/construction-trades?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
-| **Paid Apprenticeships** | 2,611 | $20.51/hr | [trades/apprenticeship.md](trades/apprenticeship.md) | [Jobs](https://tradesjobs.now/roles/apprenticeship?src=github) · [Pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github) · [Practice](https://tradesjobs.now/practice-tests/electrical-aptitude-test?src=github) |
+| **Electrician** | 4,356 | $30.38/hr | [trades/electrician.md](trades/electrician.md) | [Jobs](https://tradesjobs.now/roles/electrician?src=github) · [Pay](https://tradesjobs.now/pay/electrician?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-electrician?src=github) |
+| **HVAC Technician** | 2,955 | $29.33/hr | [trades/hvac.md](trades/hvac.md) | [Jobs](https://tradesjobs.now/roles/hvac?src=github) · [Pay](https://tradesjobs.now/pay/hvac?src=github) · [Practice](https://tradesjobs.now/practice-tests/epa-608-universal?src=github) |
+| **Plumber & Pipefitter** | 1,335 | $30.67/hr | [trades/plumbing.md](trades/plumbing.md) | [Jobs](https://tradesjobs.now/roles/plumbing?src=github) · [Pay](https://tradesjobs.now/pay/plumbing?src=github) · [Practice](https://tradesjobs.now/practice-tests/journeyman-plumber?src=github) |
+| **Welder & Fabricator** | 1,785 | $25.84/hr | [trades/welding.md](trades/welding.md) | [Jobs](https://tradesjobs.now/roles/welding?src=github) · [Pay](https://tradesjobs.now/pay/welding?src=github) · [Practice](https://tradesjobs.now/practice-tests/aws-welding?src=github) |
+| **Diesel & Auto Mechanic** | 19,224 | $29.70/hr | [trades/mechanic.md](trades/mechanic.md) | [Jobs](https://tradesjobs.now/roles/mechanic?src=github) · [Pay](https://tradesjobs.now/pay/mechanic?src=github) · [Practice](https://tradesjobs.now/practice-tests/ase-diesel?src=github) |
+| **Industrial Maintenance** | 12,049 | $31.02/hr | [trades/maintenance.md](trades/maintenance.md) | [Jobs](https://tradesjobs.now/roles/maintenance?src=github) · [Pay](https://tradesjobs.now/pay/maintenance?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
+| **Lineworker & Utility** | 394 | $45.83/hr | [trades/lineworker.md](trades/lineworker.md) | [Jobs](https://tradesjobs.now/roles/lineworker?src=github) · [Pay](https://tradesjobs.now/pay/lineworker?src=github) · [Practice](https://tradesjobs.now/practice-tests/lineman-njatc-aptitude?src=github) |
+| **Construction Trades** | 5,653 | $29.12/hr | [trades/construction-trades.md](trades/construction-trades.md) | [Jobs](https://tradesjobs.now/roles/construction-trades?src=github) · [Pay](https://tradesjobs.now/pay/construction-trades?src=github) · [Practice](https://tradesjobs.now/practice-tests?src=github) |
+| **Paid Apprenticeships** | 2,617 | $20.51/hr | [trades/apprenticeship.md](trades/apprenticeship.md) | [Jobs](https://tradesjobs.now/roles/apprenticeship?src=github) · [Pay](https://tradesjobs.now/apprenticeships/first-year-pay?src=github) · [Practice](https://tradesjobs.now/practice-tests/electrical-aptitude-test?src=github) |
 
 ## Browse by Top US States
 
@@ -53,21 +53,21 @@ Auto-updated twice daily from [TradesJobs.Now](https://tradesjobs.now/?src=githu
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Lineman - Sterling, CO](https://tradesjobs.now/jobs/lineman-sterling-co-d7da80d9853f?src=github) | Xcel Energy | Sterling, CO | $67.02/hr | 2027-01-02 |
-| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-02 |
-| [Solar Service Technician](https://tradesjobs.now/jobs/solar-service-technician-61e78361461c?src=github) | Sunrun | SC, North Charleston; SC, Summerville | $25.09-$33.45/hr | 2027-01-02 |
-| [HVAC Data Center Chiller Technician -Serviceman - Oklaunion /Vernon/ Wichita Falls TX - Union](https://tradesjobs.now/jobs/hvac-data-center-chiller-technician-serviceman-oklaunion-vernon-wichita-falls-5572fc581447?src=github) | Carrier | Remote City, TX; Oklahoma +2 more | $24.00-$48.00/hr | 2027-01-02 |
+| [Field Technician](https://tradesjobs.now/jobs/field-technician-dea6fbf5994a?src=github) | AEP | San Angelo, TX | $63,496.00-$79,369.00/yr | 2027-01-02 |
+| [Residential Remodeling Carpenter - Full Time, Benefits!](https://tradesjobs.now/jobs/residential-remodeling-carpenter-full-time-benefits-9b3f698df0d6?src=github) | West Shore Home | Woodbury, MN | $21-$24/hr | 2027-01-02 |
+| [Exterior Construction Worker - W2, Full Time](https://tradesjobs.now/jobs/exterior-construction-worker-w2-full-time-c9a7e964066c?src=github) | West Shore Home | West Jordan, UT | $18-$21/hr | 2027-01-02 |
+| [Residential Construction Worker - W2, Full-Time](https://tradesjobs.now/jobs/residential-construction-worker-w2-full-time-09b0d345eec5?src=github) | West Shore Home | Fairfield, OH; West Chester Township, OH | $17-$20/hr | 2027-01-02 |
+| [Experienced Residential Carpenter - W2, Full Time](https://tradesjobs.now/jobs/experienced-residential-carpenter-w2-full-time-ffc71d05287d?src=github) | West Shore Home | Eden, MD; Pittsville, MD | $17-$20/hr | 2027-01-02 |
+| [Window and Door Carpenter - W2, Benefits](https://tradesjobs.now/jobs/window-and-door-carpenter-w2-benefits-cbbfdf4a447a?src=github) | West Shore Home | Petersburg, VA | $20-$23/hr | 2027-01-02 |
+| [Window & Door Installer - Orlando](https://tradesjobs.now/jobs/window-door-installer-orlando-80023fa5b138?src=github) | West Shore Home | Orlando, FL | $17-$20/hr | 2027-01-02 |
+| [Exterior Residential Carpenter - Paid Training, W2!](https://tradesjobs.now/jobs/exterior-residential-carpenter-paid-training-w2-ac2c78b31b14?src=github) | West Shore Home | Dublin, OH; Columbus, OH | $20-$25/hr | 2027-01-02 |
+| [Remodeling Carpenter - Paid Training! SIGNING BONUS UP TO $2,000](https://tradesjobs.now/jobs/remodeling-carpenter-paid-training-signing-bonus-up-to-2-000-8e9fe0a436e7?src=github) | West Shore Home | Greenwood, IN | $20-$22/hr | 2027-01-02 |
 | [Commercial Journeyman Electrician](https://tradesjobs.now/jobs/commercial-journeyman-electrician-b2b09bc244ba?src=github) | Electrical Experts | Easthampton, MA | $34-$40+/hr | 2026-12-23 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-9749341c2ae2?src=github) | Generator Supercenter | West Springfield, MA | ~$25-$50/hr typical at Generator Supercenter (Electrician jobs) | 2026-10-20 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-a459a1e7cf7e?src=github) | Harris | Fargo, ND | $34.14-$51.22/hr | 2026-10-29 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-7ff99ad894cc?src=github) | General Mills | Chanhassen, MN | $55.62/hr | 2026-08-27 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-c21a4837584e?src=github) | Boar's Head | Petersburg, VA | $37.10-$41.10/hr | 2026-04-07 |
 | [Master Electrician](https://tradesjobs.now/jobs/master-electrician-c40c430af614?src=github) | Entegris | Colorado Springs, CO | $35-$50/hr | 2026-12-03 |
-| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-1b9c008a5a01?src=github) | Handyman Connection | Ann Arbor, MI | $60-$80/hr | 2018-04-20 |
-| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-b8400d80057d?src=github) | Cushman & Wakefield | Client Site - USA - NE - Blair - 650 Industrial Park Dr | up to $53.00/hr | 2026-12-22 |
-| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-92ab14f1c678?src=github) | Service Experts | Clifton Park, NY | $38.08-$48.56/hr | 2026-12-08 |
-| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-16764687e94b?src=github) | International Paper | Carol Stream, IL | $39.69/hr | 2026-07-02 |
-| [Instrument and Electrical Tech](https://tradesjobs.now/jobs/instrument-and-electrical-tech-b769ac50494a?src=github) | Syensqo | Spartanburg, SC | $35.86-$39.06/hr | 2026-12-20 |
 
 ## Open Data & AI Agent Access
 

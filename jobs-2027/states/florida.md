@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Florida (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/florida?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Florida**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/florida?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Florida**.
 
 - All open trades jobs in Florida: [tradesjobs.now/states/florida](https://tradesjobs.now/states/florida?src=github)
 - Compare Florida pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,9 +11,12 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
+| [Window & Door Installer - Orlando](https://tradesjobs.now/jobs/window-door-installer-orlando-80023fa5b138?src=github) | West Shore Home | Orlando, FL | $17-$20/hr | 2027-01-02 |
 | [Commercial Electrician](https://tradesjobs.now/jobs/commercial-electrician-c1a8aeb3d67f?src=github) | CCS Construction Staffing | Brookesville, FL | $25-$30/hr | 2026-12-22 |
+| [HVAC Foreman](https://tradesjobs.now/jobs/hvac-foreman-8975fd333dbf?src=github) | R. T. Moore | Fort Myers, FL | $60,000/yr | 2026-12-29 |
 | [Construction Tradesman](https://tradesjobs.now/jobs/construction-tradesman-b4261b2eef57?src=github) | JOSKO Services | Apopka, FL | ~$30-$35/hr typical at JOSKO Services | 2025-03-14 |
 | [Fac Oper. Svcs Hiring Event- Area Mech HVAC Refrigeration Tech-1/19/27](https://tradesjobs.now/jobs/fac-oper-svcs-hiring-event-area-mech-hvac-refrigeration-tech-1-19-27-0dc40e1b5ecb?src=github) | Disney | Lake Buena Vista, FL; Orlando, FL | $29.59/hr | 2026-12-20 |
+| [HVAC Superintendent](https://tradesjobs.now/jobs/hvac-superintendent-02a3eabd3859?src=github) | R. T. Moore | Fort Myers, FL | $31.25-$45.67/hr | 2026-12-31 |
 | [Automotive Service Technician](https://tradesjobs.now/jobs/automotive-service-technician-2ce5802e042d?src=github) | Mercedes-Benz of North Palm Beach | North Palm Beach, FL | $55,000-$150,000/yr | 2026-09-29 |
 | [Heavy Construction Equipment Mechanic](https://tradesjobs.now/jobs/heavy-construction-equipment-mechanic-f217e5177358?src=github) | Sevenson Environmental Services | Jacksonville, FL | $22.00-$40.00/hr | 2026-12-29 |
 | [Automotive Accessory Adviser](https://tradesjobs.now/jobs/automotive-accessory-adviser-d90e4b455672?src=github) | City Kia Of Orlando | Orlando, FL | $50,000-$125,000/yr | 2024-01-24 |
@@ -33,9 +36,6 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Master Automotive Technician / Mechanic / Weekends Off / Riverview](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-weekends-off-riverview-cd5914f4b7fb?src=github) | Christian Brothers Automotive | Riverview, Florida, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
 | [Automotive Technician / Mechanic / Weekends Off / Valrico](https://tradesjobs.now/jobs/automotive-technician-mechanic-weekends-off-valrico-81697bd85379?src=github) | Christian Brothers Automotive | Brandon, Florida, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
 | [General Service Technician / Mechanic / Weekends Off / Apollo Beach](https://tradesjobs.now/jobs/general-service-technician-mechanic-weekends-off-apollo-beach-13f778da302e?src=github) | Christian Brothers Automotive | Apollo Beach, Florida, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-24 |
-| [Automotive Mechanics](https://tradesjobs.now/jobs/automotive-mechanics-36df84f8a1b2?src=github) | Mavis Tire | Florida Ridge, FL | $40,000-$80,000/yr | 2026-12-23 |
-| [Automotive Alignment Technicians](https://tradesjobs.now/jobs/automotive-alignment-technicians-c8f5fb9f0aea?src=github) | Mavis Tire | Florida Ridge, FL | $33,000-$60,000/yr | 2026-12-23 |
-| [HVAC Helper](https://tradesjobs.now/jobs/hvac-helper-59d8c6922243?src=github) | ALA FLORIDA HVAC LLC | Port Charlotte, FL | ~$18-$30/hr typical at ALA FLORIDA HVAC LLC (Apprenticeship jobs) | 2026-12-23 |
 
 ## Active Q1 2027 Apprenticeship Programs in Florida (9)
 

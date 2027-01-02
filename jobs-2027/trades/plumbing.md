@@ -1,8 +1,8 @@
 # Open US Plumber & Pipefitter Jobs (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github). **1,319 open US roles** live on the board right now. US BLS May 2025 median: **$30.67/hr** (top 10%: **$52.13/hr**).
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github). **1,335 open US roles** live on the board right now. US BLS May 2025 median: **$30.67/hr** (top 10%: **$52.13/hr**).
 
-- Browse all 1,319 open plumber & pipefitter roles: [tradesjobs.now/roles/plumbing](https://tradesjobs.now/roles/plumbing?src=github)
+- Browse all 1,335 open plumber & pipefitter roles: [tradesjobs.now/roles/plumbing](https://tradesjobs.now/roles/plumbing?src=github)
 - State pay benchmarks: [tradesjobs.now/pay/plumbing](https://tradesjobs.now/pay/plumbing?src=github)
 - Licensing & exam requirements: [tradesjobs.now/licenses/plumbing](https://tradesjobs.now/licenses/plumbing?src=github)
 - Free practice test: [tradesjobs.now/practice-tests/journeyman-plumber](https://tradesjobs.now/practice-tests/journeyman-plumber?src=github)
@@ -20,7 +20,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Journeyman Plumbers - Foreman](https://tradesjobs.now/jobs/journeyman-plumbers-foreman-4539a2738140?src=github) | CCS Construction Staffing | Celina, TX | $25-$37/hr | 2026-12-28 |
 | [Mechanical/Plumbing Inspector](https://tradesjobs.now/jobs/mechanical-plumbing-inspector-5e54ba3e4405?src=github) | Eaton County | Charlotte, MI | $57,158-$74,172/yr | 2026-07-27 |
 | [Licensed Master Plumber/Gas Lines & Generator Installs](https://tradesjobs.now/jobs/licensed-master-plumber-gas-lines-generator-installs-a136bedc0cdd?src=github) | Generator Supercenter | Roswell, GA | $75,000-$115,000/yr | 2026-02-12 |
-| [Licensed Journeyman Service Plumber](https://tradesjobs.now/jobs/licensed-journeyman-service-plumber-0f7846892523?src=github) | Qualified Maintenance & Construction | Katy, TX | $30-$35/hr | 2026-09-21 |
+| [Licensed Journeyman Service Plumber](https://tradesjobs.now/jobs/licensed-journeyman-service-plumber-2fce25f268c4?src=github) | Qualified Maintenance & Construction | Arlington, TX | $40-$45/hr | 2026-09-21 |
 | [Journeyman Plumber](https://tradesjobs.now/jobs/journeyman-plumber-944c96e1c741?src=github) | Olshan Houston North | Houston, TX | $28-$32/hr | 2026-12-30 |
 | [Licensed Plumbing Subcontractor 1099 Consistent Weekly Remodeling](https://tradesjobs.now/jobs/licensed-plumbing-subcontractor-1099-consistent-weekly-remodeling-f5e9e814e4f1?src=github) | Kitchen Tune-Up | Olathe, KS | $60,000-$90,000/yr | 2026-11-12 |
 | [Licensed PL01 Journeyman Plumber - Vancouver](https://tradesjobs.now/jobs/licensed-pl01-journeyman-plumber-vancouver-891cc27e341a?src=github) | Culligan Quench | Vancouver, WA +2 more | $50-$60/hr | 2026-11-23 |
@@ -32,6 +32,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Tradesman or Journeyman Plumber](https://tradesjobs.now/jobs/tradesman-or-journeyman-plumber-f408516fb1b8?src=github) | SERVPRO | Grapevine, TX | $30-$40/hr | 2026-08-01 |
 | [Licensed Plumber (Master, Journeyman, Residential)](https://tradesjobs.now/jobs/licensed-plumber-master-journeyman-residential-7cf53514fabf?src=github) | American Leak Detection of Colorado | Denver, CO | $40/hr | 2023-10-02 |
 | [Pipefitter 1st](https://tradesjobs.now/jobs/pipefitter-1st-8e5f9e85c207?src=github) | Chipton-Ross | Pascagoula, MS | Up to $52.00/hr | 2026-07-22 |
+| [Licensed Master Plumber](https://tradesjobs.now/jobs/licensed-master-plumber-1802e1921aab?src=github) | Liquid Environmental Solutions | New Berlin, WI | $40-$45/hr | 2026-12-30 |
 | [Traveling Plumbing Superintendent](https://tradesjobs.now/jobs/traveling-plumbing-superintendent-eda2a5be9a99?src=github) | Power Design | Nationwide | $90,000-$125,000/yr | 2026-12-17 |
 | [Plumber (Motor Vehicle Operator)](https://tradesjobs.now/jobs/plumber-motor-vehicle-operator-f0d68afd0090?src=github) | United States Army Installation Management Command | Fort Jackson, SC | $29.63-$34.56/hr | 2026-12-21 |
 | [Plumbing Foreman](https://tradesjobs.now/jobs/plumbing-foreman-1ec9078a5912?src=github) | Crete United | Raleigh, NC | $33-$42/hr | 2026-10-05 |
@@ -42,12 +43,11 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/ro
 | [Licensed Plumber](https://tradesjobs.now/jobs/licensed-plumber-9ec5f41954ab?src=github) | Addario’s, Inc. | Wilmington, MA | $42-$60/hr | 2025-06-23 |
 | [General Construction (Plant) - Plumbing](https://tradesjobs.now/jobs/general-construction-plant-plumbing-0e91af579c28?src=github) | Zekelman Industries | Killeen, TX | $18.00/hr | 2026-01-08 |
 | [Plumbing Underground Operator](https://tradesjobs.now/jobs/plumbing-underground-operator-8a9622bf6125?src=github) | Blue Sky Plumbing & Heating | Denver, CO | $75,000-$145,000/yr | 2026-08-25 |
-| [Journey-Level Pipefitter](https://tradesjobs.now/jobs/journey-level-pipefitter-4b6d71872ee3?src=github) | Re:Build Manufacturing | Rochester, NY | $40-$50/hr | 2026-09-23 |
-| [Licensed Plumber - Service and Sales](https://tradesjobs.now/jobs/licensed-plumber-service-and-sales-324e52eeed64?src=github) | Genz-Ryan | Burnsville, MN | $115,000-$200,000/yr | 2026-10-27 |
 | [LICENSED PLUMBER](https://tradesjobs.now/jobs/licensed-plumber-ea65de45bc67?src=github) | Compass Group | Fort Worth, TX | $25-$60/hr | 2027-01-01 |
-| [Journeyman](https://tradesjobs.now/jobs/journeyman-8faf15967671?src=github) | Capps Plumbing & Sewer | Wheeling, IL | $50-$55/hr | 2026-12-31 |
-| [Plumbing Service Technician](https://tradesjobs.now/jobs/plumbing-service-technician-703b10e55221?src=github) | Capps Plumbing & Sewer | Wheeling, IL | $35-$45/hr | 2026-12-31 |
+| [Plumber I - Single Family](https://tradesjobs.now/jobs/plumber-i-single-family-6d19c148dc6e?src=github) | R. T. Moore | Plain City, OH | $25-$30/hr | 2026-12-31 |
+| [Plumber I - Multi Family](https://tradesjobs.now/jobs/plumber-i-multi-family-4744649421ef?src=github) | R. T. Moore | Plain City, OH | $25-$35/hr | 2026-12-31 |
+| [Plumber I](https://tradesjobs.now/jobs/plumber-i-9b64a49fb062?src=github) | R. T. Moore | Monroe, NC | $18-$26/hr | 2026-12-31 |
 
-Looking for a specific state or city? Filter all 1,319 openings on [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
+Looking for a specific state or city? Filter all 1,335 openings on [TradesJobs.Now](https://tradesjobs.now/roles/plumbing?src=github) or compare 50-state pay and reciprocity on the [State-by-State Trade Comparator](https://tradesjobs.now/compare/states?src=github).
 
 [Back to all US skilled trades](../README.md)

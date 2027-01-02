@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in New York (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/new-york?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **New York**.
 
 - All open trades jobs in New York: [tradesjobs.now/states/new-york](https://tradesjobs.now/states/new-york?src=github)
 - Compare New York pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,9 +11,8 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-92ab14f1c678?src=github) | Service Experts | Clifton Park, NY | $38.08-$48.56/hr | 2026-12-08 |
+| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-92ab14f1c678?src=github) | Service Experts | Clifton Park, NY | $38.08-$48.56/hr | 2026-12-07 |
 | [New Construction Plumber](https://tradesjobs.now/jobs/new-construction-plumber-185089966137?src=github) | Order a Plumber Inc. | Islip Terrace, NY | $25-$35/hr | 2026-06-09 |
-| [Journey-Level Pipefitter](https://tradesjobs.now/jobs/journey-level-pipefitter-4b6d71872ee3?src=github) | Re:Build Manufacturing | Rochester, NY | $40-$50/hr | 2026-09-23 |
 | [Journey-Level Welder](https://tradesjobs.now/jobs/journey-level-welder-58283246e03f?src=github) | Re:Build Manufacturing | Rochester, NY | $40-$50/hr | 2026-09-23 |
 | [Welder/Fabricator](https://tradesjobs.now/jobs/welder-fabricator-8241f316035d?src=github) | Superior Steel Door & Trim | Jamestown, NY | $25-$35/hr | 2023-06-05 |
 | [Line Mechanic 1/C 2/C Acceptable](https://tradesjobs.now/jobs/line-mechanic-1-c-2-c-acceptable-6df10d5f116c?src=github) | Avangrid | United States Of America, New York, Geneva | $45.78-$62.68/hr | 2026-12-07 |
@@ -36,6 +35,7 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Generator Technician](https://tradesjobs.now/jobs/generator-technician-a0f231c6d866?src=github) | Pearce Services | Long Beach, New York | $30-$40/hr | 2026-12-15 |
 | [Lead Operating Engineer](https://tradesjobs.now/jobs/lead-operating-engineer-2a4aaa8a19d9?src=github) | JLL | New York, NY | $120,000.00/yr | 2026-12-14 |
 | [Maintenance Worker (Seasonal)](https://tradesjobs.now/jobs/maintenance-worker-seasonal-fd9efa5a46c1?src=github) | National Park Service | Stillwater, New York + 1 location(s) | $27.38-$33.29/hr | 2026-12-14 |
+| [Low Voltage Cabling Technician](https://tradesjobs.now/jobs/low-voltage-cabling-technician-368a4f384e2d?src=github) | LDI Connect | New York City, NY | $25/hr | 2026-12-08 |
 
 ## Active Q1 2027 Apprenticeship Programs in New York (85)
 

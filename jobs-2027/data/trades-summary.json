@@ -1,70 +1,70 @@
 {
-  "updated_at": "2027-01-02 00:55 UTC",
+  "updated_at": "2027-01-02 15:26 UTC",
   "updated_day": "2027-01-02",
   "source": "https://tradesjobs.now",
-  "board_total_open_roles": 50689,
+  "board_total_open_roles": 50875,
   "q1_2027_verified_programs": 306,
   "trades": [
     {
       "slug": "electrician",
       "name": "Electrician",
-      "open_roles": 4274,
+      "open_roles": 4356,
       "bls_median_hourly": 30.38,
       "url": "https://tradesjobs.now/roles/electrician?src=github"
     },
     {
       "slug": "hvac",
       "name": "HVAC Technician",
-      "open_roles": 2921,
+      "open_roles": 2955,
       "bls_median_hourly": 29.33,
       "url": "https://tradesjobs.now/roles/hvac?src=github"
     },
     {
       "slug": "plumbing",
       "name": "Plumber & Pipefitter",
-      "open_roles": 1319,
+      "open_roles": 1335,
       "bls_median_hourly": 30.67,
       "url": "https://tradesjobs.now/roles/plumbing?src=github"
     },
     {
       "slug": "welding",
       "name": "Welder & Fabricator",
-      "open_roles": 1788,
+      "open_roles": 1785,
       "bls_median_hourly": 25.84,
       "url": "https://tradesjobs.now/roles/welding?src=github"
     },
     {
       "slug": "mechanic",
       "name": "Diesel & Auto Mechanic",
-      "open_roles": 19285,
+      "open_roles": 19224,
       "bls_median_hourly": 29.7,
       "url": "https://tradesjobs.now/roles/mechanic?src=github"
     },
     {
       "slug": "maintenance",
       "name": "Industrial Maintenance",
-      "open_roles": 12000,
+      "open_roles": 12049,
       "bls_median_hourly": 31.02,
       "url": "https://tradesjobs.now/roles/maintenance?src=github"
     },
     {
       "slug": "lineworker",
       "name": "Lineworker & Utility",
-      "open_roles": 363,
+      "open_roles": 394,
       "bls_median_hourly": 45.83,
       "url": "https://tradesjobs.now/roles/lineworker?src=github"
     },
     {
       "slug": "construction-trades",
       "name": "Construction Trades",
-      "open_roles": 5622,
+      "open_roles": 5653,
       "bls_median_hourly": 29.12,
       "url": "https://tradesjobs.now/roles/construction-trades?src=github"
     },
     {
       "slug": "apprenticeship",
       "name": "Paid Apprenticeships",
-      "open_roles": 2611,
+      "open_roles": 2617,
       "bls_median_hourly": 20.51,
       "url": "https://tradesjobs.now/roles/apprenticeship?src=github"
     }

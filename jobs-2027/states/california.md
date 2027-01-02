@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in California (2027)
 
-Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
+Updated **2027-01-02 15:26 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/california?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **California**.
 
 - All open trades jobs in California: [tradesjobs.now/states/california](https://tradesjobs.now/states/california?src=github)
 - Compare California pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,12 +11,11 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-02 |
 | [Certified Journeyman Electrician](https://tradesjobs.now/jobs/certified-journeyman-electrician-7a2818e34bd5?src=github) | Royal Electric Co. | South San Francisco, CA | $50.00-$65.00/hr | 2026-12-16 |
 | [Licensed Journeyman Electrician](https://tradesjobs.now/jobs/licensed-journeyman-electrician-73b8b5cff3d8?src=github) | Power Design | CA Los Angeles Metro Area | $32-$51/hr | 2026-07-30 |
 | [Commercial Kitchen Repair Service Technician](https://tradesjobs.now/jobs/commercial-kitchen-repair-service-technician-9c56ffbe3318?src=github) | Smart Care | Santa Rosa, CA | $45-$55/hr | 2026-10-29 |
 | [Commercial HVAC/R & Mechanical Systems Technician, Maritime](https://tradesjobs.now/jobs/commercial-hvac-r-mechanical-systems-technician-maritime-ba49c50e41dc?src=github) | Anduril Industries | Santa Ana, California, United States | $53.85-$71.64/hr | 2026-06-25 |
-| [Trailer Technician](https://tradesjobs.now/jobs/trailer-technician-962a88e306ac?src=github) | J.B. Hunt | Stockton, CA | $23.55-$35.30/hr | 2027-01-01 |
+| [Trailer Technician](https://tradesjobs.now/jobs/trailer-technician-962a88e306ac?src=github) | J.B. Hunt | Stockton, CA | $23.55-$35.30/hr | 2026-12-31 |
 | [Pipe Fitter/Welder](https://tradesjobs.now/jobs/pipe-fitter-welder-bc28c4bb642d?src=github) | Anduril Industries | Santa Ana, California, United States | $68,000-$90,000/yr | 2026-06-23 |
 | [Plumbing Journeyman / ServiceMaster Advanced Restoration](https://tradesjobs.now/jobs/plumbing-journeyman-servicemaster-advanced-restoration-1ccc74fbcc4c?src=github) | ServiceMaster Restore | Irvine, CA | $60,000-$75,000/yr | 2021-04-15 |
 | [Plumbing Service Technician](https://tradesjobs.now/jobs/plumbing-service-technician-ed852f147cec?src=github) | ASI Heating, Air & Plumbing | San Diego, CA | $90,000-$100,000/yr | 2026-12-30 |
@@ -24,18 +23,19 @@ Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 | [Welder](https://tradesjobs.now/jobs/welder-6f002b2e1b88?src=github) | Anduril Industries | Santa Ana, California, United States | $68,000-$90,000/yr | 2026-06-30 |
 | [Bridge & Building Welder - Roseville, CA](https://tradesjobs.now/jobs/bridge-building-welder-roseville-ca-4b6919179afe?src=github) | Union Pacific | Roseville, CA | $35.44/hr | 2026-12-20 |
 | [Optics Fabricator 5](https://tradesjobs.now/jobs/optics-fabricator-5-60f2a3789e15?src=github) | MKS Instruments | Irvine, CA | $26.51-$44.18/hr | 2026-10-22 |
-| [Optical Fabrication Technician I - 1st Shift (Onsite)](https://tradesjobs.now/jobs/optical-fabrication-technician-i-1st-shift-onsite-22f710836967?src=github) | RTX | CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER, CA | $42,000-$68,869/yr | 2026-12-02 |
+| [TIG Welder II / Welder III](https://tradesjobs.now/jobs/tig-welder-ii-welder-iii-deeceeb066aa?src=github) | Crane Company | Jurupa Valley, CA | $25.75-$34.24/hr | 2027-01-01 |
 | [Automotive General Office](https://tradesjobs.now/jobs/automotive-general-office-1f74bf30273f?src=github) | Moss Bros. Auto Group | Moreno Valley, CA | $17.40-$19.40/hr | 2025-12-03 |
 | [Automotive Technician - Mercedes Benz](https://tradesjobs.now/jobs/automotive-technician-mercedes-benz-c658e9996259?src=github) | Murgado Automotive Group | Laguna Niguel, CA | $72,960-$96000/yr | 2025-01-24 |
 | [Heavy Equipment Rental Shop Mechanic](https://tradesjobs.now/jobs/heavy-equipment-rental-shop-mechanic-9acb71392f77?src=github) | Papé | Fremont, CA | $38-$48/hr | 2026-12-31 |
-| [Mobile Service Technician](https://tradesjobs.now/jobs/mobile-service-technician-e6c84f8ac7b5?src=github) | J.B. Hunt | Stockton, CA | $27.05-$40.56/hr | 2027-01-01 |
 | [Field Service Repair Technician](https://tradesjobs.now/jobs/field-service-repair-technician-443430ceceb8?src=github) | STERIS | Fresno, CA | $24.00-$26.00/hr | 2026-12-16 |
 | [Maintenance Tech II - 1st Shift](https://tradesjobs.now/jobs/maintenance-tech-ii-1st-shift-adfeea162032?src=github) | MITER Brands | Sacramento, CA | ~$30-$35/hr typical at MITER Brands (Maintenance jobs) | 2026-11-20 |
 | [Maintenance Technician IV - 1st Shift](https://tradesjobs.now/jobs/maintenance-technician-iv-1st-shift-3c7bf4e9beb1?src=github) | Howmet Aerospace | Fullerton, CA | $35.00-$45.00/hr | 2026-10-20 |
 | [Substation Electrician-General Construction, Journey Level (All Regions)](https://tradesjobs.now/jobs/substation-electrician-general-construction-journey-level-all-regions-bfcf9b636918?src=github) | PG&E | Hayward, CA | $68.56/hr | 2026-12-20 |
 | [Aerial Lineman - Merced, CA](https://tradesjobs.now/jobs/aerial-lineman-merced-ca-e127dbec92b5?src=github) | Race Communications | Merced, CA | $24-$28/hr | 2026-07-07 |
 | [End of Line Technician](https://tradesjobs.now/jobs/end-of-line-technician-f94ae367e527?src=github) | Mainspring Energy | Menlo Park, CA | $28-$37/hr | 2026-11-04 |
-| [Fiber Optic Splicer 2 (Remote - Travel Required)](https://tradesjobs.now/jobs/fiber-optic-splicer-2-remote-travel-required-bbd4d9e2f166?src=github) | SOLV Energy | Remote, CA; Remote +48 more | $28.32-$35.40/hr | 2026-12-23 |
+| [Fiber Optic Splicer 2 (Remote - Travel Required)](https://tradesjobs.now/jobs/fiber-optic-splicer-2-remote-travel-required-bbd4d9e2f166?src=github) | SOLV Energy | Remote, CA; Remote +48 more | $28.32-$35.40/hr | 2026-12-22 |
+| [Substation Power Line Technician - Remote](https://tradesjobs.now/jobs/substation-power-line-technician-remote-4614f59b63c2?src=github) | Hubbell | Remote (Foothill Ranch, CA) | $105,000-$125,000/yr | 2026-12-20 |
+| [Journey Lineworker](https://tradesjobs.now/jobs/journey-lineworker-95dab75944a6?src=github) | City of Santa Clara | Santa Clara, CA | $192778.32-$246503.76/yr | 2026-05-22 |
 
 ## Active Q1 2027 Apprenticeship Programs in California (23)
 
