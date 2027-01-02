@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Ohio (2027)
 
-Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
+Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/ohio?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Ohio**.
 
 - All open trades jobs in Ohio: [tradesjobs.now/states/ohio](https://tradesjobs.now/states/ohio?src=github)
 - Compare Ohio pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
+| [Service Electrician](https://tradesjobs.now/jobs/service-electrician-ecf83c608f44?src=github) | Mister Sparky | Cincinnati, OH | $80,000-$100,000/yr | 2026-11-06 |
 | [Electrical Foreman / General Foreman - Construction](https://tradesjobs.now/jobs/electrical-foreman-general-foreman-construction-5c0329569d9c?src=github) | Cupertino Electric | Iowa; Texas; New Mexico; Nevada; Ohio; Utah; Wisconsin | $55.00/hr to $62.00/hr | 2026-06-19 |
-| [Furnace Operator - Manufacturing](https://tradesjobs.now/jobs/furnace-operator-manufacturing-d350ea12820e?src=github) | Howmet Aerospace | Canton, OH | $25/hr | 2026-11-09 |
 | [Boiler Operator](https://tradesjobs.now/jobs/boiler-operator-eaabd0f3e12e?src=github) | Nestle | Batavia, OH | $37.50/hr | 2026-12-23 |
-| [Stone Fabricator - Planer Operator (Exp Required)](https://tradesjobs.now/jobs/stone-fabricator-planer-operator-exp-required-cfe764dca192?src=github) | Stone Center | Columbus, OH | $24-$26/hr | 2026-09-16 |
-| [Millwright/ Welder- Growth Opportunities+ Per Diem*](https://tradesjobs.now/jobs/millwright-welder-growth-opportunities-per-diem-41bf7ca91e50?src=github) | Jennmar | Cleveland, OH | $21-$33/hr | 2026-10-05 |
+| [Stone Fabricator - Handcutter](https://tradesjobs.now/jobs/stone-fabricator-handcutter-9d142c59b823?src=github) | Stone Center | Columbus, OH | $23-$25/hr | 2026-10-31 |
+| [Production Welder - Night Shift **Earn up to $50/hr**](https://tradesjobs.now/jobs/production-welder-night-shift-earn-up-to-50-hr-4944a6f56b33?src=github) | Crest Industries | Washington Court House, Ohio | $33.50-$50/hr | 2024-03-21 |
 | [Automotive Service Technician](https://tradesjobs.now/jobs/automotive-service-technician-36015bf497ea?src=github) | Mercedes-Benz of Easton | Columbus, OH | $75,000-$150,000+/yr | 2026-01-08 |
-| [Maintenance Technician - First Shift](https://tradesjobs.now/jobs/maintenance-technician-first-shift-f7aedf0034d1?src=github) | Lincoln Electric | Mason, OH | $50,729.00-$63,411.00/yr | 2026-12-20 |
+| [Maintenance Technician - First Shift](https://tradesjobs.now/jobs/maintenance-technician-first-shift-e3fb5265403c?src=github) | Lincoln Electric | Mason, OH | $50,729.00-$63,411.00/yr | 2026-12-20 |
 | [Maintenance Team Leader - 1st shift](https://tradesjobs.now/jobs/maintenance-team-leader-1st-shift-bec6d289148d?src=github) | Owens Corning | Grove City, OH | $38-$40/hr | 2026-12-20 |
 | [OSP Splicer](https://tradesjobs.now/platforms/network-connex?src=github) | Network Connex | Columbus, OH | $34-$45/hr | 2026-10-13 |
 | [Line Mechanic C-A - Athens](https://tradesjobs.now/jobs/line-mechanic-c-a-athens-fe4fce7ffdd5?src=github) | AEP | Athens, OH | $31.33-$58.62/hr | 2026-12-04 |
 | [Heavy Equipment Operator](https://tradesjobs.now/jobs/heavy-equipment-operator-79af99d7b47a?src=github) | Tradesmen International | West Carrollton, OH | up to $33/hr | 2026-12-01 |
-| [Entry Level Construction Helper](https://tradesjobs.now/jobs/entry-level-construction-helper-5ba87acf0cd2?src=github) | ServiceMaster Restore | Middletown, OH | $18-$20/hr | 2026-09-30 |
+| [Auto Glass Installation Technician Trainee](https://tradesjobs.now/jobs/auto-glass-installation-technician-trainee-f102d2c85e9b?src=github) | Safelite | Brunswick, OH | $22.95/hr | 2026-12-11 |
+| [Express Service Technicians](https://tradesjobs.now/jobs/express-service-technicians-b6b78298151f?src=github) | Germain Toyota of Columbus | Columbus, OH | $16.50/hr | 2026-12-10 |
 | [FANUC Robot Field Service Technician, Northwest Ohio](https://tradesjobs.now/jobs/fanuc-robot-field-service-technician-northwest-ohio-c6e74aed58f9?src=github) | Riderflex | Toledo, OH | $75-$130/hr | 2026-12-17 |
 | [Home Repair Craftsmen, Remodelers & Carpenters - Leaders Looking for More](https://tradesjobs.now/jobs/home-repair-craftsmen-remodelers-carpenters-leaders-looking-for-more-8ea19e13364d?src=github) | ProMaster Home Repair & Handyman | Batavia, OH | $36-$120/hr | 2026-12-29 |
 | [Automotive Technician / Mechanic / Up to $45/hr & Weekends Off / Polaris](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-45-hr-weekends-off-polaris-c1e42b4607d6?src=github) | Christian Brothers Automotive | Columbus, Ohio, United States | up to $45/hr | 2026-12-29 |
 | [General Service Technician / Mechanic / Weekends Off / Loveland](https://tradesjobs.now/jobs/general-service-technician-mechanic-weekends-off-loveland-42f644784db9?src=github) | Christian Brothers Automotive | Loveland, Ohio, United States | ~$30-$55/hr typical at Christian Brothers Automotive (Mechanic jobs) | 2026-12-29 |
-| [Field Service Technician HVAC - Data Center](https://tradesjobs.now/jobs/field-service-technician-hvac-data-center-2d7f6fc4a178?src=github) | Munters | Remote - Ohio (MUS) | $36-$42/hr | 2026-12-23 |
+| [Field Service Technician HVAC - Data Center](https://tradesjobs.now/jobs/field-service-technician-hvac-data-center-2d7f6fc4a178?src=github) | Munters | Remote - Ohio (MUS) | $36-$42/hr | 2026-12-24 |
 | [Trimmer Trainee / Solon, Ohio](https://tradesjobs.now/jobs/trimmer-trainee-solon-ohio-5a62ffc01bfd?src=github) | Davey Tree | Solon, OH | ~$20-$25/hr typical at Davey Tree (Apprenticeship jobs) | 2026-12-20 |
 | [Trimmer Trainee / Columbus, Ohio](https://tradesjobs.now/jobs/trimmer-trainee-columbus-ohio-3f71e3c7dc02?src=github) | Davey Tree | Columbus, OH | ~$20-$25/hr typical at Davey Tree (Apprenticeship jobs) | 2026-12-20 |
 | [Master Automotive Technician / Mechanic / Up to $50/Hr & Weekends Off / Avon](https://tradesjobs.now/jobs/master-automotive-technician-mechanic-up-to-50-hr-weekends-off-avon-f7fa2a5bd84f?src=github) | Christian Brothers Automotive | Avon, Ohio, United States | up to $50/hr | 2026-12-19 |
-| [Utilities Electrician- 2nd Shift](https://tradesjobs.now/jobs/utilities-electrician-2nd-shift-321a93920634?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-17 |
+| [Utilities Electrician- 2nd Shift](https://tradesjobs.now/jobs/utilities-electrician-2nd-shift-321a93920634?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-18 |
+| [Utilities Repair Technician - 2nd Shift](https://tradesjobs.now/jobs/utilities-repair-technician-2nd-shift-151441e98619?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-16 |
 | [Field Service Technician - Columbus, Ohio](https://tradesjobs.now/jobs/field-service-technician-columbus-ohio-85e30c0ea322?src=github) | CVS Health | Columbus, OH | $18.50-$35.29/hr | 2026-12-15 |
-| [Utilities Repair Technician - 2nd Shift](https://tradesjobs.now/jobs/utilities-repair-technician-2nd-shift-151441e98619?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-15 |
-| [Filler/Seamer Field Service Technician](https://tradesjobs.now/jobs/filler-seamer-field-service-technician-d558ba563e8d?src=github) | JBT Marel | US - Middletown, OH; Remote Ohio; Remote Wisconsin; Remote Indiana; Remote Illinois; Remote Missouri; Remote | $25-$38/hr | 2026-12-10 |
-| [General Floor Tech](https://tradesjobs.now/jobs/general-floor-tech-c7d396d3e04a?src=github) | Environment Control Southwest Ohio Incorporated | Westchester, OH | $18-$20/hr | 2026-12-09 |
+| [Filler/Seamer Field Service Technician](https://tradesjobs.now/jobs/filler-seamer-field-service-technician-d558ba563e8d?src=github) | JBT Marel | US - Middletown, OH; Remote Ohio; Remote Wisconsin; Remote Indiana; Remote Illinois; Remote Missouri; Remote | $25-$38/hr | 2026-12-11 |
 
 ## Active Q1 2027 Apprenticeship Programs in Ohio (21)
 

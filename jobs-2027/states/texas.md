@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Texas (2027)
 
-Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/texas?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Texas**.
+Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/texas?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Texas**.
 
 - All open trades jobs in Texas: [tradesjobs.now/states/texas](https://tradesjobs.now/states/texas?src=github)
 - Compare Texas pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Maintenance Generalist - 4 Day Work Week - NEW HIRE Sign On Bonus - Seguin, TX.](https://tradesjobs.now/jobs/maintenance-generalist-4-day-work-week-new-hire-sign-on-bonus-seguin-tx-153f7fd8a29f?src=github) | Tyson Foods | Seguin Plant - Seguin, TX | $21.05-$30.05/hr | 2027-01-01 |
-| [Window and Door Installer - Full Time, W2!](https://tradesjobs.now/jobs/window-and-door-installer-full-time-w2-a84c7dd824d2?src=github) | West Shore Home | Irving, TX | $17-$20/hr | 2027-01-01 |
-| [HVAC Data Center Chiller Technician -Serviceman - Oklaunion /Vernon/ Wichita Falls TX - Union](https://tradesjobs.now/jobs/hvac-data-center-chiller-technician-serviceman-oklaunion-vernon-wichita-falls-5572fc581447?src=github) | Carrier | Remote City, TX; Oklahoma +2 more | $24.00-$48.00/hr | 2027-01-01 |
+| [HVAC Data Center Chiller Technician -Serviceman - Oklaunion /Vernon/ Wichita Falls TX - Union](https://tradesjobs.now/jobs/hvac-data-center-chiller-technician-serviceman-oklaunion-vernon-wichita-falls-5572fc581447?src=github) | Carrier | Remote City, TX; Oklahoma +2 more | $24.00-$48.00/hr | 2027-01-02 |
+| [Journeyman Electrician](https://tradesjobs.now/jobs/journeyman-electrician-3ef64fab7dc5?src=github) | JF Petroleum Group | Abilene, TX | $24-$32/hr | 2026-09-02 |
+| [Licensed Journeyman Electrician](https://tradesjobs.now/jobs/licensed-journeyman-electrician-0baadfa8fe53?src=github) | Tradesmen International | Houston, TX | up to $55/hr | 2026-06-10 |
+| [Commercial Electrician](https://tradesjobs.now/jobs/commercial-electrician-3c81a3a3b7df?src=github) | Hays Electrical Services | Vernon, TX | $18-$48/hr | 2026-12-23 |
+| [JOURNEYMAN ELECTRICIAN](https://tradesjobs.now/jobs/journeyman-electrician-fed694b490c3?src=github) | Compass Group | Fort Worth, TX | $36-$42/hr | 2026-12-31 |
 | [Electrical Foreman / General Foreman - Construction](https://tradesjobs.now/jobs/electrical-foreman-general-foreman-construction-5c0329569d9c?src=github) | Cupertino Electric | Iowa; Texas; New Mexico; Nevada; Ohio; Utah; Wisconsin | $55.00/hr to $62.00/hr | 2026-06-19 |
-| [Engineering Operation Technician, Engineering Operations](https://tradesjobs.now/jobs/engineering-operation-technician-engineering-operations-36a1af4debff?src=github) | Amazon | Wink, TX | ~$60-$65/hr typical at Amazon (Electrician jobs) | 2026-12-04 |
-| [I & E Technician](https://tradesjobs.now/jobs/i-e-technician-903e9100f567?src=github) | Clean Harbors | La Porte, TX | $45.23/hr | 2026-11-20 |
-| [LEAD JOURNEYMAN ELECTRICIAN](https://tradesjobs.now/jobs/lead-journeyman-electrician-c478bb7a64aa?src=github) | Compass Group | Fort Worth, TX | $40-$45/hr | 2026-12-31 |
-| [Traveling Commercial Service Electrician (Bucket Truck) - Beaumont, TX](https://tradesjobs.now/jobs/traveling-commercial-service-electrician-bucket-truck-beaumont-tx-8ed63e4eeea8?src=github) | Stones River Electric | Beaumont, TX | ~$35-$40/hr typical at Stones River Electric (Electrician jobs) | 2026-12-31 |
-| [Journeyman HVAC Sheet Metal Mechanics - Foremen](https://tradesjobs.now/jobs/journeyman-hvac-sheet-metal-mechanics-foremen-b2046f213744?src=github) | CCS Construction Staffing | Hutto, TX | $30-$40/hr | 2026-12-04 |
-| [Commercial HVAC Journeyman - Union](https://tradesjobs.now/jobs/commercial-hvac-journeyman-union-e7a1bdd5965e?src=github) | Carrier | Austin, TX | $24.00-$48.00/hr | 2026-12-24 |
-| [Building Service Technician - 1st Shift - Garland, TX](https://tradesjobs.now/jobs/building-service-technician-1st-shift-garland-tx-8e890ebac891?src=github) | Andersen Windows & Doors | Garland, TX | $24.95-$36.15/hr | 2026-12-18 |
-| [Air Conditioning Equipment Mechanic](https://tradesjobs.now/jobs/air-conditioning-equipment-mechanic-9fb5fbb8ceb6?src=github) | Veterans Health Administration | Temple, TX | $30.16-$35.19/hr | 2026-12-31 |
-| [Plumber - Foreman](https://tradesjobs.now/jobs/plumber-foreman-1989c9192dec?src=github) | Ocean Park Mechanical | Dallas, TX | $50.00-$60.00/hr | 2026-12-04 |
-| [General Construction (Plant) - Plumbing](https://tradesjobs.now/jobs/general-construction-plant-plumbing-0e91af579c28?src=github) | Zekelman Industries | Killeen, TX | $18.00/hr | 2026-01-08 |
-| [Commercial Pipe Fitter / Welder Foreman](https://tradesjobs.now/jobs/commercial-pipe-fitter-welder-foreman-3107a8f921fd?src=github) | CCS Construction Staffing | Carrollton, TX | ~$25-$50/hr typical at CCS Construction Staffing (Plumbing jobs) | 2026-06-25 |
-| [Traveling Bi-lingual Pipefitter](https://tradesjobs.now/jobs/traveling-bi-lingual-pipefitter-b0af68c67cf3?src=github) | Tradesmen International | Houston, TX | $39.50/hr | 2026-10-06 |
-| [Tradesman Plumber](https://tradesjobs.now/jobs/tradesman-plumber-2252ac01cb42?src=github) | Olshan Houston North | Houston, TX | $26-$28/hr | 2026-12-30 |
-| [Texas Tradesman Plumber - W2, Paid Training, Benefits!](https://tradesjobs.now/jobs/texas-tradesman-plumber-w2-paid-training-benefits-7210bcacfb95?src=github) | West Shore Home | Houston, TX | ~$40-$65/hr typical at West Shore Home (Plumbing jobs) | 2026-09-03 |
-| [Tradesman or Journeyman Plumber](https://tradesjobs.now/jobs/tradesman-or-journeyman-plumber-f408516fb1b8?src=github) | SERVPRO | Grapevine, TX | $30-$40/hr | 2026-08-01 |
+| [Commercial HVAC Journeyman - Union](https://tradesjobs.now/jobs/commercial-hvac-journeyman-union-e7a1bdd5965e?src=github) | Carrier | Austin, TX | $24.00-$48.00/hr | 2026-12-25 |
+| [RV Service Technician](https://tradesjobs.now/jobs/rv-service-technician-15577908a8c8?src=github) | Blue Compass RV Beaumont North | Silsbee, TX | $20-$26/hr | 2026-10-15 |
+| [Journeyman Plumbers - Foreman](https://tradesjobs.now/jobs/journeyman-plumbers-foreman-4539a2738140?src=github) | CCS Construction Staffing | Celina, TX | $25-$37/hr | 2026-12-28 |
+| [Licensed Journeyman Service Plumber](https://tradesjobs.now/jobs/licensed-journeyman-service-plumber-0f7846892523?src=github) | Qualified Maintenance & Construction | Katy, TX | $30-$35/hr | 2026-09-21 |
 | [Journeyman Plumber](https://tradesjobs.now/jobs/journeyman-plumber-944c96e1c741?src=github) | Olshan Houston North | Houston, TX | $28-$32/hr | 2026-12-30 |
+| [Tradesman or Journeyman Plumber](https://tradesjobs.now/jobs/tradesman-or-journeyman-plumber-f408516fb1b8?src=github) | SERVPRO | Grapevine, TX | $30-$40/hr | 2026-08-01 |
+| [General Construction (Plant) - Plumbing](https://tradesjobs.now/jobs/general-construction-plant-plumbing-0e91af579c28?src=github) | Zekelman Industries | Killeen, TX | $18.00/hr | 2026-01-08 |
+| [LICENSED PLUMBER](https://tradesjobs.now/jobs/licensed-plumber-ea65de45bc67?src=github) | Compass Group | Fort Worth, TX | $25-$60/hr | 2027-01-01 |
+| [Tradesman Plumber](https://tradesjobs.now/jobs/tradesman-plumber-2252ac01cb42?src=github) | Olshan Houston North | Houston, TX | $26-$28/hr | 2026-12-30 |
 | [Plumber Needed in Dallas, TX](https://tradesjobs.now/jobs/plumber-needed-in-dallas-tx-d9d7037fa1bb?src=github) | CCS Construction Staffing | Dallas, TX | $28-$32/hr | 2026-12-30 |
-| [Flip Tack Operator/Welder - Weekends](https://tradesjobs.now/jobs/flip-tack-operator-welder-weekends-0e2f72e223f7?src=github) | Valmont Industries | Brenham, TX | $24.47/hr | 2026-12-29 |
-| [Harbor Crane / Crawler Crane Mechanic - Houston, TX](https://tradesjobs.now/jobs/harbor-crane-crawler-crane-mechanic-houston-tx-a0dd545a05e6?src=github) | Watco | Houston, TX | $35.00/hr | 2026-12-21 |
+| [Pipe Welder](https://tradesjobs.now/jobs/pipe-welder-659d7abe7f82?src=github) | Freedom Waterworks | Houston, TX | $18-$21/hr | 2026-10-30 |
 | [Maintenance Technician - 1st Shift](https://tradesjobs.now/jobs/maintenance-technician-1st-shift-03db993539ae?src=github) | Johnson Controls | San Antonio, TX | ~$30-$40/hr typical at Johnson Controls (Maintenance jobs) | 2025-01-15 |
 | [Maintenance Mechanic - 1st Shift](https://tradesjobs.now/jobs/maintenance-mechanic-1st-shift-bdc1e7fea31f?src=github) | GE Vernova | Houston, TX | $38/hr | 2026-12-16 |
+| [Commercial Maintenance Technician- 1st Shift](https://tradesjobs.now/jobs/commercial-maintenance-technician-1st-shift-df4c29bbd241?src=github) | Cushman & Wakefield | Client Site - USA - TX - Midland - 3011 North Ctr 1140 | $21.25-$25.00/hr | 2026-12-21 |
+| [Maintenance Mechanic 1- 1st Shift](https://tradesjobs.now/jobs/maintenance-mechanic-1-1st-shift-de4f204ee508?src=github) | RR Donnelley | Dallas, TX, United States | $20-$25.00/hr | 2026-09-30 |
+| [Journeyman Lineman](https://tradesjobs.now/jobs/journeyman-lineman-43c53c81329c?src=github) | Dalkia US | San Antonio, TX | ~$20-$55/hr typical at Dalkia US | 2025-04-23 |
+| [GC Construction Helper](https://tradesjobs.now/jobs/gc-construction-helper-726b1213565c?src=github) | JF Petroleum Group | Flower Mound, TX | $20-$25/hr | 2026-10-31 |
+| [DoW SkillBridge Heavy Equipment Service Technician](https://tradesjobs.now/jobs/dow-skillbridge-heavy-equipment-service-technician-c71344f6c1c4?src=github) | Kirby-Smith Machinery, Inc. - Odessa, TX | Odessa, TX | ~$18-$30/hr typical at Kirby-Smith Machinery, Inc. - Odessa, TX (Apprenticeship jobs) | 2026-12-04 |
+| [DoW SkillBridge Heavy Equipment Service Technician](https://tradesjobs.now/jobs/dow-skillbridge-heavy-equipment-service-technician-7aa9d1908a49?src=github) | Kirby-Smith Machinery, Inc. - Abilene, TX | Abilene, TX | ~$18-$30/hr typical at Kirby-Smith Machinery, Inc. - Abilene, TX (Apprenticeship jobs) | 2026-12-04 |
 
 ## Active Q1 2027 Apprenticeship Programs in Texas (6)
 

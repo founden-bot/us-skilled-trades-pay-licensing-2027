@@ -1,6 +1,6 @@
 # Open Skilled Trades Jobs in Illinois (2027)
 
-Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/illinois?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Illinois**.
+Updated **2027-01-02 00:55 UTC** from [TradesJobs.Now](https://tradesjobs.now/states/illinois?src=github). Live US skilled-trades openings, state licensing rules, union scales, and Q1 2027 apprenticeships in **Illinois**.
 
 - All open trades jobs in Illinois: [tradesjobs.now/states/illinois](https://tradesjobs.now/states/illinois?src=github)
 - Compare Illinois pay, union scales & licensing vs another state: [tradesjobs.now/compare/states](https://tradesjobs.now/compare/states?src=github)
@@ -11,31 +11,31 @@ Updated **2027-01-01 16:46 UTC** from [TradesJobs.Now](https://tradesjobs.now/st
 
 | Role | Employer | Location | Stated Pay | Listed |
 | --- | --- | --- | --- | --- |
-| [Rochelle Foods - Maintenance Mechanic 2nd/3rd Shift 2027](https://tradesjobs.now/jobs/rochelle-foods-maintenance-mechanic-2nd-3rd-shift-2027-a9845dc3c046?src=github) | Hormel Foods | Rochelle, IL | $33.00-$36.00/hr | 2027-01-01 |
-| [Plant Facility & Utilities Maintenance Technician (Night Shift)](https://tradesjobs.now/jobs/plant-facility-utilities-maintenance-technician-night-shift-d7d5ce03ea1d?src=github) | Baxter | Round Lake, IL | $52,800-$72,600/yr | 2027-01-01 |
-| [RFI - Electronics Technician](https://tradesjobs.now/jobs/rfi-electronics-technician-fa313374d526?src=github) | Hormel Foods | Rochelle, IL | $32.75-$45.75/hr | 2026-04-15 |
-| [HVAC Maintenance Mechanic- 1st Shift Mapleton Cast Metal Org. (CMO)](https://tradesjobs.now/jobs/hvac-maintenance-mechanic-1st-shift-mapleton-cast-metal-org-cmo-e650ba9821ce?src=github) | Caterpillar | Mapleton, IL | $30.67-$32.77/hr | 2026-12-15 |
-| [Ammonia Refrigeration Maintenance Technician I- 1st Shift](https://tradesjobs.now/jobs/ammonia-refrigeration-maintenance-technician-i-1st-shift-70c7ca89a52a?src=github) | Maker's Pride | Carol Stream, IL | $34.45-$45/hr | 2026-11-19 |
-| [John Deere Harvester Works - Pipefitting & HV Maintenance](https://tradesjobs.now/jobs/john-deere-harvester-works-pipefitting-hv-maintenance-d5ad303de4e7?src=github) | John Deere | East Moline, IL | $38.29/hr | 2026-12-20 |
+| [Master Electrician](https://tradesjobs.now/jobs/master-electrician-16764687e94b?src=github) | International Paper | Carol Stream, IL | $39.69/hr | 2026-07-02 |
 | [Journeyman](https://tradesjobs.now/jobs/journeyman-8faf15967671?src=github) | Capps Plumbing & Sewer | Wheeling, IL | $50-$55/hr | 2026-12-31 |
 | [Plumbing Service Technician](https://tradesjobs.now/jobs/plumbing-service-technician-703b10e55221?src=github) | Capps Plumbing & Sewer | Wheeling, IL | $35-$45/hr | 2026-12-31 |
-| [John Deere Harvester Works - Building Repair & Welding Maintenance](https://tradesjobs.now/jobs/john-deere-harvester-works-building-repair-welding-maintenance-e5640abecbca?src=github) | John Deere | East Moline, IL | $38.29/hr | 2026-12-20 |
-| [Collision Repair Shop Assistant](https://tradesjobs.now/jobs/collision-repair-shop-assistant-f8fc1b519a3a?src=github) | Penske Truck Leasing | Channahon, IL | $17/hr | 2026-12-09 |
+| [Container Shop Welder (Hydraulics and Electrical work is Required)](https://tradesjobs.now/jobs/container-shop-welder-hydraulics-and-electrical-work-is-required-1db44092cbc7?src=github) | Republic Services | Chicago, IL | $35-$41.50/hr | 2026-12-01 |
+| [Experienced Sign Installer and/ or Sign Fabricator](https://tradesjobs.now/jobs/experienced-sign-installer-and-or-sign-fabricator-977341880012?src=github) | FASTSIGNS | East Peoria, IL | $35-$50/hr | 2021-01-16 |
+| [Mercedes-Benz Journeyman Technician](https://tradesjobs.now/jobs/mercedes-benz-journeyman-technician-d67b753e1820?src=github) | MERCEDES BENZ OF ORLAND PARK | Orland Park, IL | $47.70/hr | 2026-12-03 |
 | [Maintenance Technician I - 1st & 3rd Shift](https://tradesjobs.now/jobs/maintenance-technician-i-1st-3rd-shift-991510350a5c?src=github) | Maker's Pride | Carol Stream, IL | $34.45/hr | 2026-10-01 |
+| [Maintenance Mechanic- 1st Shift](https://tradesjobs.now/jobs/maintenance-mechanic-1st-shift-6901b8ab4b15?src=github) | Mauser Packaging Solutions | Chicago, IL | $29-$42/hr | 2026-07-31 |
+| [Journeyman Lineman](https://tradesjobs.now/jobs/journeyman-lineman-69863bea0a60?src=github) | Ameren | Belleville, IL | $56.52/hr | 2026-12-22 |
+| [Experienced Carpenter](https://tradesjobs.now/jobs/experienced-carpenter-d67a91fa297e?src=github) | SERVPRO | Pekin, IL | $24-$27/hr | 2024-03-22 |
 | [Automotive Inspector Apprentice (Manheim)](https://tradesjobs.now/jobs/automotive-inspector-apprentice-manheim-1c4c5e0c94ba?src=github) | Cox Enterprises | Matteson, IL | $15.10-$22.60/hr | 2026-09-10 |
 | [General Service Technician / Mechanic / Up to $20/Hr & Weekends Off / Edwardsville](https://tradesjobs.now/jobs/general-service-technician-mechanic-up-to-20-hr-weekends-off-edwardsville-9f5772d11bb3?src=github) | Christian Brothers Automotive | Edwardsville, Illinois, United States | up to $20/hr | 2026-12-23 |
 | [HVAC Technician](https://tradesjobs.now/jobs/hvac-technician-6e4447719232?src=github) | Pearce Services | Chicago, Illinois | $30.00-$35.00/hr | 2026-12-21 |
+| [Utilities Electrician- 2nd Shift](https://tradesjobs.now/jobs/utilities-electrician-2nd-shift-321a93920634?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-18 |
 | [Repair Technician](https://tradesjobs.now/jobs/repair-technician-70e1ea3603cb?src=github) | Advanced Technology Services | United States- Mossville, Illinois | $25.42-$32.52/hr | 2026-12-18 |
 | [Maintenance Technician - ISO - Graveyard Shift](https://tradesjobs.now/jobs/maintenance-technician-iso-graveyard-shift-a8d1279de8a1?src=github) | Carlisle Companies | Franklin Park, Illinois, United States | $38.00/hr | 2026-12-17 |
 | [Maintenance Technician - ISO - 2nd Shift](https://tradesjobs.now/jobs/maintenance-technician-iso-2nd-shift-416e522ef213?src=github) | Carlisle Companies | Franklin Park, Illinois, United States | $38.00/hr | 2026-12-17 |
-| [Utilities Electrician- 2nd Shift](https://tradesjobs.now/jobs/utilities-electrician-2nd-shift-321a93920634?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-17 |
+| [Utilities Repair Technician - 2nd Shift](https://tradesjobs.now/jobs/utilities-repair-technician-2nd-shift-151441e98619?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-16 |
 | [Automotive Technician / Mechanic / Up to $40/Hr & Weekends Off / Edwardsville](https://tradesjobs.now/jobs/automotive-technician-mechanic-up-to-40-hr-weekends-off-edwardsville-503f79798da7?src=github) | Christian Brothers Automotive | Edwardsville, Illinois, United States | up to $40/hr | 2026-12-15 |
-| [Utilities Repair Technician - 2nd Shift](https://tradesjobs.now/jobs/utilities-repair-technician-2nd-shift-151441e98619?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $38.52/hr | 2026-12-15 |
 | [Controls Technician - Maintenance](https://tradesjobs.now/jobs/controls-technician-maintenance-f364867623b6?src=github) | Carlisle Companies | Franklin Park, Illinois, United States | $38.39-$42.65/hr | 2026-12-14 |
-| [Filler/Seamer Field Service Technician](https://tradesjobs.now/jobs/filler-seamer-field-service-technician-d558ba563e8d?src=github) | JBT Marel | US - Middletown, OH; Remote Ohio; Remote Wisconsin; Remote Indiana; Remote Illinois; Remote Missouri; Remote | $25-$38/hr | 2026-12-10 |
+| [Filler/Seamer Field Service Technician](https://tradesjobs.now/jobs/filler-seamer-field-service-technician-d558ba563e8d?src=github) | JBT Marel | US - Middletown, OH; Remote Ohio; Remote Wisconsin; Remote Indiana; Remote Illinois; Remote Missouri; Remote | $25-$38/hr | 2026-12-11 |
 | [Maintenance Mechanic*](https://tradesjobs.now/jobs/maintenance-mechanic-71a296ace934?src=github) | 3M | US, Illinois, Cordova | $49.20/hr | 2026-12-08 |
-| [Preventative Maintenance Technician- 2nd & 3rd Shift](https://tradesjobs.now/jobs/preventative-maintenance-technician-2nd-3rd-shift-eb4912ad3718?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $30.28/hr | 2026-12-07 |
+| [Preventative Maintenance Technician- 2nd & 3rd Shift](https://tradesjobs.now/jobs/preventative-maintenance-technician-2nd-3rd-shift-eb4912ad3718?src=github) | Caterpillar | Lafayette, IN; Michigan; Ohio; Kentucky; Indiana; Illinois; Wisconsin | $30.28/hr | 2026-12-08 |
 | [Maintenance Specialist](https://tradesjobs.now/jobs/maintenance-specialist-9153f7e1731a?src=github) | Advanced Technology Services | United States- Mapleton, Illinois | $95,855.69-$122,590.97/yr | 2026-12-03 |
+| [Manufacturing Maintenance Supervisor](https://tradesjobs.now/jobs/manufacturing-maintenance-supervisor-22651f576060?src=github) | Advanced Technology Services | United States- Pontiac, Illinois | $78,783.94-$105,045.28/yr | 2026-11-23 |
 
 ## Active Q1 2027 Apprenticeship Programs in Illinois (19)
 
